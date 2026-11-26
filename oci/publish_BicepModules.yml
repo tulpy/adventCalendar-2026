@@ -1,0 +1,164 @@
+name: Publish Bicep Modules
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "oci/src/**"
+  push:
+    branches: [main]
+    paths:
+      - "oci/src/**"
+  workflow_dispatch:
+    inputs:
+      module:
+        description: "Module folder under oci/src/modules (for example spokeNetworking). Leave empty for all modules."
+        required: false
+        type: string
+      version:
+        description: "Module tag to publish (for example v1.2.0). Leave empty for v1.<run number>."
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  BICEP_VERSION: v0.49.2
+  REGISTRY_PREFIX: br:ghcr.io/${{ github.repository_owner }}/modules
+
+jobs:
+  discover:
+    name: Discover Modules
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      modules: ${{ steps.discover.outputs.modules }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+
+      - name: Select Modules
+        id: discover
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_MODULE: ${{ inputs.module }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          # Modules follow the convention oci/src/modules/<name>/<name>.bicep.
+          all=$(for f in oci/src/modules/*/*.bicep; do
+            name=$(basename "$(dirname "$f")")
+            [ "$f" = "oci/src/modules/$name/$name.bicep" ] && echo "$name"
+          done | sort -u)
+
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            if [ -z "$INPUT_MODULE" ]; then
+              selected="$all"
+            elif printf '%s\n' "$all" | grep -qxF -- "$INPUT_MODULE"; then
+              selected="$INPUT_MODULE"
+            else
+              echo "::error::Module '$INPUT_MODULE' not found. Available: $(echo $all)"
+              exit 1
+            fi
+          elif ! git cat-file -e "${BASE_SHA}^{commit}" 2>/dev/null; then
+            selected="$all"
+          else
+            changed=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- oci)
+            if printf '%s\n' "$changed" | grep -qE '^oci/(bicepconfig\.json|src/configuration/)'; then
+              selected="$all"
+            else
+              selected=$(printf '%s\n' "$changed" | sed -nE 's#^oci/src/modules/([^/]+)/.*#\1#p' | sort -u | grep -xF -f <(printf '%s\n' "$all") || true)
+            fi
+          fi
+
+          json=$(printf '%s\n' "$selected" | jq -Rnc '[inputs | select(length > 0) | {
+            name: .,
+            path: "./src/modules/\(.)/\(.).bicep",
+            repository: (gsub("(?<a>[a-z0-9])(?<b>[A-Z])"; "\(.a)-\(.b)") | ascii_downcase)
+          }]')
+          echo "modules=$json" >> "$GITHUB_OUTPUT"
+          echo "Selected modules: $json"
+
+  build:
+    name: Build ${{ matrix.module.name }}
+    needs: discover
+    if: needs.discover.outputs.modules != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJson(needs.discover.outputs.modules) }}
+    defaults:
+      run:
+        working-directory: oci
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install Bicep CLI
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSLo bicep "https://github.com/Azure/bicep/releases/download/${BICEP_VERSION}/bicep-linux-x64"
+          chmod +x bicep
+          sudo mv bicep /usr/local/bin/bicep
+          bicep --version
+
+      - name: Build Module
+        env:
+          MODULE_PATH: ${{ matrix.module.path }}
+        run: bicep build "$MODULE_PATH" --stdout > /dev/null
+
+      - name: Lint Module
+        env:
+          MODULE_PATH: ${{ matrix.module.path }}
+        run: bicep lint "$MODULE_PATH"
+
+  publish:
+    name: Publish ${{ matrix.module.name }}
+    needs: [discover, build]
+    if: github.event_name != 'pull_request' && needs.discover.outputs.modules != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJson(needs.discover.outputs.modules) }}
+    defaults:
+      run:
+        working-directory: oci
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install Bicep CLI
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -fsSLo bicep "https://github.com/Azure/bicep/releases/download/${BICEP_VERSION}/bicep-linux-x64"
+          chmod +x bicep
+          sudo mv bicep /usr/local/bin/bicep
+          bicep --version
+
+      - name: Publish Module
+        env:
+          DOCKER_REGISTRY: ghcr.io
+          DOCKER_USERNAME: ${{ github.actor }}
+          DOCKER_PASSWORD: ${{ secrets.GITHUB_TOKEN }}
+          MODULE_PATH: ${{ matrix.module.path }}
+          MODULE_REPOSITORY: ${{ matrix.module.repository }}
+          INPUT_VERSION: ${{ inputs.version }}
+        run: |
+          tag="${INPUT_VERSION:-v1.${GITHUB_RUN_NUMBER}}"
+          target="${DOCKER_REGISTRY}/${MODULE_REPOSITORY}:${tag}"
+          bicep publish "$MODULE_PATH" --target "$target" --with-source
+          echo "Published \`$target\`" >> "$GITHUB_STEP_SUMMARY"
