@@ -159,6 +159,6 @@ jobs:
           INPUT_VERSION: ${{ inputs.version }}
         run: |
           tag="${INPUT_VERSION:-v1.${GITHUB_RUN_NUMBER}}"
-          target="${DOCKER_REGISTRY}/${MODULE_REPOSITORY}:${tag}"
+          target="${REGISTRY_PREFIX}/${MODULE_REPOSITORY}:${tag}"
           bicep publish "$MODULE_PATH" --target "$target" --with-source
           echo "Published \`$target\`" >> "$GITHUB_STEP_SUMMARY"
