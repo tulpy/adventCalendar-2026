@@ -30,7 +30,7 @@ jobs:
           find 'bicep docs' -type f -name '*.bicep' \
             -not -path '*/.test/*' -not -path '*/examples/*' -print0 |
             while IFS= read -r -d '' file; do
-              bicep docs generate "$file" --outfile "docs/${file%.bicep}.md" || exit 1
+              bicep docs generate "$file" --outfile "bicep docs/docs/${file%.bicep}.md" || exit 1
             done
 
       - name: Fail when documentation is stale
