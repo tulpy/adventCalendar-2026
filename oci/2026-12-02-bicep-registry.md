@@ -137,15 +137,6 @@ Treat version tags as release artifacts. A consumer should know exactly what
 module it is restoring, so prefer semantic versions such as `v1` over a
 moving `latest` tag.
 
-You can also attach a documentation link:
-
-```bash
-bicep publish \
-  src/modules/spokeNetworking/spokeNetworking.bicep \
-  --target br:ghcr.io/tulpy/modules/spoke-networking:v1 \
-  --documentation-uri https://example.com/platform/bicep/spoke-networking
-```
-
 ## Consume the Module
 
 Reference the registry module in another Bicep file in the same way as a module
@@ -203,41 +194,7 @@ the registry equivalent of package metadata, not a conventional source-code tree
 Publishing from a workflow turns the registry operation into a repeatable
 release step. A minimal pattern is:
 
-```yaml
-name: Publish Bicep module
-
-on:
-  workflow_dispatch:
-  push:
-    tags:
-      - "v*"
-
-permissions:
-  contents: read
-  packages: write
-
-jobs:
-  publish:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - name: Log in to GHCR
-        uses: docker/login-action@v3
-        with:
-          registry: ghcr.io
-          username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Install Bicep
-        run: az bicep install
-
-      - name: Publish module
-        run: |
-          bicep publish \
-            src/modules/spokeNetworking/spokeNetworking.bicep \
-            --target "br:ghcr.io/${{ github.repository_owner }}/modules/spoke-networking:${{ github.ref_name }}"
-```
+check example in the repo
 
 Add validation before publishing:
 
