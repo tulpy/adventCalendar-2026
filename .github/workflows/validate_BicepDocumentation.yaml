@@ -5,6 +5,8 @@ on:
     paths:
       - "bicep docs/**/*.bicep"
 
+  workflow_dispatch: {}
+
 permissions:
   contents: read
 
