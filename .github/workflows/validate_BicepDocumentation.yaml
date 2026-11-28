@@ -27,7 +27,7 @@ jobs:
 
       - name: Regenerate documentation
         run: |
-          find bicep docs -type f -name '*.bicep' \
+          find 'bicep docs' -type f -name '*.bicep' \
             -not -path '*/.test/*' -not -path '*/examples/*' -print0 |
             while IFS= read -r -d '' file; do
               bicep docs generate "$file" --outfile "docs/${file%.bicep}.md" || exit 1
