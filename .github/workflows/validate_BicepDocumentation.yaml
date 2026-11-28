@@ -1,0 +1,40 @@
+name: Validate Bicep documentation
+
+on:
+  pull_request:
+    paths:
+      - "bicep docs/**/*.bicep"
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    env:
+      BICEP_VERSION: v0.49.2
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Install Bicep
+        run: |
+          curl -fsSL -o bicep "https://github.com/Azure/bicep/releases/download/${BICEP_VERSION}/bicep-linux-x64"
+          chmod +x bicep
+          sudo mv bicep /usr/local/bin/bicep
+          bicep --version
+
+      - name: Regenerate documentation
+        run: |
+          find bicep docs -type f -name '*.bicep' \
+            -not -path '*/.test/*' -not -path '*/examples/*' -print0 |
+            while IFS= read -r -d '' file; do
+              bicep docs generate "$file" --outfile "docs/${file%.bicep}.md" || exit 1
+            done
+
+      - name: Fail when documentation is stale
+        run: |
+          if [ -n "$(git status --porcelain -- docs)" ]; then
+            git status --porcelain -- docs
+            echo "::error::Module documentation is out of date. Regenerate it and commit the result."
+            exit 1
+          fi
