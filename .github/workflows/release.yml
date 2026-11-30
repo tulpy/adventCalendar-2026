@@ -34,7 +34,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Lint Testing
-        uses: super-linter/super-linter@v8.5.0
+        uses: super-linter/super-linter@v9.0.0
         env:
           DEFAULT_BRANCH: "main"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
