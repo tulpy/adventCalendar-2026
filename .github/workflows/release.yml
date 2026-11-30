@@ -1,0 +1,184 @@
+---
+name: "Release"
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch: {}
+
+env:
+  PSRULE_DIRECTORY: ./
+  INFRA_WORKING_DIRECTORY: ./
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  linting:
+    name: Linting
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Lint Testing
+        uses: super-linter/super-linter@v8.5.0
+        env:
+          DEFAULT_BRANCH: "main"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VALIDATE_JSON: true
+          VALIDATE_MARKDOWN: true
+          VALIDATE_POWERSHELL: true
+          VALIDATE_YAML: true
+          IGNORE_GITIGNORED_FILES: true
+          FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing)|\.github/(prompts|agents|instructions|skills)/).*\.md$
+
+  pester:
+    runs-on: ubuntu-latest
+    name: Pester
+    timeout-minutes: 60
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Run ./scripts/Test-AzPester.ps1
+        uses: azure/powershell@v2
+        with:
+          inlineScript: |
+            Write-Information '==> Installing needed modules...' -InformationAction Continue
+            Install-Module -Name Pester -Force
+            Import-Module Pester
+            Write-Information '==> Running script...' -InformationAction Continue
+            ./scripts/Test-AzPester.ps1
+          azPSVersion: "latest"
+
+  psrule-tests-modules:
+    runs-on: ubuntu-latest
+    name: Run PSRule Tests [Modules]
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: PSRule >> Modules
+        uses: ./.github/actions/ps-rule
+        with:
+          option: "ps-rule.yaml"
+          bicepPath: "src/modules"
+          path: ${{ env.PSRULE_DIRECTORY }}
+
+  psrule-tests-configuration:
+    runs-on: ubuntu-latest
+    name: Run PSRule Tests [Configuration]
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: PSRule >> Configuration
+        uses: ./.github/actions/ps-rule
+        with:
+          option: "ps-rule.yaml"
+          bicepPath: "src/configuration"
+          path: ${{ env.PSRULE_DIRECTORY }}
+
+  build-infrastructure:
+    name: Build
+    if: always() && !cancelled() && !failure()
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    needs:
+      - linting
+      - psrule-tests-modules
+      - psrule-tests-configuration
+      - pester
+    permissions:
+      contents: read
+    steps:
+      - name: Check-Out Repository
+        uses: actions/checkout@v6
+
+      - name: Setup Build Directory
+        run: |
+          set -euo pipefail
+          echo 'Setting up build directory...'
+          mkdir -p ./build
+          echo 'Build directory created'
+
+      - name: Copy Files for Artifact Upload
+        run: |
+          set -euo pipefail
+          echo 'Copying files to build directory...'
+          rsync -av --progress \
+            --exclude='build' \
+            --exclude='.vscode/' \
+            --exclude='.ps-rule/' \
+            --exclude='.ps-docs/' \
+            --exclude='*.md' \
+            --exclude='.git/' \
+            ./. ./build/
+        working-directory: ${{ env.INFRA_WORKING_DIRECTORY }}
+
+      - name: Upload Infrastructure Artifact
+        id: artifact
+        uses: actions/upload-artifact@v5
+        with:
+          name: infrastructure
+          path: ./build
+          include-hidden-files: true #Required for .github folder to be uploaded in the artifact
+
+  what-if:
+    name: Bicep
+    uses: ./.github/workflows/deploy.yml
+    needs:
+      - build-infrastructure
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      artifactName: infrastructure
+      configKey: deploy_Platform_Identity
+      deploymentLevel: "subscription"
+      deploymentType: "whatIf"
+      environmentName: platform_identity
+      location: ${{ vars.LOCATION }}
+      subscriptionId: ${{ vars.IDENTITY_SUB_ID }}
+      type: "deployment"
+    secrets: inherit
+
+  deploy:
+    name: Bicep
+    if: github.ref == 'refs/heads/main' # Deploys only from main branch
+    uses: ./.github/workflows/deploy.yml
+    needs:
+      - what-if
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      artifactName: infrastructure
+      configKey: deploy_Platform_Identity
+      deploymentLevel: "subscription"
+      deploymentType: "create"
+      environmentName: platform_identity
+      location: ${{ vars.LOCATION }}
+      subscriptionId: ${{ vars.IDENTITY_SUB_ID }}
+      type: "deployment"
+    secrets: inherit
