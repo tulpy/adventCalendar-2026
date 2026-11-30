@@ -55,7 +55,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Run ./scripts/Test-AzPester.ps1
-        uses: azure/powershell@v2
+        uses: azure/powershell@v3
         with:
           inlineScript: |
             Write-Information '==> Installing needed modules...' -InformationAction Continue
