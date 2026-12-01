@@ -1,0 +1,56 @@
+---
+name: "Reusable Workflow: Build Infrastructure"
+
+on:
+  workflow_call:
+    inputs:
+      workingDirectory:
+        description: Directory containing the infrastructure files to package.
+        required: false
+        type: string
+        default: ./
+      artifactName:
+        description: Name of the uploaded infrastructure artifact.
+        required: false
+        type: string
+        default: infrastructure
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check-Out Repository
+        uses: actions/checkout@v6
+
+      - name: Setup Build Directory
+        run: |
+          set -euo pipefail
+          echo 'Setting up build directory...'
+          mkdir -p ./build
+          echo 'Build directory created'
+
+      - name: Copy Files for Artifact Upload
+        run: |
+          set -euo pipefail
+          echo 'Copying files to build directory...'
+          rsync -av --progress \
+            --exclude='build' \
+            --exclude='.vscode/' \
+            --exclude='.ps-rule/' \
+            --exclude='.ps-docs/' \
+            --exclude='*.md' \
+            --exclude='.git/' \
+            ./. "$GITHUB_WORKSPACE/build/"
+        working-directory: ${{ inputs.workingDirectory }}
+
+      - name: Upload Infrastructure Artifact
+        id: artifact
+        uses: actions/upload-artifact@v5
+        with:
+          name: ${{ inputs.artifactName }}
+          path: ./build
+          include-hidden-files: true # Required to include the .github folder in the artifact

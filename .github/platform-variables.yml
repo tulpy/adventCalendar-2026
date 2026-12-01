@@ -1,35 +1,3 @@
-# Platform Services
-## Tenant
-deploy_Platform_Tenant:
-  templateFile: ./src/orchestration/platform/platform.bicep
-  templateParameterFile: ./src/configuration/platform/platform-tenant.bicepparam
-
-## Canary
-deploy_Platform_Canary:
-  templateFile: ./src/orchestration/platform/platform.bicep
-  templateParameterFile: ./src/configuration/platform/platform-canary.bicepparam
-
-## GitHub OIDC Permissions
-deploy_GitHub_Config:
-  templateFile: ./src/modules/gitHubOIDC/gitHubOIDC.bicep
-  templateParameterFile: ./src/configuration/platform/gitHubOIDC.bicepparam
-
-# Platform Landing Zone Subscriptions
-## Connectivity
-deploy_Platform_Connectivity:
-  templateFile: ./src/orchestration/platformConnectivity/platformConnectivity-hub.bicep
-  templateParameterFile: ./src/configuration/platform/platformConnectivity-hub.bicepparam
-
-## Azure Firewall
-deploy_Azure_Firewall:
-  templateFile: ./src/modules/azFirewallRules/azFirewallRules.bicep
-  templateParameterFile: ./src/configuration/platform/azFirewallRules.bicepparam
-
-## Management
-deploy_Platform_Management:
-  templateFile: ./src/orchestration/platformManagement/platformManagement.bicep
-  templateParameterFile: ./src/configuration/platform/platformManagement.bicepparam
-
 ## Identity
 deploy_Platform_Identity:
   templateFile: ./src/orchestration/platformIdentity/platformIdentity.bicep
