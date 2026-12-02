@@ -1,0 +1,20 @@
+---
+variables:
+  # Location
+  - name: location
+    value: australiaeast
+
+  # Management Group
+  - name: rootMg
+    value: 'mg-alz'
+  - name: lzMg
+    value: 'mg-alz-landingzones'
+
+  - name: platformServiceConnection_Identity
+    value: sp-alz-landingzones # Change this value, can NEVER be allowed to be the same as platformServiceConnection_ManagementGroups
+
+  ### Platform Identity Landing Zone
+  - name: deploy_Platform_Identity.templateFile
+    value: ./src/orchestration/platformIdentity/platformIdentity.bicep
+  - name: deploy_Platform_Identity.templateParameterFile
+    value: ./src/configuration/platform/platformIdentity.bicepparam

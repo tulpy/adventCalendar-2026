@@ -39,9 +39,8 @@ jobs:
           VALIDATE_POWERSHELL: true
           VALIDATE_YAML: true
           IGNORE_GITIGNORED_FILES: true
-          FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing)|\.github/(prompts|agents|instructions|skills)/).*\.md$
 
-  build-infrastructure:
+  build:
     name: Build
     if: always() && !cancelled() && !failure()
     uses: ./.github/workflows/build.yml
@@ -57,7 +56,7 @@ jobs:
     name: Bicep
     uses: ./.github/workflows/deploy.yml
     needs:
-      - build-infrastructure
+      - build
     permissions:
       contents: read
       id-token: write

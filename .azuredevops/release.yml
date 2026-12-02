@@ -1,0 +1,62 @@
+---
+name: "$(Date:ddMMyy).$(Rev:rr)-Release"
+
+pool:
+  vmImage: ubuntu-latest
+
+trigger:
+  branches:
+    include:
+      - main
+pr: none
+
+# Variables - Variables template file.
+variables:
+  - template: platform-variables.yml
+
+stages:
+  # Build Artifact
+  - template: templates/build.yml
+    parameters:
+      workingDirectory: $(Build.SourcesDirectory)/gh-azdo
+      artifactName: infrastructure
+
+  - stage: WhatIf
+    displayName: Preview infrastructure changes
+    dependsOn: build
+    jobs:
+      - deployment: PreviewInfrastructure
+        displayName: What-if
+        environment: platform_identity
+        timeoutInMinutes: 120
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - download: none
+                - template: templates/deploy.yml
+                  parameters:
+                    operation: whatIf
+                    azureServiceConnection: >-
+                      $(platformServiceConnection_Identity)
+
+  - stage: Deploy
+    displayName: Deploy infrastructure
+    dependsOn: WhatIf
+    condition: >-
+      and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+    jobs:
+      - deployment: DeployInfrastructure
+        displayName: Deploy
+        environment: platform_identity
+        timeoutInMinutes: 120
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - download: none
+                - template: templates/deploy.yml
+                  parameters:
+                    operation: create
+                    azureServiceConnection: >-
+                      $(platformServiceConnection_Identity)

@@ -1,0 +1,55 @@
+parameters:
+  - name: workingDirectory
+    type: string
+  - name: artifactName
+    type: string
+
+stages:
+  - stage: build
+    displayName: Test and Build
+    jobs:
+      # Run MegaLinter to detect linting and security issues
+      - job: MegaLinter
+        #condition: eq(variables['Build.SourceBranchName'], 'main') # Uncomment this line to run only on main branch, testing should be done on all branches
+        displayName: 'Linting'
+
+        steps:
+          # Checkout repo
+          - checkout: self
+
+          # Pull MegaLinter docker image
+          - script: docker pull oxsecurity/megalinter:v9
+            displayName: Pull MegaLinter Image
+
+          # Run MegaLinter
+          - script: |
+              docker run -v $(System.DefaultWorkingDirectory):/tmp/lint \
+                --env-file <(env | grep -e SYSTEM_ -e BUILD_ -e TF_ -e AGENT_) \
+                -e SYSTEM_ACCESSTOKEN=$(System.AccessToken) \
+                -e GIT_AUTHORIZATION_BEARER=$(System.AccessToken) \
+                oxsecurity/megalinter:v9
+            displayName: Run MegaLinter Linting
+
+          # Upload MegaLinter reports
+          - task: PublishPipelineArtifact@1
+            condition: succeededOrFailed()
+            displayName: Upload MegaLinter reports
+            inputs:
+              targetPath: '$(System.DefaultWorkingDirectory)/megalinter-reports/'
+              artifactName: Linting Report
+
+      - job: Build
+        displayName: 'Build'
+        steps:
+          - bash: |
+              bash "$(Build.SourcesDirectory)/scripts/package-infrastructure.sh" \
+                "${{ parameters.workingDirectory }}" \
+                "$(Build.ArtifactStagingDirectory)"
+            displayName: Stage Artifacts
+
+          - task: PublishPipelineArtifact@1
+            displayName: Publish Artifacts
+            inputs:
+              artifact: ${{ parameters.artifactName }}
+              targetPath: $(Build.ArtifactStagingDirectory)
+

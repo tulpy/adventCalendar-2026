@@ -26,26 +26,14 @@ jobs:
       - name: Check-Out Repository
         uses: actions/checkout@v6
 
-      - name: Setup Build Directory
-        run: |
-          set -euo pipefail
-          echo 'Setting up build directory...'
-          mkdir -p ./build
-          echo 'Build directory created'
-
       - name: Copy Files for Artifact Upload
+        env:
+          INFRASTRUCTURE_SOURCE: ${{ inputs.workingDirectory }}
+          INFRASTRUCTURE_DESTINATION: ${{ github.workspace }}/build
         run: |
-          set -euo pipefail
-          echo 'Copying files to build directory...'
-          rsync -av --progress \
-            --exclude='build' \
-            --exclude='.vscode/' \
-            --exclude='.ps-rule/' \
-            --exclude='.ps-docs/' \
-            --exclude='*.md' \
-            --exclude='.git/' \
-            ./. "$GITHUB_WORKSPACE/build/"
-        working-directory: ${{ inputs.workingDirectory }}
+          bash "$GITHUB_WORKSPACE/scripts/package-infrastructure.sh" \
+            "$INFRASTRUCTURE_SOURCE" \
+            "$INFRASTRUCTURE_DESTINATION"
 
       - name: Upload Infrastructure Artifact
         id: artifact

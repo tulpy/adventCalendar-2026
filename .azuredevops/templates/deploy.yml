@@ -1,0 +1,73 @@
+---
+parameters:
+  - name: operation
+    type: string
+    values:
+      - whatIf
+      - create
+  - name: azureServiceConnection
+    type: string
+
+steps:
+  - checkout: self
+
+  - download: current
+    artifact: infrastructure
+
+  - bash: |
+      set -euo pipefail
+      ruby -ryaml <<'RUBY'
+      {
+        'LOCATION' => ENV.fetch('DEPLOYMENT_LOCATION'),
+        'IDENTITY_SUB_ID' => ENV.fetch('DEPLOYMENT_SUBSCRIPTION_ID')
+      }.each do |name, value|
+        if value.strip.empty? || value.match?(/\A\$\([^)]+\)\z/)
+          abort("Set the #{name} pipeline variable.")
+        end
+      end
+
+      config = YAML.safe_load(File.read(ENV.fetch('PLATFORM_VARIABLES_FILE')))
+      settings = config.fetch('deploy_Platform_Identity')
+      artifact = File.realpath(ENV.fetch('INFRASTRUCTURE_ARTIFACT'))
+      {
+        'bicepTemplateFile' => 'templateFile',
+        'bicepParametersFile' => 'templateParameterFile'
+      }.each do |variable, key|
+        path = File.realpath(File.join(artifact, settings.fetch(key)))
+        unless path.start_with?(artifact + File::SEPARATOR) && File.file?(path)
+          abort("Invalid artifact path for #{key}: #{path}")
+        end
+        if key == 'templateParameterFile'
+          match = File.read(path).match(/^\s*param\s+subscriptionId\s*=\s*['"]([^'"]+)['"]/)
+          unless match
+            abort('The Bicep parameter file must declare subscriptionId as a string literal.')
+          end
+          unless match[1].casecmp?(ENV.fetch('DEPLOYMENT_SUBSCRIPTION_ID'))
+            abort('The Bicep subscriptionId parameter must match IDENTITY_SUB_ID.')
+          end
+        end
+        puts "##vso[task.setvariable variable=#{variable}]#{path}"
+      end
+      RUBY
+    displayName: Resolve platform configuration
+    env:
+      PLATFORM_VARIABLES_FILE: $(Build.SourcesDirectory)/.github/platform-variables.yml
+      INFRASTRUCTURE_ARTIFACT: $(Pipeline.Workspace)/infrastructure
+      DEPLOYMENT_LOCATION: $(location)
+      DEPLOYMENT_SUBSCRIPTION_ID: $(IDENTITY_SUB_ID)
+
+  - task: BicepDeploy@0
+    displayName: Bicep ${{ parameters.operation }}
+    inputs:
+      azureResourceManagerConnection: ${{ parameters.azureServiceConnection }}
+      type: deployment
+      operation: ${{ parameters.operation }}
+      scope: subscription
+      name: $(Build.BuildId)-$(System.JobAttempt)-${{ parameters.operation }}
+      subscriptionId: $(IDENTITY_SUB_ID)
+      location: $(location)
+      templateFile: $(bicepTemplateFile)
+      parametersFile: $(bicepParametersFile)
+      ${{ if eq(parameters.operation, 'whatIf') }}:
+        whatIfExcludeChangeTypes: noChange,ignore,unsupported
+        validationLevel: providerNoRbac
