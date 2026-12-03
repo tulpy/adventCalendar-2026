@@ -103,7 +103,7 @@ jobs:
           esac
 
       - name: Checkout Repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Download Artifact from Build Job
         uses: actions/download-artifact@v6
