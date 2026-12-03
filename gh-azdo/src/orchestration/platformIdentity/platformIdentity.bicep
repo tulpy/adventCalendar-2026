@@ -14,7 +14,7 @@ import {
 targetScope = 'subscription'
 
 metadata name = 'ALZ Bicep - Azure Platform Identity Orchestration Module'
-metadata description = 'Module used to create Azure Platform Identity resources.'
+metadata description = 'Module used to create Azure Platform Identity resources'
 metadata version = '1.1.0'
 metadata author = 'Insight APAC Platform Engineering'
 
