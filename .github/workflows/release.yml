@@ -39,14 +39,6 @@ jobs:
           IGNORE_GITIGNORED_FILES: true
           FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing|Firewall)).*\.md$
 
-      - name: Azure IAC Reviewer
-        uses: resourcepulse-io/azure-iac-reviewer@v1
-        with:
-          param_file: gh-azdo/src/configuration/platform/platformIdentity.bicepparam
-          comment_mode: update
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
   build:
     name: Build
     if: always() && !cancelled() && !failure()
