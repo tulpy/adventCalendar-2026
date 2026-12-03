@@ -139,9 +139,9 @@ jobs:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
           name: ${{ env.deploymentJobId }}
-          location: ${{ inputs.location }}
+          location: ${{ inputs.location || vars.LOCATION }}
           scope: "resourceGroup"
-          subscription-id: ${{ inputs.subscriptionId }}
+          subscription-id: ${{ inputs.subscriptionId || vars.IDENTITY_SUB_ID }}
           resource-group-name: ${{ inputs.resourceGroupName }}
           template-file: ${{ env.templateFile }}
           parameters-file: ${{ env.templateParameterFile }}
@@ -160,9 +160,9 @@ jobs:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
           name: ${{ env.deploymentJobId }}
-          location: ${{ inputs.location }}
+          location: ${{ inputs.location || vars.LOCATION }}
           scope: "subscription"
-          subscription-id: ${{ inputs.subscriptionId }}
+          subscription-id: ${{ inputs.subscriptionId || vars.IDENTITY_SUB_ID }}
           template-file: ${{ env.templateFile }}
           parameters-file: ${{ env.templateParameterFile }}
           what-if-exclude-change-types: ${{ inputs.deploymentType == 'whatIf' && 'noChange,ignore,unsupported' || '' }}
@@ -180,7 +180,7 @@ jobs:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
           name: ${{ env.deploymentJobId }}
-          location: ${{ inputs.location }}
+          location: ${{ inputs.location || vars.LOCATION }}
           scope: "managementGroup"
           management-group-id: ${{ inputs.managementGroupId }}
           template-file: ${{ env.templateFile }}
