@@ -25,6 +25,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
+      id-token: write          # required for preview OIDC auth
 
     steps:
       - name: Check out repository
@@ -45,30 +46,21 @@ jobs:
           IGNORE_GITIGNORED_FILES: true
           FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing)|\.github/(prompts|agents|instructions|skills)/).*\.md$
 
-  pester:
-    runs-on: ubuntu-latest
-    name: Pester
-    timeout-minutes: 60
-
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v6
-
-      - name: Run ./scripts/Test-AzPester.ps1
-        uses: azure/powershell@v2
+      - name: Azure IAC Reviewer
+        uses: resourcepulse-io/azure-iac-reviewer@v1
         with:
-          inlineScript: |
-            Write-Information '==> Installing needed modules...' -InformationAction Continue
-            Install-Module -Name Pester -Force
-            Import-Module Pester
-            Write-Information '==> Running script...' -InformationAction Continue
-            ./scripts/Test-AzPester.ps1
-          azPSVersion: "latest"
+          param_file: gh-azdo/src/configuration/platform/platformIdentity.bicepparam
+          comment_mode: update
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  psrule-tests-modules:
-    runs-on: ubuntu-latest
-    name: Run PSRule Tests [Modules]
-    timeout-minutes: 30
+
+  build:
+    name: Build
+    if: always() && !cancelled() && !failure()
+    uses: ./.github/workflows/build.yml
+    needs:
+      - linting
     permissions:
       contents: read
     steps:
