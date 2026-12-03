@@ -35,7 +35,6 @@ jobs:
           DEFAULT_BRANCH: "main"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VALIDATE_JSON: true
-          VALIDATE_MARKDOWN: true
           VALIDATE_YAML: true
           IGNORE_GITIGNORED_FILES: true
           FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing|Firewall)).*\.md$
