@@ -1,0 +1,239 @@
+name: PR - Bicep Snapshot
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - 'src/**/*.bicepparam'
+      - '.github/workflows/pr-bicep-snaphost.yml'
+
+concurrency:
+  group: ${{ github.workflow }}_${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  azureLocation: 'australiaeast'
+
+jobs:
+  validate:
+    name: Bicep snapshot validation
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - name: Enable GHA Runner Security Hardening
+        uses: cycodelabs/cimon-action@25652cf478dc0de0822d850da16ea6284c9b0bc9 # v1
+        with:
+          report-process-tree: true
+          apply-fs-events: true
+          memory-protection: false
+          prevent: true
+          fail-on-error: true
+          allowed-hosts: >
+            aka.ms
+            *.bicep.azure.com
+            mcr.microsoft.com
+            *.data.mcr.microsoft.com
+
+      # Check out main branch
+      - name: Check out main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+          path: main
+          fetch-depth: 0
+
+      # Check out PR branch
+      - name: Check out PR
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.ref }}
+          path: pr
+          fetch-depth: 0
+
+      - name: Silent bicepconfig.json for snapshot
+        shell: pwsh
+        run: |
+          Get-ChildItem -Path pr/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
+          Get-ChildItem -Path main/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
+
+          $config = @"
+          {
+            "analyzers": {
+              "core": {
+                "adminusername-should-not-be-literal": "off",
+                "artifacts-parameters": "off",
+                "decompiler-cleanup": "off",
+                "explicit-values-for-loc-params": "off",
+                "max-asserts": "off",
+                "max-outputs": "off",
+                "max-params": "off",
+                "max-resources": "off",
+                "max-variables": "off",
+                "nested-deployment-template-scoping": "off",
+                "no-conflicting-metadata": "off",
+                "no-deployments-resources": "off",
+                "no-explicit-any": "off",
+                "no-hardcoded-env-urls": "off",
+                "no-hardcoded-location": "off",
+                "no-loc-expr-outside-params": "off",
+                "no-unnecessary-dependson": "off",
+                "no-unused-existing-resources": "off",
+                "no-unused-imports": "off",
+                "no-unused-params": "off",
+                "no-unused-vars": "off",
+                "outputs-should-not-contain-secrets": "off",
+                "prefer-interpolation": "off",
+                "prefer-unquoted-property-names": "off",
+                "protect-commandtoexecute-secrets": "off",
+                "secure-parameter-default": "off",
+                "secure-params-in-nested-deploy": "off",
+                "secure-secrets-in-params": "off",
+                "simplify-interpolation": "off",
+                "simplify-json-null": "off",
+                "use-parent-property": "off",
+                "use-recent-api-versions": "off",
+                "use-recent-az-powershell-version": "off",
+                "use-recent-module-versions": "off",
+                "use-resource-id-functions": "off",
+                "use-resource-symbol-reference": "off",
+                "use-safe-access": "off",
+                "use-secure-value-for-secure-inputs": "off",
+                "use-stable-resource-identifiers": "off",
+                "use-stable-vm-image": "off",
+                "what-if-short-circuiting": "off"             
+              }
+            }
+          }
+          "@
+
+          foreach ($ws in @("pr/src", "main/src")) {
+            $path = "$ws/bicepconfig.json"
+            Set-Content -Path $path -Value $config -Encoding utf8
+          }
+
+      # Find changed param files
+      - name: Find changed bicepparam files
+        id: find
+        shell: pwsh
+        run: |
+          cd pr
+
+          # explicit fetch to guarantee origin/main exists
+          git fetch origin main
+
+          $changed = git diff origin/main...HEAD --name-only |
+            Where-Object { $_ -like "*.bicepparam" }
+
+          if ($changed.Count -eq 0) {
+            echo "none=true" >> $env:GITHUB_OUTPUT
+            exit 0
+          }
+
+          $list = $changed -join "`n"
+
+          echo "list<<EOF" >> $env:GITHUB_OUTPUT
+          echo $list >> $env:GITHUB_OUTPUT
+          echo EOF >> $env:GITHUB_OUTPUT
+
+      # Generate snapshots in main workspace
+      - name: Generate main snapshots
+        if: steps.find.outputs.none != 'true'
+        shell: pwsh
+        run: |
+          $files = "${{ steps.find.outputs.list }}" -split "`n"
+
+          foreach ($f in $files) {
+            $src = "main/$f"
+            if (Test-Path $src) {
+              bicep snapshot $src --mode overwrite --location $env:azureLocation
+            }
+            else {
+              Write-Host "Skipping snapshot generation for new file not present on main: $f"
+            }
+          }
+
+      # Copy main snapshots into PR folder beside the param files
+      - name: Copy main snapshots into PR workspace
+        if: steps.find.outputs.none != 'true'
+        shell: pwsh
+        run: |
+          $files = "${{ steps.find.outputs.list }}" -split "`n"
+
+          foreach ($f in $files) {
+
+            $dir  = Split-Path $f
+            $base = [System.IO.Path]::GetFileNameWithoutExtension($f)
+
+            # correct actual snapshot path
+            $snap = "main/$dir/$base.snapshot.json"
+
+            if (Test-Path $snap) {
+              $target = "pr/$dir/$base.snapshot.json"
+
+              New-Item -ItemType Directory -Force -Path (Split-Path $target) | Out-Null
+              Copy-Item $snap $target -Force
+            }
+          }
+
+      - name: Run ./pr/scripts/Set-BicepSnapshotSummary.ps1
+        if: steps.find.outputs.none != 'true'
+        shell: pwsh
+        id: validate
+        run: |
+          Write-Information "==> Running script..." -InformationAction Continue
+          $files = "${{ steps.find.outputs.list }}" -split "`n"
+          ./pr/scripts/Set-BicepSnapshotSummary.ps1 -ToGitHubSummary -Location $env:azureLocation -Files $files
+
+      - name: Write PR comment
+        if: steps.find.outputs.none != 'true'
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            const pull_number = context.payload.pull_request.number;
+            const repo = context.repo;
+
+            const runUrl = `https://github.com/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+
+            const marker = '## 💪 Bicep Param Snapshot Summary';
+
+            // Load existing PR comments
+            const comments = await github.rest.issues.listComments({
+              ...repo,
+              issue_number: pull_number
+            });
+
+            // Delete old comments containing the marker
+            for (const c of comments.data) {
+              if (c.body && c.body.includes(marker)) {
+                await github.rest.issues.deleteComment({
+                  ...repo,
+                  comment_id: c.id
+                });
+              }
+            }
+
+            // Build the new comment
+            const reviewBody = `
+            ${marker}
+
+            View the snapshot validation report here:
+            ${runUrl}
+
+            > **Note**: Please ensure to review the PR file(s) changes carefully, as \`bicep snapshot\` may make mistakes.
+
+            _This comment was generated by a GitHub Action._
+
+            `;
+
+            // Post fresh comment
+            await github.rest.issues.createComment({
+              ...repo,
+              issue_number: pull_number,
+              body: reviewBody
+            });
