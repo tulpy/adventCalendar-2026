@@ -1,5 +1,4 @@
 ## Identity
 deploy_Platform_Identity:
-  templateFile: ./gh-azdo/src/orchestration/platformIdentity/platformIdentity.bicep
-  templateParameterFile: ./gh-azdo/src/configuration/platform/platformIdentity.bicepparam
-
+  templateFile: ./src/orchestration/platformIdentity/platformIdentity.bicep
+  templateParameterFile: ./src/configuration/platform/platformIdentity.bicepparam
