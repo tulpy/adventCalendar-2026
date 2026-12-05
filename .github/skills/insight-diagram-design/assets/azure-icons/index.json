@@ -1,0 +1,4154 @@
+{
+  "abs-member": {
+    "file": "abs-member.svg",
+    "official_id": "10374",
+    "official_name": "ABS Member",
+    "source": "10374-icon-service-ABS-Member.svg"
+  },
+  "aca-sandboxes": {
+    "file": "aca-sandboxes.svg",
+    "official_id": "038647133",
+    "official_name": "ACA Sandboxes",
+    "source": "038647133-icon-service-ACA-Sandboxes.svg"
+  },
+  "active-directory-connect-health": {
+    "file": "active-directory-connect-health.svg",
+    "official_id": "10224",
+    "official_name": "Active Directory Connect Health",
+    "source": "10224-icon-service-Active-Directory-Connect-Health.svg"
+  },
+  "activity-log": {
+    "file": "activity-log.svg",
+    "official_id": "00007",
+    "official_name": "Activity Log",
+    "source": "00007-icon-service-Activity-Log.svg"
+  },
+  "administrative-units": {
+    "file": "administrative-units.svg",
+    "official_id": "00919",
+    "official_name": "Administrative Units",
+    "source": "00919-icon-service-Administrative-Units.svg"
+  },
+  "advisor": {
+    "file": "advisor.svg",
+    "official_id": "00003",
+    "official_name": "Advisor",
+    "source": "00003-icon-service-Advisor.svg"
+  },
+  "agentic-web-apps": {
+    "file": "agentic-web-apps.svg",
+    "official_id": "034296882",
+    "official_name": "Agentic Web Apps",
+    "source": "034296882-icon-service-Agentic-Web-Apps.svg"
+  },
+  "ai-at-edge": {
+    "file": "ai-at-edge.svg",
+    "official_id": "03687",
+    "official_name": "AI at Edge",
+    "source": "03687-icon-service-AI-at-Edge.svg"
+  },
+  "ai-foundry": {
+    "file": "ai-foundry.svg",
+    "official_id": "035746832",
+    "official_name": "AI Foundry",
+    "source": "035746832-icon-service-AI-Foundry.svg"
+  },
+  "ai-gateway": {
+    "file": "ai-gateway.svg",
+    "official_id": "037838045",
+    "official_name": "AI Gateway",
+    "source": "037838045-icon-service-AI-Gateway.svg"
+  },
+  "ai-manager": {
+    "file": "ai-manager.svg",
+    "official_id": "039209793",
+    "official_name": "AI Manager",
+    "source": "039209793-icon-service-AI-Manager.svg"
+  },
+  "ai-search": {
+    "file": "ai-search.svg",
+    "official_id": "10044",
+    "official_name": "Cognitive Search",
+    "source": "10044-icon-service-Cognitive-Search.svg"
+  },
+  "ai-services": {
+    "file": "ai-services.svg",
+    "official_id": "10162",
+    "official_name": "Cognitive Services",
+    "source": "10162-icon-service-Cognitive-Services.svg"
+  },
+  "ai-studio": {
+    "file": "ai-studio.svg",
+    "official_id": "03513",
+    "official_name": "AI Studio",
+    "source": "03513-icon-service-AI-Studio.svg"
+  },
+  "aks-automatic": {
+    "file": "aks-automatic.svg",
+    "official_id": "03543",
+    "official_name": "AKS Automatic",
+    "source": "03543-icon-service-AKS-Automatic.svg"
+  },
+  "aks-istio": {
+    "file": "aks-istio.svg",
+    "official_id": "03399",
+    "official_name": "AKS Istio",
+    "source": "03399-icon-service-AKS-Istio.svg"
+  },
+  "aks-network-policy": {
+    "file": "aks-network-policy.svg",
+    "official_id": "032487601",
+    "official_name": "AKS Network Policy",
+    "source": "032487601-icon-service-AKS-Network-Policy.svg"
+  },
+  "alerts": {
+    "file": "alerts.svg",
+    "official_id": "00002",
+    "official_name": "Alerts",
+    "source": "00002-icon-service-Alerts.svg"
+  },
+  "all-resources": {
+    "file": "all-resources.svg",
+    "official_id": "10001",
+    "official_name": "All Resources",
+    "source": "10001-icon-service-All-Resources.svg"
+  },
+  "analysis-services": {
+    "file": "analysis-services.svg",
+    "official_id": "10148",
+    "official_name": "Analysis Services",
+    "source": "10148-icon-service-Analysis-Services.svg"
+  },
+  "anomaly-detector": {
+    "file": "anomaly-detector.svg",
+    "official_id": "00814",
+    "official_name": "Anomaly Detector",
+    "source": "00814-icon-service-Anomaly-Detector.svg"
+  },
+  "api-center": {
+    "file": "api-center.svg",
+    "official_id": "03291",
+    "official_name": "API Center",
+    "source": "03291-icon-service-API-Center.svg"
+  },
+  "api-connections": {
+    "file": "api-connections.svg",
+    "official_id": "10048",
+    "official_name": "API Connections",
+    "source": "10048-icon-service-API-Connections.svg"
+  },
+  "api-management": {
+    "file": "api-management.svg",
+    "official_id": "10042",
+    "official_name": "API Management Services",
+    "source": "10042-icon-service-API-Management-Services.svg"
+  },
+  "api-management-services": {
+    "file": "api-management-services.svg",
+    "official_id": "10042",
+    "official_name": "API Management Services",
+    "source": "10042-icon-service-API-Management-Services.svg"
+  },
+  "api-proxy": {
+    "file": "api-proxy.svg",
+    "official_id": "02386",
+    "official_name": "API Proxy",
+    "source": "02386-icon-service-API-Proxy.svg"
+  },
+  "app-compliance-automation": {
+    "file": "app-compliance-automation.svg",
+    "official_id": "03071",
+    "official_name": "App Compliance Automation",
+    "source": "03071-icon-service-App-Compliance-Automation.svg"
+  },
+  "app-configuration": {
+    "file": "app-configuration.svg",
+    "official_id": "10219",
+    "official_name": "App Configuration",
+    "source": "10219-icon-service-App-Configuration.svg"
+  },
+  "app-registrations": {
+    "file": "app-registrations.svg",
+    "official_id": "10232",
+    "official_name": "App Registrations",
+    "source": "10232-icon-service-App-Registrations.svg"
+  },
+  "app-service-builder": {
+    "file": "app-service-builder.svg",
+    "official_id": "039717636",
+    "official_name": "App Service Builder",
+    "source": "039717636-icon-service-App-Service-Builder.svg"
+  },
+  "app-service-certificates": {
+    "file": "app-service-certificates.svg",
+    "official_id": "00049",
+    "official_name": "App Service Certificates",
+    "source": "00049-icon-service-App-Service-Certificates.svg"
+  },
+  "app-service-domains": {
+    "file": "app-service-domains.svg",
+    "official_id": "00050",
+    "official_name": "App Service Domains",
+    "source": "00050-icon-service-App-Service-Domains.svg"
+  },
+  "app-service-environments": {
+    "file": "app-service-environments.svg",
+    "official_id": "10047",
+    "official_name": "App Service Environments",
+    "source": "10047-icon-service-App-Service-Environments.svg"
+  },
+  "app-service-plans": {
+    "file": "app-service-plans.svg",
+    "official_id": "00046",
+    "official_name": "App Service Plans",
+    "source": "00046-icon-service-App-Service-Plans.svg"
+  },
+  "app-services": {
+    "file": "app-services.svg",
+    "official_id": "10035",
+    "official_name": "App Services",
+    "source": "10035-icon-service-App-Services.svg"
+  },
+  "app-space": {
+    "file": "app-space.svg",
+    "official_id": "03397",
+    "official_name": "App Space",
+    "source": "03397-icon-service-App-Space.svg"
+  },
+  "app-space-component": {
+    "file": "app-space-component.svg",
+    "official_id": "03595",
+    "official_name": "App Space Component",
+    "source": "03595-icon-service-App-Space-Component.svg"
+  },
+  "applens": {
+    "file": "applens.svg",
+    "official_id": "02354",
+    "official_name": "Applens",
+    "source": "02354-icon-service-Applens.svg"
+  },
+  "application-gateway-containers": {
+    "file": "application-gateway-containers.svg",
+    "official_id": "03328",
+    "official_name": "Application Gateway Containers",
+    "source": "03328-icon-service-Application-Gateway-Containers.svg"
+  },
+  "application-gateways": {
+    "file": "application-gateways.svg",
+    "official_id": "10076",
+    "official_name": "Application Gateways",
+    "source": "10076-icon-service-Application-Gateways.svg"
+  },
+  "application-group": {
+    "file": "application-group.svg",
+    "official_id": "00329",
+    "official_name": "Application Group",
+    "source": "00329-icon-service-Application-Group.svg"
+  },
+  "application-insights": {
+    "file": "application-insights.svg",
+    "official_id": "00012",
+    "official_name": "Application Insights",
+    "source": "00012-icon-service-Application-Insights.svg"
+  },
+  "application-security-groups": {
+    "file": "application-security-groups.svg",
+    "official_id": "10244",
+    "official_name": "Application Security Groups",
+    "source": "10244-icon-service-Application-Security-Groups.svg"
+  },
+  "aquila": {
+    "file": "aquila.svg",
+    "official_id": "02625",
+    "official_name": "Aquila",
+    "source": "02625-icon-service-Aquila.svg"
+  },
+  "arc-data-services": {
+    "file": "arc-data-services.svg",
+    "official_id": "02356",
+    "official_name": "Arc Data services",
+    "source": "02356-icon-service-Arc-Data-services.svg"
+  },
+  "arc-kubernetes": {
+    "file": "arc-kubernetes.svg",
+    "official_id": "01088",
+    "official_name": "Arc Kubernetes",
+    "source": "01088-icon-service-Arc-Kubernetes.svg"
+  },
+  "arc-machines": {
+    "file": "arc-machines.svg",
+    "official_id": "01710",
+    "official_name": "Arc Machines",
+    "source": "01710-icon-service-Arc-Machines.svg"
+  },
+  "arc-postgresql": {
+    "file": "arc-postgresql.svg",
+    "official_id": "01848",
+    "official_name": "Arc PostgreSQL ",
+    "source": "01848-icon-service-Arc-PostgreSQL .svg"
+  },
+  "arc-sql-managed-instance": {
+    "file": "arc-sql-managed-instance.svg",
+    "official_id": "01849",
+    "official_name": "Arc SQL Managed Instance",
+    "source": "01849-icon-service-Arc-SQL-Managed-Instance.svg"
+  },
+  "arc-sql-server": {
+    "file": "arc-sql-server.svg",
+    "official_id": "01850",
+    "official_name": "Arc SQL Server",
+    "source": "01850-icon-service-Arc-SQL-Server.svg"
+  },
+  "atm-multistack": {
+    "file": "atm-multistack.svg",
+    "official_id": "03460",
+    "official_name": "ATM Multistack",
+    "source": "03460-icon-service-ATM-Multistack.svg"
+  },
+  "auto-scale": {
+    "file": "auto-scale.svg",
+    "official_id": "10832",
+    "official_name": "Auto Scale",
+    "source": "10832-icon-service-Auto-Scale.svg"
+  },
+  "automanaged-vm": {
+    "file": "automanaged-vm.svg",
+    "official_id": "02112",
+    "official_name": "Automanaged VM",
+    "source": "02112-icon-service-Automanaged-VM.svg"
+  },
+  "automation-accounts": {
+    "file": "automation-accounts.svg",
+    "official_id": "00022",
+    "official_name": "Automation Accounts",
+    "source": "00022-icon-service-Automation-Accounts.svg"
+  },
+  "availability-sets": {
+    "file": "availability-sets.svg",
+    "official_id": "10025",
+    "official_name": "Availability Sets",
+    "source": "10025-icon-service-Availability-Sets.svg"
+  },
+  "avs-vm": {
+    "file": "avs-vm.svg",
+    "official_id": "01846",
+    "official_name": "AVS VM",
+    "source": "01846-icon-service-AVS-VM.svg"
+  },
+  "azure-a": {
+    "file": "azure-a.svg",
+    "official_id": "10018",
+    "official_name": "Azure A",
+    "source": "10018-icon-service-Azure-A.svg"
+  },
+  "azure-access-point": {
+    "file": "azure-access-point.svg",
+    "official_id": "031193085",
+    "official_name": "Azure Access Point",
+    "source": "031193085-icon-service-Azure-Access-Point.svg"
+  },
+  "azure-ad-b2c": {
+    "file": "azure-ad-b2c.svg",
+    "official_id": "10228",
+    "official_name": "Azure AD B2C",
+    "source": "10228-icon-service-Azure-AD-B2C.svg"
+  },
+  "azure-ai-foundry-iq": {
+    "file": "azure-ai-foundry-iq.svg",
+    "official_id": "038470497",
+    "official_name": "Azure AI Foundry IQ",
+    "source": "038470497-icon-service-Azure-AI-Foundry-IQ.svg"
+  },
+  "azure-api-for-fhir": {
+    "file": "azure-api-for-fhir.svg",
+    "official_id": "10212",
+    "official_name": "Azure API for FHIR",
+    "source": "10212-icon-service-Azure-API-for-FHIR.svg"
+  },
+  "azure-app-testing": {
+    "file": "azure-app-testing.svg",
+    "official_id": "033805167",
+    "official_name": "Azure App Testing",
+    "source": "033805167-icon-service-Azure-App-Testing.svg"
+  },
+  "azure-applied-ai-services": {
+    "file": "azure-applied-ai-services.svg",
+    "official_id": "02749",
+    "official_name": "Azure Applied AI Services",
+    "source": "02749-icon-service-Azure-Applied-AI-Services.svg"
+  },
+  "azure-arc": {
+    "file": "azure-arc.svg",
+    "official_id": "00756",
+    "official_name": "Azure Arc",
+    "source": "00756-icon-service-Azure-Arc.svg"
+  },
+  "azure-backup-center": {
+    "file": "azure-backup-center.svg",
+    "official_id": "02360",
+    "official_name": "Azure Backup Center",
+    "source": "02360-icon-service-Azure-Backup-Center.svg"
+  },
+  "azure-blockchain-service": {
+    "file": "azure-blockchain-service.svg",
+    "official_id": "10366",
+    "official_name": "Azure Blockchain Service",
+    "source": "10366-icon-service-Azure-Blockchain-Service.svg"
+  },
+  "azure-center-for-sap": {
+    "file": "azure-center-for-sap.svg",
+    "official_id": "03090",
+    "official_name": "Azure Center for SAP",
+    "source": "03090-icon-service-Azure-Center-for-SAP.svg"
+  },
+  "azure-chaos-studio": {
+    "file": "azure-chaos-studio.svg",
+    "official_id": "02223",
+    "official_name": "Azure Chaos Studio",
+    "source": "02223-icon-service-Azure-Chaos-Studio.svg"
+  },
+  "azure-cloud-shell": {
+    "file": "azure-cloud-shell.svg",
+    "official_id": "00559",
+    "official_name": "Azure Cloud Shell",
+    "source": "00559-icon-service-Azure-Cloud-Shell.svg"
+  },
+  "azure-communication-services": {
+    "file": "azure-communication-services.svg",
+    "official_id": "00968",
+    "official_name": "Azure Communication Services",
+    "source": "00968-icon-service-Azure-Communication-Services.svg"
+  },
+  "azure-communications-gateway": {
+    "file": "azure-communications-gateway.svg",
+    "official_id": "03311",
+    "official_name": "Azure Communications Gateway",
+    "source": "03311-icon-service-Azure-Communications-Gateway.svg"
+  },
+  "azure-compute-galleries": {
+    "file": "azure-compute-galleries.svg",
+    "official_id": "02864",
+    "official_name": "Azure Compute Galleries",
+    "source": "02864-icon-service-Azure-Compute-Galleries.svg"
+  },
+  "azure-confidential-clean-rooms": {
+    "file": "azure-confidential-clean-rooms.svg",
+    "official_id": "036687350",
+    "official_name": "Azure Confidential Clean Rooms",
+    "source": "036687350-icon-service-Azure-Confidential-Clean-Rooms.svg"
+  },
+  "azure-consumption-commitment": {
+    "file": "azure-consumption-commitment.svg",
+    "official_id": "03495",
+    "official_name": "Azure Consumption Commitment",
+    "source": "03495-icon-service-Azure-Consumption-Commitment.svg"
+  },
+  "azure-container-storage": {
+    "file": "azure-container-storage.svg",
+    "official_id": "03401",
+    "official_name": "Azure Container Storage",
+    "source": "03401-icon-service-Azure-Container-Storage.svg"
+  },
+  "azure-cosmos-db": {
+    "file": "azure-cosmos-db.svg",
+    "official_id": "10121",
+    "official_name": "Azure Cosmos DB",
+    "source": "10121-icon-service-Azure-Cosmos-DB.svg"
+  },
+  "azure-data-catalog": {
+    "file": "azure-data-catalog.svg",
+    "official_id": "10216",
+    "official_name": "Azure Data Catalog",
+    "source": "10216-icon-service-Azure-Data-Catalog.svg"
+  },
+  "azure-data-explorer-clusters": {
+    "file": "azure-data-explorer-clusters.svg",
+    "official_id": "10145",
+    "official_name": "Azure Data Explorer Clusters",
+    "source": "10145-icon-service-Azure-Data-Explorer-Clusters.svg"
+  },
+  "azure-data-sharing": {
+    "file": "azure-data-sharing.svg",
+    "official_id": "035824068",
+    "official_name": "Azure Data Sharing",
+    "source": "035824068-icon-service-Azure-Data-Sharing.svg"
+  },
+  "azure-data-transfer": {
+    "file": "azure-data-transfer.svg",
+    "official_id": "033740592",
+    "official_name": "Azure Data Transfer",
+    "source": "033740592-icon-service-Azure-Data-Transfer.svg"
+  },
+  "azure-database-mariadb-server": {
+    "file": "azure-database-mariadb-server.svg",
+    "official_id": "10123",
+    "official_name": "Azure Database MariaDB Server",
+    "source": "10123-icon-service-Azure-Database-MariaDB-Server.svg"
+  },
+  "azure-database-migration-services": {
+    "file": "azure-database-migration-services.svg",
+    "official_id": "10133",
+    "official_name": "Azure Database Migration Services",
+    "source": "10133-icon-service-Azure-Database-Migration-Services.svg"
+  },
+  "azure-database-mysql-server": {
+    "file": "azure-database-mysql-server.svg",
+    "official_id": "10122",
+    "official_name": "Azure Database MySQL Server",
+    "source": "10122-icon-service-Azure-Database-MySQL-Server.svg"
+  },
+  "azure-database-postgresql-server": {
+    "file": "azure-database-postgresql-server.svg",
+    "official_id": "10131",
+    "official_name": "Azure Database PostgreSQL Server",
+    "source": "10131-icon-service-Azure-Database-PostgreSQL-Server.svg"
+  },
+  "azure-database-postgresql-server-group": {
+    "file": "azure-database-postgresql-server-group.svg",
+    "official_id": "02827",
+    "official_name": "Azure Database PostgreSQL Server Group",
+    "source": "02827-icon-service-Azure-Database-PostgreSQL-Server-Group.svg"
+  },
+  "azure-databox-gateway": {
+    "file": "azure-databox-gateway.svg",
+    "official_id": "00691",
+    "official_name": "Azure Databox Gateway",
+    "source": "00691-icon-service-Azure-Databox-Gateway.svg"
+  },
+  "azure-databricks": {
+    "file": "azure-databricks.svg",
+    "official_id": "10787",
+    "official_name": "Azure Databricks",
+    "source": "10787-icon-service-Azure-Databricks.svg"
+  },
+  "azure-deployment-environments": {
+    "file": "azure-deployment-environments.svg",
+    "official_id": "03251",
+    "official_name": "Azure Deployment Environments",
+    "source": "03251-icon-service-Azure-Deployment-Environments.svg"
+  },
+  "azure-dev-tunnels": {
+    "file": "azure-dev-tunnels.svg",
+    "official_id": "03308",
+    "official_name": "Azure Dev Tunnels",
+    "source": "03308-icon-service-Azure-Dev-Tunnels.svg"
+  },
+  "azure-device-registry": {
+    "file": "azure-device-registry.svg",
+    "official_id": "039729786",
+    "official_name": "Azure Device Registry",
+    "source": "039729786-icon-service-Azure-Device-Registry.svg"
+  },
+  "azure-devops": {
+    "file": "azure-devops.svg",
+    "official_id": "10261",
+    "official_name": "Azure DevOps",
+    "source": "10261-icon-service-Azure-DevOps.svg"
+  },
+  "azure-documentdb": {
+    "file": "azure-documentdb.svg",
+    "official_id": "035656437",
+    "official_name": "Azure DocumentDB",
+    "source": "035656437-icon-service-Azure-DocumentDB.svg"
+  },
+  "azure-edge-hardware-center": {
+    "file": "azure-edge-hardware-center.svg",
+    "official_id": "02810",
+    "official_name": "Azure Edge Hardware Center",
+    "source": "02810-icon-service-Azure-Edge-Hardware-Center.svg"
+  },
+  "azure-enclaves": {
+    "file": "azure-enclaves.svg",
+    "official_id": "03394",
+    "official_name": "Azure Enclaves",
+    "source": "03394-icon-service-Azure-Enclaves.svg"
+  },
+  "azure-encrypted-transport": {
+    "file": "azure-encrypted-transport.svg",
+    "official_id": "038806325",
+    "official_name": "Azure Encrypted Transport",
+    "source": "038806325-icon-service-Azure-Encrypted-Transport.svg"
+  },
+  "azure-experimentation-studio": {
+    "file": "azure-experimentation-studio.svg",
+    "official_id": "01239",
+    "official_name": "Azure Experimentation Studio",
+    "source": "01239-icon-service-Azure-Experimentation-Studio.svg"
+  },
+  "azure-files": {
+    "file": "azure-files.svg",
+    "official_id": "10400",
+    "official_name": "Azure Fileshares",
+    "source": "10400-icon-service-Azure-Fileshares.svg"
+  },
+  "azure-fileshares": {
+    "file": "azure-fileshares.svg",
+    "official_id": "10400",
+    "official_name": "Azure Fileshares",
+    "source": "10400-icon-service-Azure-Fileshares.svg"
+  },
+  "azure-firewall-manager": {
+    "file": "azure-firewall-manager.svg",
+    "official_id": "00271",
+    "official_name": "Azure Firewall Manager",
+    "source": "00271-icon-service-Azure-Firewall-Manager.svg"
+  },
+  "azure-firewall-policy": {
+    "file": "azure-firewall-policy.svg",
+    "official_id": "00272",
+    "official_name": "Azure Firewall Policy",
+    "source": "00272-icon-service-Azure-Firewall-Policy.svg"
+  },
+  "azure-hcp-cache": {
+    "file": "azure-hcp-cache.svg",
+    "official_id": "00776",
+    "official_name": "Azure HCP Cache",
+    "source": "00776-icon-service-Azure-HCP-Cache.svg"
+  },
+  "azure-horizondb": {
+    "file": "azure-horizondb.svg",
+    "official_id": "038749693",
+    "official_name": "Azure HorizonDB",
+    "source": "038749693-icon-service-Azure-HorizonDB.svg"
+  },
+  "azure-hpc-workbenches": {
+    "file": "azure-hpc-workbenches.svg",
+    "official_id": "02518",
+    "official_name": "Azure HPC Workbenches",
+    "source": "02518-icon-service-Azure-HPC-Workbenches.svg"
+  },
+  "azure-hybrid-center": {
+    "file": "azure-hybrid-center.svg",
+    "official_id": "02573",
+    "official_name": "Azure Hybrid Center",
+    "source": "02573-icon-service-Azure-Hybrid-Center.svg"
+  },
+  "azure-information-protection": {
+    "file": "azure-information-protection.svg",
+    "official_id": "10229",
+    "official_name": "Azure Information Protection",
+    "source": "10229-icon-service-Azure-Information-Protection.svg"
+  },
+  "azure-iot-operations": {
+    "file": "azure-iot-operations.svg",
+    "official_id": "03485",
+    "official_name": "Azure IoT Operations",
+    "source": "03485-icon-service-Azure-IoT-Operations.svg"
+  },
+  "azure-lighthouse": {
+    "file": "azure-lighthouse.svg",
+    "official_id": "00471",
+    "official_name": "Azure Lighthouse",
+    "source": "00471-icon-service-Azure-Lighthouse.svg"
+  },
+  "azure-linux": {
+    "file": "azure-linux.svg",
+    "official_id": "03645",
+    "official_name": "Azure Linux",
+    "source": "03645-icon-service-Azure-Linux.svg"
+  },
+  "azure-load-testing": {
+    "file": "azure-load-testing.svg",
+    "official_id": "02944",
+    "official_name": "Azure Load Testing",
+    "source": "02944-icon-service-Azure-Load-Testing.svg"
+  },
+  "azure-local": {
+    "file": "azure-local.svg",
+    "official_id": "033745116",
+    "official_name": "Azure Local",
+    "source": "033745116-icon-service-Azure-Local.svg"
+  },
+  "azure-machine-learning": {
+    "file": "azure-machine-learning.svg",
+    "official_id": "038470510",
+    "official_name": "Azure Machine Learning",
+    "source": "038470510-icon-service-Azure-Machine-Learning.svg"
+  },
+  "azure-managed-grafana": {
+    "file": "azure-managed-grafana.svg",
+    "official_id": "02905",
+    "official_name": "Azure Managed Grafana",
+    "source": "02905-icon-service-Azure-Managed-Grafana.svg"
+  },
+  "azure-managed-redis": {
+    "file": "azure-managed-redis.svg",
+    "official_id": "03675",
+    "official_name": "Azure Managed Redis",
+    "source": "03675-icon-service-Azure-Managed-Redis.svg"
+  },
+  "azure-maps-accounts": {
+    "file": "azure-maps-accounts.svg",
+    "official_id": "10185",
+    "official_name": "Azure Maps Accounts",
+    "source": "10185-icon-service-Azure-Maps-Accounts.svg"
+  },
+  "azure-media-service": {
+    "file": "azure-media-service.svg",
+    "official_id": "10309",
+    "official_name": "Azure Media Service",
+    "source": "10309-icon-service-Azure-Media-Service.svg"
+  },
+  "azure-migrate": {
+    "file": "azure-migrate.svg",
+    "official_id": "10281",
+    "official_name": "Azure Migrate",
+    "source": "10281-icon-service-Azure-Migrate.svg"
+  },
+  "azure-monitor-dashboard": {
+    "file": "azure-monitor-dashboard.svg",
+    "official_id": "02488",
+    "official_name": "Azure Monitor Dashboard",
+    "source": "02488-icon-service-Azure-Monitor-Dashboard.svg"
+  },
+  "azure-monitor-pipeline": {
+    "file": "azure-monitor-pipeline.svg",
+    "official_id": "03585",
+    "official_name": "Azure Monitor Pipeline",
+    "source": "03585-icon-service-Azure-Monitor-Pipeline.svg"
+  },
+  "azure-monitors-for-sap-solutions": {
+    "file": "azure-monitors-for-sap-solutions.svg",
+    "official_id": "00438",
+    "official_name": "Azure Monitors for SAP Solutions",
+    "source": "00438-icon-service-Azure-Monitors-for-SAP-Solutions.svg"
+  },
+  "azure-netapp-files": {
+    "file": "azure-netapp-files.svg",
+    "official_id": "10096",
+    "official_name": "Azure NetApp Files",
+    "source": "10096-icon-service-Azure-NetApp-Files.svg"
+  },
+  "azure-network-function-manager": {
+    "file": "azure-network-function-manager.svg",
+    "official_id": "02740",
+    "official_name": "Azure Network Function Manager",
+    "source": "02740-icon-service-Azure-Network-Function-Manager.svg"
+  },
+  "azure-network-function-manager-functions": {
+    "file": "azure-network-function-manager-functions.svg",
+    "official_id": "01001",
+    "official_name": "Azure Network Function Manager Functions",
+    "source": "01001-icon-service-Azure-Network-Function-Manager-Functions.svg"
+  },
+  "azure-object-understanding": {
+    "file": "azure-object-understanding.svg",
+    "official_id": "01688",
+    "official_name": "Azure Object Understanding",
+    "source": "01688-icon-service-Azure-Object-Understanding.svg"
+  },
+  "azure-openai": {
+    "file": "azure-openai.svg",
+    "official_id": "03438",
+    "official_name": "Azure OpenAI",
+    "source": "03438-icon-service-Azure-OpenAI.svg"
+  },
+  "azure-operator-5g-core": {
+    "file": "azure-operator-5g-core.svg",
+    "official_id": "03248",
+    "official_name": "Azure Operator 5G Core",
+    "source": "03248-icon-service-Azure-Operator-5G-Core.svg"
+  },
+  "azure-operator-insights": {
+    "file": "azure-operator-insights.svg",
+    "official_id": "03333",
+    "official_name": "Azure Operator Insights",
+    "source": "03333-icon-service-Azure-Operator-Insights.svg"
+  },
+  "azure-operator-nexus": {
+    "file": "azure-operator-nexus.svg",
+    "official_id": "03324",
+    "official_name": "Azure Operator Nexus",
+    "source": "03324-icon-service-Azure-Operator-Nexus.svg"
+  },
+  "azure-operator-service-manager": {
+    "file": "azure-operator-service-manager.svg",
+    "official_id": "03334",
+    "official_name": "Azure Operator Service Manager",
+    "source": "03334-icon-service-Azure-Operator-Service-Manager.svg"
+  },
+  "azure-orbital": {
+    "file": "azure-orbital.svg",
+    "official_id": "02697",
+    "official_name": "Azure Orbital",
+    "source": "02697-icon-service-Azure-Orbital.svg"
+  },
+  "azure-programmable-connectivity": {
+    "file": "azure-programmable-connectivity.svg",
+    "official_id": "03347",
+    "official_name": "Azure Programmable Connectivity",
+    "source": "03347-icon-service-Azure-Programmable-Connectivity.svg"
+  },
+  "azure-quotas": {
+    "file": "azure-quotas.svg",
+    "official_id": "02951",
+    "official_name": "Azure Quotas",
+    "source": "02951-icon-service-Azure-Quotas.svg"
+  },
+  "azure-red-hat-openshift": {
+    "file": "azure-red-hat-openshift.svg",
+    "official_id": "03331",
+    "official_name": "Azure Red Hat OpenShift",
+    "source": "03331-icon-service-Azure-Red-Hat-OpenShift.svg"
+  },
+  "azure-sentinel": {
+    "file": "azure-sentinel.svg",
+    "official_id": "10248",
+    "official_name": "Azure Sentinel",
+    "source": "10248-icon-service-Azure-Sentinel.svg"
+  },
+  "azure-service-bus": {
+    "file": "azure-service-bus.svg",
+    "official_id": "10836",
+    "official_name": "Azure Service Bus",
+    "source": "10836-icon-service-Azure-Service-Bus.svg"
+  },
+  "azure-sphere": {
+    "file": "azure-sphere.svg",
+    "official_id": "10190",
+    "official_name": "Azure Sphere",
+    "source": "10190-icon-service-Azure-Sphere.svg"
+  },
+  "azure-spring-apps": {
+    "file": "azure-spring-apps.svg",
+    "official_id": "10370",
+    "official_name": "Azure Spring Apps",
+    "source": "10370-icon-service-Azure-Spring-Apps.svg"
+  },
+  "azure-sql": {
+    "file": "azure-sql.svg",
+    "official_id": "02390",
+    "official_name": "Azure SQL",
+    "source": "02390-icon-service-Azure-SQL.svg"
+  },
+  "azure-sql-edge": {
+    "file": "azure-sql-edge.svg",
+    "official_id": "02750",
+    "official_name": "Azure SQL Edge",
+    "source": "02750-icon-service-Azure-SQL-Edge.svg"
+  },
+  "azure-sql-server-stretch-databases": {
+    "file": "azure-sql-server-stretch-databases.svg",
+    "official_id": "10137",
+    "official_name": "Azure SQL Server Stretch Databases",
+    "source": "10137-icon-service-Azure-SQL-Server-Stretch-Databases.svg"
+  },
+  "azure-sql-vm": {
+    "file": "azure-sql-vm.svg",
+    "official_id": "10124",
+    "official_name": "Azure SQL VM",
+    "source": "10124-icon-service-Azure-SQL-VM.svg"
+  },
+  "azure-stack-hci-sizer": {
+    "file": "azure-stack-hci-sizer.svg",
+    "official_id": "03293",
+    "official_name": "Azure Stack HCI Sizer",
+    "source": "03293-icon-service-Azure-Stack-HCI-Sizer.svg"
+  },
+  "azure-storage-mover": {
+    "file": "azure-storage-mover.svg",
+    "official_id": "03091",
+    "official_name": "Azure Storage Mover",
+    "source": "03091-icon-service-Azure-Storage-Mover.svg"
+  },
+  "azure-support-center-blue": {
+    "file": "azure-support-center-blue.svg",
+    "official_id": "02507",
+    "official_name": "Azure Support Center Blue",
+    "source": "02507-icon-service-Azure-Support-Center-Blue.svg"
+  },
+  "azure-sustainability": {
+    "file": "azure-sustainability.svg",
+    "official_id": "03314",
+    "official_name": "Azure Sustainability",
+    "source": "03314-icon-service-Azure-Sustainability.svg"
+  },
+  "azure-synapse-analytics": {
+    "file": "azure-synapse-analytics.svg",
+    "official_id": "00606",
+    "official_name": "Azure Synapse Analytics",
+    "source": "00606-icon-service-Azure-Synapse-Analytics.svg"
+  },
+  "azure-token-service": {
+    "file": "azure-token-service.svg",
+    "official_id": "10367",
+    "official_name": "Azure Token Service",
+    "source": "10367-icon-service-Azure-Token-Service.svg"
+  },
+  "azure-video-indexer": {
+    "file": "azure-video-indexer.svg",
+    "official_id": "01800",
+    "official_name": "Azure Video Indexer",
+    "source": "01800-icon-service-Azure-Video-Indexer.svg"
+  },
+  "azure-virtual-desktop": {
+    "file": "azure-virtual-desktop.svg",
+    "official_id": "00327",
+    "official_name": "Azure Virtual Desktop",
+    "source": "00327-icon-service-Azure-Virtual-Desktop.svg"
+  },
+  "azure-vmware-solution": {
+    "file": "azure-vmware-solution.svg",
+    "official_id": "01219",
+    "official_name": "Azure VMware Solution",
+    "source": "01219-icon-service-Azure-VMware-Solution.svg"
+  },
+  "azure-workbooks": {
+    "file": "azure-workbooks.svg",
+    "official_id": "02189",
+    "official_name": "Azure Workbooks",
+    "source": "02189-icon-service-Azure-Workbooks.svg"
+  },
+  "azureattestation": {
+    "file": "azureattestation.svg",
+    "official_id": "10422",
+    "official_name": "AzureAttestation",
+    "source": "10422-icon-service-AzureAttestation.svg"
+  },
+  "azurite": {
+    "file": "azurite.svg",
+    "official_id": "02842",
+    "official_name": "Azurite",
+    "source": "02842-icon-service-Azurite.svg"
+  },
+  "backlog": {
+    "file": "backlog.svg",
+    "official_id": "10853",
+    "official_name": "Backlog",
+    "source": "10853-icon-service-Backlog.svg"
+  },
+  "backup": {
+    "file": "backup.svg",
+    "official_id": "00017",
+    "official_name": "Recovery Services Vaults",
+    "source": "00017-icon-service-Recovery-Services-Vaults.svg"
+  },
+  "backup-vault": {
+    "file": "backup-vault.svg",
+    "official_id": "02361",
+    "official_name": "Backup Vault",
+    "source": "02361-icon-service-Backup-Vault.svg"
+  },
+  "bare-metal-infrastructure": {
+    "file": "bare-metal-infrastructure.svg",
+    "official_id": "02561",
+    "official_name": "Bare Metal Infrastructure",
+    "source": "02561-icon-service-Bare-Metal-Infrastructure.svg"
+  },
+  "bastions": {
+    "file": "bastions.svg",
+    "official_id": "02422",
+    "official_name": "Bastions",
+    "source": "02422-icon-service-Bastions.svg"
+  },
+  "batch-accounts": {
+    "file": "batch-accounts.svg",
+    "official_id": "10031",
+    "official_name": "Batch Accounts",
+    "source": "10031-icon-service-Batch-Accounts.svg"
+  },
+  "batch-ai": {
+    "file": "batch-ai.svg",
+    "official_id": "00028",
+    "official_name": "Batch AI",
+    "source": "00028-icon-service-Batch-AI.svg"
+  },
+  "biz-talk": {
+    "file": "biz-talk.svg",
+    "official_id": "10779",
+    "official_name": "Biz Talk",
+    "source": "10779-icon-service-Biz-Talk.svg"
+  },
+  "blob-block": {
+    "file": "blob-block.svg",
+    "official_id": "10780",
+    "official_name": "Blob Block",
+    "source": "10780-icon-service-Blob-Block.svg"
+  },
+  "blob-page": {
+    "file": "blob-page.svg",
+    "official_id": "10781",
+    "official_name": "Blob Page",
+    "source": "10781-icon-service-Blob-Page.svg"
+  },
+  "blockchain-applications": {
+    "file": "blockchain-applications.svg",
+    "official_id": "10210",
+    "official_name": "Blockchain Applications",
+    "source": "10210-icon-service-Blockchain-Applications.svg"
+  },
+  "blueprints": {
+    "file": "blueprints.svg",
+    "official_id": "00006",
+    "official_name": "Blueprints",
+    "source": "00006-icon-service-Blueprints.svg"
+  },
+  "bonsai": {
+    "file": "bonsai.svg",
+    "official_id": "03337",
+    "official_name": "Bonsai",
+    "source": "03337-icon-service-Bonsai.svg"
+  },
+  "bot-services": {
+    "file": "bot-services.svg",
+    "official_id": "10165",
+    "official_name": "Bot Services",
+    "source": "10165-icon-service-Bot-Services.svg"
+  },
+  "branch": {
+    "file": "branch.svg",
+    "official_id": "10782",
+    "official_name": "Branch",
+    "source": "10782-icon-service-Branch.svg"
+  },
+  "breeze": {
+    "file": "breeze.svg",
+    "official_id": "03633",
+    "official_name": "Breeze",
+    "source": "03633-icon-service-Breeze.svg"
+  },
+  "browser": {
+    "file": "browser.svg",
+    "official_id": "10783",
+    "official_name": "Browser",
+    "source": "10783-icon-service-Browser.svg"
+  },
+  "bug": {
+    "file": "bug.svg",
+    "official_id": "10784",
+    "official_name": "Bug",
+    "source": "10784-icon-service-Bug.svg"
+  },
+  "builds": {
+    "file": "builds.svg",
+    "official_id": "10785",
+    "official_name": "Builds",
+    "source": "10785-icon-service-Builds.svg"
+  },
+  "business-process-tracking": {
+    "file": "business-process-tracking.svg",
+    "official_id": "03637",
+    "official_name": "Business Process Tracking",
+    "source": "03637-icon-service-Business-Process-Tracking.svg"
+  },
+  "cache": {
+    "file": "cache.svg",
+    "official_id": "10786",
+    "official_name": "Cache",
+    "source": "10786-icon-service-Cache.svg"
+  },
+  "cache-redis": {
+    "file": "cache-redis.svg",
+    "official_id": "10137",
+    "official_name": "Cache Redis",
+    "source": "10137-icon-service-Cache-Redis.svg"
+  },
+  "capacity-reservation-groups": {
+    "file": "capacity-reservation-groups.svg",
+    "official_id": "02732",
+    "official_name": "Capacity Reservation Groups",
+    "source": "02732-icon-service-Capacity-Reservation-Groups.svg"
+  },
+  "cdn-profiles": {
+    "file": "cdn-profiles.svg",
+    "official_id": "00056",
+    "official_name": "CDN Profiles",
+    "source": "00056-icon-service-CDN-Profiles.svg"
+  },
+  "central-service-instance-for-sap": {
+    "file": "central-service-instance-for-sap.svg",
+    "official_id": "03092",
+    "official_name": "Central Service Instance For SAP",
+    "source": "03092-icon-service-Central-Service-Instance-For-SAP.svg"
+  },
+  "ceres": {
+    "file": "ceres.svg",
+    "official_id": "02828",
+    "official_name": "Ceres",
+    "source": "02828-icon-service-Ceres.svg"
+  },
+  "change-analysis": {
+    "file": "change-analysis.svg",
+    "official_id": "00563",
+    "official_name": "Change Analysis",
+    "source": "00563-icon-service-Change-Analysis.svg"
+  },
+  "client-apps": {
+    "file": "client-apps.svg",
+    "official_id": "10331",
+    "official_name": "Client Apps",
+    "source": "10331-icon-service-Client-Apps.svg"
+  },
+  "cloud-services-classic": {
+    "file": "cloud-services-classic.svg",
+    "official_id": "10030",
+    "official_name": "Cloud Services (Classic)",
+    "source": "10030-icon-service-Cloud-Services-(Classic).svg"
+  },
+  "cloud-services-extended-support": {
+    "file": "cloud-services-extended-support.svg",
+    "official_id": "02505",
+    "official_name": "Cloud Services (extended support)",
+    "source": "02505-icon-service-Cloud-Services-(extended-support).svg"
+  },
+  "cloudtest": {
+    "file": "cloudtest.svg",
+    "official_id": "02373",
+    "official_name": "CloudTest",
+    "source": "02373-icon-service-CloudTest.svg"
+  },
+  "code": {
+    "file": "code.svg",
+    "official_id": "10787",
+    "official_name": "Code",
+    "source": "10787-icon-service-Code.svg"
+  },
+  "code-optimization": {
+    "file": "code-optimization.svg",
+    "official_id": "03455",
+    "official_name": "Code Optimization",
+    "source": "03455-icon-service-Code-Optimization.svg"
+  },
+  "cognitive-search": {
+    "file": "cognitive-search.svg",
+    "official_id": "10044",
+    "official_name": "Cognitive Search",
+    "source": "10044-icon-service-Cognitive-Search.svg"
+  },
+  "cognitive-services": {
+    "file": "cognitive-services.svg",
+    "official_id": "10162",
+    "official_name": "Cognitive Services",
+    "source": "10162-icon-service-Cognitive-Services.svg"
+  },
+  "cognitive-services-decisions": {
+    "file": "cognitive-services-decisions.svg",
+    "official_id": "03173",
+    "official_name": "Cognitive Services Decisions",
+    "source": "03173-icon-service-Cognitive-Services-Decisions.svg"
+  },
+  "collaborative-service": {
+    "file": "collaborative-service.svg",
+    "official_id": "01038",
+    "official_name": "Collaborative Service",
+    "source": "01038-icon-service-Collaborative-Service.svg"
+  },
+  "commit": {
+    "file": "commit.svg",
+    "official_id": "10788",
+    "official_name": "Commit",
+    "source": "10788-icon-service-Commit.svg"
+  },
+  "community-images": {
+    "file": "community-images.svg",
+    "official_id": "02865",
+    "official_name": "Community Images",
+    "source": "02865-icon-service-Community-Images.svg"
+  },
+  "compliance": {
+    "file": "compliance.svg",
+    "official_id": "00011",
+    "official_name": "Compliance",
+    "source": "00011-icon-service-Compliance.svg"
+  },
+  "compliance-center": {
+    "file": "compliance-center.svg",
+    "official_id": "02931",
+    "official_name": "Compliance Center",
+    "source": "02931-icon-service-Compliance-Center.svg"
+  },
+  "compute-fleet": {
+    "file": "compute-fleet.svg",
+    "official_id": "03487",
+    "official_name": "Compute Fleet",
+    "source": "03487-icon-service-Compute-Fleet.svg"
+  },
+  "computer-vision": {
+    "file": "computer-vision.svg",
+    "official_id": "00792",
+    "official_name": "Computer Vision",
+    "source": "00792-icon-service-Computer-Vision.svg"
+  },
+  "conditional-access": {
+    "file": "conditional-access.svg",
+    "official_id": "10233",
+    "official_name": "Conditional Access",
+    "source": "10233-icon-service-Conditional-Access.svg"
+  },
+  "confidential-ledgers": {
+    "file": "confidential-ledgers.svg",
+    "official_id": "02668",
+    "official_name": "Confidential Ledgers",
+    "source": "02668-icon-service-Confidential-Ledgers.svg"
+  },
+  "connected-cache": {
+    "file": "connected-cache.svg",
+    "official_id": "02509",
+    "official_name": "Connected Cache",
+    "source": "02509-icon-service-Connected-Cache.svg"
+  },
+  "connected-vehicle-platform": {
+    "file": "connected-vehicle-platform.svg",
+    "official_id": "02573",
+    "official_name": "Connected Vehicle Platform",
+    "source": "02573-icon-service-Connected-Vehicle-Platform.svg"
+  },
+  "connections": {
+    "file": "connections.svg",
+    "official_id": "10081",
+    "official_name": "Connections",
+    "source": "10081-icon-service-Connections.svg"
+  },
+  "consortium": {
+    "file": "consortium.svg",
+    "official_id": "10375",
+    "official_name": "Consortium",
+    "source": "10375-icon-service-Consortium.svg"
+  },
+  "container-apps": {
+    "file": "container-apps.svg",
+    "official_id": "02884",
+    "official_name": "Worker Container App",
+    "source": "02884-icon-service-Worker-Container-App.svg"
+  },
+  "container-apps-environments": {
+    "file": "container-apps-environments.svg",
+    "official_id": "02989",
+    "official_name": "Container Apps Environments",
+    "source": "02989-icon-service-Container-Apps-Environments.svg"
+  },
+  "container-apps-sandboxes": {
+    "file": "container-apps-sandboxes.svg",
+    "official_id": "038647133",
+    "official_name": "ACA Sandboxes",
+    "source": "038647133-icon-service-ACA-Sandboxes.svg"
+  },
+  "container-instances": {
+    "file": "container-instances.svg",
+    "official_id": "10104",
+    "official_name": "Container Instances",
+    "source": "10104-icon-service-Container-Instances.svg"
+  },
+  "container-registries": {
+    "file": "container-registries.svg",
+    "official_id": "10105",
+    "official_name": "Container Registries",
+    "source": "10105-icon-service-Container-Registries.svg"
+  },
+  "container-services-deprecated": {
+    "file": "container-services-deprecated.svg",
+    "official_id": "10049",
+    "official_name": "Container Services (Deprecated)",
+    "source": "10049-icon-service-Container-Services-(Deprecated).svg"
+  },
+  "content-moderators": {
+    "file": "content-moderators.svg",
+    "official_id": "00795",
+    "official_name": "Content Moderators",
+    "source": "00795-icon-service-Content-Moderators.svg"
+  },
+  "content-safety": {
+    "file": "content-safety.svg",
+    "official_id": "03390",
+    "official_name": "Content Safety",
+    "source": "03390-icon-service-Content-Safety.svg"
+  },
+  "controls": {
+    "file": "controls.svg",
+    "official_id": "10789",
+    "official_name": "Controls",
+    "source": "10789-icon-service-Controls.svg"
+  },
+  "controls-horizontal": {
+    "file": "controls-horizontal.svg",
+    "official_id": "10790",
+    "official_name": "Controls Horizontal",
+    "source": "10790-icon-service-Controls-Horizontal.svg"
+  },
+  "cosmos-db": {
+    "file": "cosmos-db.svg",
+    "official_id": "10121",
+    "official_name": "Azure Cosmos DB",
+    "source": "10121-icon-service-Azure-Cosmos-DB.svg"
+  },
+  "cost-alerts": {
+    "file": "cost-alerts.svg",
+    "official_id": "10791",
+    "official_name": "Cost Alerts",
+    "source": "10791-icon-service-Cost-Alerts.svg"
+  },
+  "cost-analysis": {
+    "file": "cost-analysis.svg",
+    "official_id": "10792",
+    "official_name": "Cost Analysis",
+    "source": "10792-icon-service-Cost-Analysis.svg"
+  },
+  "cost-budgets": {
+    "file": "cost-budgets.svg",
+    "official_id": "10793",
+    "official_name": "Cost Budgets",
+    "source": "10793-icon-service-Cost-Budgets.svg"
+  },
+  "cost-export": {
+    "file": "cost-export.svg",
+    "official_id": "00913",
+    "official_name": "Cost Export",
+    "source": "00913-icon-service-Cost-Export.svg"
+  },
+  "cost-management": {
+    "file": "cost-management.svg",
+    "official_id": "00004",
+    "official_name": "Cost Management and Billing",
+    "source": "00004-icon-service-Cost-Management-and-Billing.svg"
+  },
+  "cost-management-10019": {
+    "file": "cost-management-10019.svg",
+    "official_id": "10019",
+    "official_name": "Cost Management",
+    "source": "10019-icon-service-Cost-Management.svg"
+  },
+  "cost-management-and-billing": {
+    "file": "cost-management-and-billing.svg",
+    "official_id": "00004",
+    "official_name": "Cost Management and Billing",
+    "source": "00004-icon-service-Cost-Management-and-Billing.svg"
+  },
+  "counter": {
+    "file": "counter.svg",
+    "official_id": "10794",
+    "official_name": "Counter",
+    "source": "10794-icon-service-Counter.svg"
+  },
+  "cubes": {
+    "file": "cubes.svg",
+    "official_id": "10795",
+    "official_name": "Cubes",
+    "source": "10795-icon-service-Cubes.svg"
+  },
+  "custom-ip-prefix": {
+    "file": "custom-ip-prefix.svg",
+    "official_id": "02654",
+    "official_name": "Custom IP Prefix",
+    "source": "02654-icon-service-Custom-IP-Prefix.svg"
+  },
+  "custom-vision": {
+    "file": "custom-vision.svg",
+    "official_id": "00793",
+    "official_name": "Custom Vision",
+    "source": "00793-icon-service-Custom-Vision.svg"
+  },
+  "customer-lockbox-for-microsoft-azure": {
+    "file": "customer-lockbox-for-microsoft-azure.svg",
+    "official_id": "10314",
+    "official_name": "Customer Lockbox for Microsoft Azure",
+    "source": "10314-icon-service-Customer-Lockbox-for-Microsoft-Azure.svg"
+  },
+  "dashboard": {
+    "file": "dashboard.svg",
+    "official_id": "10015",
+    "official_name": "Dashboard",
+    "source": "10015-icon-service-Dashboard.svg"
+  },
+  "dashboard-hub": {
+    "file": "dashboard-hub.svg",
+    "official_id": "01757",
+    "official_name": "Dashboard Hub",
+    "source": "01757-icon-service-Dashboard-Hub.svg"
+  },
+  "data-box": {
+    "file": "data-box.svg",
+    "official_id": "10094",
+    "official_name": "Data Box",
+    "source": "10094-icon-service-Data-Box.svg"
+  },
+  "data-collection-rules": {
+    "file": "data-collection-rules.svg",
+    "official_id": "01857",
+    "official_name": "Data Collection Rules",
+    "source": "01857-icon-service-Data-Collection-Rules.svg"
+  },
+  "data-explorer": {
+    "file": "data-explorer.svg",
+    "official_id": "10145",
+    "official_name": "Azure Data Explorer Clusters",
+    "source": "10145-icon-service-Azure-Data-Explorer-Clusters.svg"
+  },
+  "data-factories": {
+    "file": "data-factories.svg",
+    "official_id": "10126",
+    "official_name": "Data Factories",
+    "source": "10126-icon-service-Data-Factories.svg"
+  },
+  "data-factory": {
+    "file": "data-factory.svg",
+    "official_id": "10126",
+    "official_name": "Data Factories",
+    "source": "10126-icon-service-Data-Factories.svg"
+  },
+  "data-lake-analytics": {
+    "file": "data-lake-analytics.svg",
+    "official_id": "10143",
+    "official_name": "Data Lake Analytics",
+    "source": "10143-icon-service-Data-Lake-Analytics.svg"
+  },
+  "data-lake-storage": {
+    "file": "data-lake-storage.svg",
+    "official_id": "10090",
+    "official_name": "Data Lake Storage Gen1",
+    "source": "10090-icon-service-Data-Lake-Storage-Gen1.svg"
+  },
+  "data-lake-storage-gen1": {
+    "file": "data-lake-storage-gen1.svg",
+    "official_id": "10090",
+    "official_name": "Data Lake Storage Gen1",
+    "source": "10090-icon-service-Data-Lake-Storage-Gen1.svg"
+  },
+  "data-lake-store-gen1": {
+    "file": "data-lake-store-gen1.svg",
+    "official_id": "10150",
+    "official_name": "Data Lake Store Gen1",
+    "source": "10150-icon-service-Data-Lake-Store-Gen1.svg"
+  },
+  "data-share-invitations": {
+    "file": "data-share-invitations.svg",
+    "official_id": "10097",
+    "official_name": "Data Share Invitations",
+    "source": "10097-icon-service-Data-Share-Invitations.svg"
+  },
+  "data-shares": {
+    "file": "data-shares.svg",
+    "official_id": "10098",
+    "official_name": "Data Shares",
+    "source": "10098-icon-service-Data-Shares.svg"
+  },
+  "data-virtualization": {
+    "file": "data-virtualization.svg",
+    "official_id": "029203566",
+    "official_name": "Data Virtualization",
+    "source": "029203566-icon-service-Data-Virtualization.svg"
+  },
+  "database-instance-for-sap": {
+    "file": "database-instance-for-sap.svg",
+    "official_id": "03175",
+    "official_name": "Database Instance For SAP",
+    "source": "03175-icon-service-Database-Instance-For-SAP.svg"
+  },
+  "databricks": {
+    "file": "databricks.svg",
+    "official_id": "10787",
+    "official_name": "Azure Databricks",
+    "source": "10787-icon-service-Azure-Databricks.svg"
+  },
+  "ddos-custom-policy": {
+    "file": "ddos-custom-policy.svg",
+    "official_id": "035556610",
+    "official_name": "DDoS Custom Policy",
+    "source": "035556610-icon-service-DDoS-Custom-Policy.svg"
+  },
+  "ddos-protection-plans": {
+    "file": "ddos-protection-plans.svg",
+    "official_id": "10072",
+    "official_name": "DDoS Protection Plans",
+    "source": "10072-icon-service-DDoS-Protection-Plans.svg"
+  },
+  "dedicated-hsm": {
+    "file": "dedicated-hsm.svg",
+    "official_id": "02322",
+    "official_name": "Dedicated HSM",
+    "source": "02322-icon-service-Dedicated-HSM.svg"
+  },
+  "defender": {
+    "file": "defender.svg",
+    "official_id": "10241",
+    "official_name": "Microsoft Defender for Cloud",
+    "source": "10241-icon-service-Microsoft-Defender-for-Cloud.svg"
+  },
+  "defender-cm-local-manager": {
+    "file": "defender-cm-local-manager.svg",
+    "official_id": "03402",
+    "official_name": "Defender CM Local Manager",
+    "source": "03402-icon-service-Defender-CM-Local-Manager.svg"
+  },
+  "defender-dcs-controller": {
+    "file": "defender-dcs-controller.svg",
+    "official_id": "03412",
+    "official_name": "Defender DCS Controller",
+    "source": "03412-icon-service-Defender-DCS-Controller.svg"
+  },
+  "defender-distributer-control-system": {
+    "file": "defender-distributer-control-system.svg",
+    "official_id": "03413",
+    "official_name": "Defender Distributer Control System",
+    "source": "03413-icon-service-Defender-Distributer-Control-System.svg"
+  },
+  "defender-engineering-station": {
+    "file": "defender-engineering-station.svg",
+    "official_id": "03414",
+    "official_name": "Defender Engineering Station",
+    "source": "03414-icon-service-Defender-Engineering-Station.svg"
+  },
+  "defender-external-management": {
+    "file": "defender-external-management.svg",
+    "official_id": "03403",
+    "official_name": "Defender External Management",
+    "source": "03403-icon-service-Defender-External-Management.svg"
+  },
+  "defender-freezer-monitor": {
+    "file": "defender-freezer-monitor.svg",
+    "official_id": "03404",
+    "official_name": "Defender Freezer Monitor",
+    "source": "03404-icon-service-Defender-Freezer-Monitor.svg"
+  },
+  "defender-historian": {
+    "file": "defender-historian.svg",
+    "official_id": "03405",
+    "official_name": "Defender Historian",
+    "source": "03405-icon-service-Defender-Historian.svg"
+  },
+  "defender-hmi": {
+    "file": "defender-hmi.svg",
+    "official_id": "03406",
+    "official_name": "Defender HMI",
+    "source": "03406-icon-service-Defender-HMI.svg"
+  },
+  "defender-industrial-packaging-system": {
+    "file": "defender-industrial-packaging-system.svg",
+    "official_id": "03415",
+    "official_name": "Defender Industrial Packaging System",
+    "source": "03415-icon-service-Defender-Industrial-Packaging-System.svg"
+  },
+  "defender-industrial-printer": {
+    "file": "defender-industrial-printer.svg",
+    "official_id": "03416",
+    "official_name": "Defender Industrial Printer",
+    "source": "03416-icon-service-Defender-Industrial-Printer.svg"
+  },
+  "defender-industrial-robot": {
+    "file": "defender-industrial-robot.svg",
+    "official_id": "03418",
+    "official_name": "Defender Industrial Robot",
+    "source": "03418-icon-service-Defender-Industrial-Robot.svg"
+  },
+  "defender-industrial-scale-system": {
+    "file": "defender-industrial-scale-system.svg",
+    "official_id": "03417",
+    "official_name": "Defender Industrial Scale System",
+    "source": "03417-icon-service-Defender-Industrial-Scale-System.svg"
+  },
+  "defender-marquee": {
+    "file": "defender-marquee.svg",
+    "official_id": "03407",
+    "official_name": "Defender Marquee",
+    "source": "03407-icon-service-Defender-Marquee.svg"
+  },
+  "defender-meter": {
+    "file": "defender-meter.svg",
+    "official_id": "03419",
+    "official_name": "Defender Meter",
+    "source": "03419-icon-service-Defender-Meter.svg"
+  },
+  "defender-plc": {
+    "file": "defender-plc.svg",
+    "official_id": "03420",
+    "official_name": "Defender PLC",
+    "source": "03420-icon-service-Defender-PLC.svg"
+  },
+  "defender-pneumatic-device": {
+    "file": "defender-pneumatic-device.svg",
+    "official_id": "03421",
+    "official_name": "Defender Pneumatic Device",
+    "source": "03421-icon-service-Defender-Pneumatic-Device.svg"
+  },
+  "defender-programable-board": {
+    "file": "defender-programable-board.svg",
+    "official_id": "03422",
+    "official_name": "Defender Programable Board",
+    "source": "03422-icon-service-Defender-Programable-Board.svg"
+  },
+  "defender-relay": {
+    "file": "defender-relay.svg",
+    "official_id": "03423",
+    "official_name": "Defender Relay",
+    "source": "03423-icon-service-Defender-Relay.svg"
+  },
+  "defender-robot-controller": {
+    "file": "defender-robot-controller.svg",
+    "official_id": "03408",
+    "official_name": "Defender Robot Controller",
+    "source": "03408-icon-service-Defender-Robot-Controller.svg"
+  },
+  "defender-rtu": {
+    "file": "defender-rtu.svg",
+    "official_id": "03424",
+    "official_name": "Defender RTU",
+    "source": "03424-icon-service-Defender-RTU.svg"
+  },
+  "defender-sensor": {
+    "file": "defender-sensor.svg",
+    "official_id": "03409",
+    "official_name": "Defender Sensor",
+    "source": "03409-icon-service-Defender-Sensor.svg"
+  },
+  "defender-slot": {
+    "file": "defender-slot.svg",
+    "official_id": "03410",
+    "official_name": "Defender Slot",
+    "source": "03410-icon-service-Defender-Slot.svg"
+  },
+  "defender-web-guiding-system": {
+    "file": "defender-web-guiding-system.svg",
+    "official_id": "03411",
+    "official_name": "Defender Web Guiding System",
+    "source": "03411-icon-service-Defender-Web-Guiding-System.svg"
+  },
+  "detonation": {
+    "file": "detonation.svg",
+    "official_id": "00378",
+    "official_name": "Detonation",
+    "source": "00378-icon-service-Detonation.svg"
+  },
+  "dev-console": {
+    "file": "dev-console.svg",
+    "official_id": "10796",
+    "official_name": "Dev Console",
+    "source": "10796-icon-service-Dev-Console.svg"
+  },
+  "device-compliance": {
+    "file": "device-compliance.svg",
+    "official_id": "10333",
+    "official_name": "Device Compliance",
+    "source": "10333-icon-service-Device-Compliance.svg"
+  },
+  "device-configuration": {
+    "file": "device-configuration.svg",
+    "official_id": "10338",
+    "official_name": "Device Configuration",
+    "source": "10338-icon-service-Device-Configuration.svg"
+  },
+  "device-enrollment": {
+    "file": "device-enrollment.svg",
+    "official_id": "10337",
+    "official_name": "Device Enrollment",
+    "source": "10337-icon-service-Device-Enrollment.svg"
+  },
+  "device-provisioning-services": {
+    "file": "device-provisioning-services.svg",
+    "official_id": "10369",
+    "official_name": "Device Provisioning Services",
+    "source": "10369-icon-service-Device-Provisioning-Services.svg"
+  },
+  "device-security-apple": {
+    "file": "device-security-apple.svg",
+    "official_id": "00399",
+    "official_name": "Device Security Apple",
+    "source": "00399-icon-service-Device-Security-Apple.svg"
+  },
+  "device-security-google": {
+    "file": "device-security-google.svg",
+    "official_id": "00399",
+    "official_name": "Device Security Google",
+    "source": "00399-icon-service-Device-Security-Google.svg"
+  },
+  "device-security-windows": {
+    "file": "device-security-windows.svg",
+    "official_id": "00399",
+    "official_name": "Device Security Windows",
+    "source": "00399-icon-service-Device-Security-Windows.svg"
+  },
+  "device-update-iot-hub": {
+    "file": "device-update-iot-hub.svg",
+    "official_id": "02475",
+    "official_name": "Device Update IoT Hub",
+    "source": "02475-icon-service-Device-Update-IoT-Hub.svg"
+  },
+  "devices": {
+    "file": "devices.svg",
+    "official_id": "10332",
+    "official_name": "Devices",
+    "source": "10332-icon-service-Devices.svg"
+  },
+  "devops": {
+    "file": "devops.svg",
+    "official_id": "10261",
+    "official_name": "Azure DevOps",
+    "source": "10261-icon-service-Azure-DevOps.svg"
+  },
+  "devops-starter": {
+    "file": "devops-starter.svg",
+    "official_id": "03339",
+    "official_name": "DevOps Starter",
+    "source": "03339-icon-service-DevOps-Starter.svg"
+  },
+  "devtest-labs": {
+    "file": "devtest-labs.svg",
+    "official_id": "10264",
+    "official_name": "DevTest Labs",
+    "source": "10264-icon-service-DevTest-Labs.svg"
+  },
+  "diagnostics-settings": {
+    "file": "diagnostics-settings.svg",
+    "official_id": "00008",
+    "official_name": "Diagnostics Settings",
+    "source": "00008-icon-service-Diagnostics-Settings.svg"
+  },
+  "digital-twins": {
+    "file": "digital-twins.svg",
+    "official_id": "01030",
+    "official_name": "Digital Twins",
+    "source": "01030-icon-service-Digital-Twins.svg"
+  },
+  "disconnected-operations": {
+    "file": "disconnected-operations.svg",
+    "official_id": "035712231",
+    "official_name": "Disconnected Operations",
+    "source": "035712231-icon-service-Disconnected-Operations.svg"
+  },
+  "disk-encryption-sets": {
+    "file": "disk-encryption-sets.svg",
+    "official_id": "00398",
+    "official_name": "Disk Encryption Sets",
+    "source": "00398-icon-service-Disk-Encryption-Sets.svg"
+  },
+  "disk-pool": {
+    "file": "disk-pool.svg",
+    "official_id": "02560",
+    "official_name": "Disk Pool",
+    "source": "02560-icon-service-Disk-Pool.svg"
+  },
+  "disks": {
+    "file": "disks.svg",
+    "official_id": "10032",
+    "official_name": "Disks",
+    "source": "10032-icon-service-Disks.svg"
+  },
+  "disks-classic": {
+    "file": "disks-classic.svg",
+    "official_id": "10041",
+    "official_name": "Disks (Classic)",
+    "source": "10041-icon-service-Disks-(Classic).svg"
+  },
+  "disks-snapshots": {
+    "file": "disks-snapshots.svg",
+    "official_id": "10026",
+    "official_name": "Disks Snapshots",
+    "source": "10026-icon-service-Disks-Snapshots.svg"
+  },
+  "dns-multistack": {
+    "file": "dns-multistack.svg",
+    "official_id": "03459",
+    "official_name": "DNS Multistack",
+    "source": "03459-icon-service-DNS-Multistack.svg"
+  },
+  "dns-private-resolver": {
+    "file": "dns-private-resolver.svg",
+    "official_id": "02882",
+    "official_name": "DNS Private Resolver",
+    "source": "02882-icon-service-DNS-Private-Resolver.svg"
+  },
+  "dns-security-policy": {
+    "file": "dns-security-policy.svg",
+    "official_id": "03368",
+    "official_name": "DNS Security Policy",
+    "source": "03368-icon-service-DNS-Security-Policy.svg"
+  },
+  "dns-zones": {
+    "file": "dns-zones.svg",
+    "official_id": "10064",
+    "official_name": "DNS Zones",
+    "source": "10064-icon-service-DNS-Zones.svg"
+  },
+  "document-intelligence": {
+    "file": "document-intelligence.svg",
+    "official_id": "00819",
+    "official_name": "Form Recognizers",
+    "source": "00819-icon-service-Form-Recognizers.svg"
+  },
+  "download": {
+    "file": "download.svg",
+    "official_id": "10797",
+    "official_name": "Download",
+    "source": "10797-icon-service-Download.svg"
+  },
+  "ebooks": {
+    "file": "ebooks.svg",
+    "official_id": "10330",
+    "official_name": "eBooks",
+    "source": "10330-icon-service-eBooks.svg"
+  },
+  "edge-actions": {
+    "file": "edge-actions.svg",
+    "official_id": "029273094",
+    "official_name": "Edge Actions",
+    "source": "029273094-icon-service-Edge-Actions.svg"
+  },
+  "edge-management": {
+    "file": "edge-management.svg",
+    "official_id": "10117",
+    "official_name": "Edge Management",
+    "source": "10117-icon-service-Edge-Management.svg"
+  },
+  "edge-storage-accelerator": {
+    "file": "edge-storage-accelerator.svg",
+    "official_id": "03521",
+    "official_name": "Edge Storage Accelerator",
+    "source": "03521-icon-service-Edge-Storage-Accelerator.svg"
+  },
+  "education": {
+    "file": "education.svg",
+    "official_id": "00026",
+    "official_name": "Education",
+    "source": "00026-icon-service-Education.svg"
+  },
+  "elastic-job-agents": {
+    "file": "elastic-job-agents.svg",
+    "official_id": "10128",
+    "official_name": "Elastic Job Agents",
+    "source": "10128-icon-service-Elastic-Job-Agents.svg"
+  },
+  "elastic-san": {
+    "file": "elastic-san.svg",
+    "official_id": "03190",
+    "official_name": "Elastic SAN",
+    "source": "03190-icon-service-Elastic-SAN.svg"
+  },
+  "endpoint-analytics": {
+    "file": "endpoint-analytics.svg",
+    "official_id": "00562",
+    "official_name": "Endpoint Analytics",
+    "source": "00562-icon-service-Endpoint-Analytics.svg"
+  },
+  "engage-center-connect": {
+    "file": "engage-center-connect.svg",
+    "official_id": "029797391",
+    "official_name": "Engage Center Connect",
+    "source": "029797391-icon-service-Engage-Center-Connect.svg"
+  },
+  "enterprise-applications": {
+    "file": "enterprise-applications.svg",
+    "official_id": "10225",
+    "official_name": "Enterprise Applications",
+    "source": "10225-icon-service-Enterprise-Applications.svg"
+  },
+  "entra-connect": {
+    "file": "entra-connect.svg",
+    "official_id": "02854",
+    "official_name": "Entra Connect",
+    "source": "02854-icon-service-Entra-Connect.svg"
+  },
+  "entra-connect-health": {
+    "file": "entra-connect-health.svg",
+    "official_id": "10224",
+    "official_name": "Entra Connect Health",
+    "source": "10224-icon-service-Entra-Connect-Health.svg"
+  },
+  "entra-connect-sync": {
+    "file": "entra-connect-sync.svg",
+    "official_id": "03533",
+    "official_name": "Entra Connect Sync",
+    "source": "03533-icon-service-Entra-Connect-Sync.svg"
+  },
+  "entra-domain-services": {
+    "file": "entra-domain-services.svg",
+    "official_id": "10222",
+    "official_name": "Entra Domain Services",
+    "source": "10222-icon-service-Entra-Domain-Services.svg"
+  },
+  "entra-global-secure-access": {
+    "file": "entra-global-secure-access.svg",
+    "official_id": "03309",
+    "official_name": "Entra Global Secure Access",
+    "source": "03309-icon-service-Entra-Global-Secure-Access.svg"
+  },
+  "entra-id": {
+    "file": "entra-id.svg",
+    "official_id": null,
+    "official_name": "Microsoft Entra ID color icon",
+    "source": "Microsoft Entra ID color icon.svg"
+  },
+  "entra-id-b2c": {
+    "file": "entra-id-b2c.svg",
+    "official_id": "10228",
+    "official_name": "Azure AD B2C",
+    "source": "10228-icon-service-Azure-AD-B2C.svg"
+  },
+  "entra-id-governance": {
+    "file": "entra-id-governance.svg",
+    "official_id": null,
+    "official_name": "Microsoft Entra ID Governance color icon",
+    "source": "Microsoft Entra ID Governance color icon.svg"
+  },
+  "entra-id-protection": {
+    "file": "entra-id-protection.svg",
+    "official_id": "10231",
+    "official_name": "Entra ID Protection",
+    "source": "10231-icon-service-Entra-ID-Protection.svg"
+  },
+  "entra-identity-custom-roles": {
+    "file": "entra-identity-custom-roles.svg",
+    "official_id": "02680",
+    "official_name": "Entra Identity Custom Roles",
+    "source": "02680-icon-service-Entra-Identity-Custom-Roles.svg"
+  },
+  "entra-identity-licenses": {
+    "file": "entra-identity-licenses.svg",
+    "official_id": "02681",
+    "official_name": "Entra Identity Licenses",
+    "source": "02681-icon-service-Entra-Identity-Licenses.svg"
+  },
+  "entra-identity-risky-signins": {
+    "file": "entra-identity-risky-signins.svg",
+    "official_id": "03341",
+    "official_name": "Entra Identity Risky Signins",
+    "source": "03341-icon-service-Entra-Identity-Risky-Signins.svg"
+  },
+  "entra-identity-risky-users": {
+    "file": "entra-identity-risky-users.svg",
+    "official_id": "03342",
+    "official_name": "Entra Identity Risky Users",
+    "source": "03342-icon-service-Entra-Identity-Risky-Users.svg"
+  },
+  "entra-identity-roles-and-administrators": {
+    "file": "entra-identity-roles-and-administrators.svg",
+    "official_id": "10340",
+    "official_name": "Entra Identity Roles and Administrators",
+    "source": "10340-icon-service-Entra-Identity-Roles-and-Administrators.svg"
+  },
+  "entra-internet-access": {
+    "file": "entra-internet-access.svg",
+    "official_id": "03383",
+    "official_name": "Entra Internet Access",
+    "source": "03383-icon-service-Entra-Internet-Access.svg"
+  },
+  "entra-managed-identities": {
+    "file": "entra-managed-identities.svg",
+    "official_id": "10227",
+    "official_name": "Entra Managed Identities",
+    "source": "10227-icon-service-Entra-Managed-Identities.svg"
+  },
+  "entra-private-access": {
+    "file": "entra-private-access.svg",
+    "official_id": "03382",
+    "official_name": "Entra Private Access",
+    "source": "03382-icon-service-Entra-Private-Access.svg"
+  },
+  "entra-privleged-identity-management": {
+    "file": "entra-privleged-identity-management.svg",
+    "official_id": "02251",
+    "official_name": "Entra Privleged Identity Management",
+    "source": "02251-icon-service-Entra-Privleged-Identity-Management.svg"
+  },
+  "entra-verified-id": {
+    "file": "entra-verified-id.svg",
+    "official_id": null,
+    "official_name": "Microsoft Entra Verified ID color icon",
+    "source": "Microsoft Entra Verified ID color icon.svg"
+  },
+  "entra-verified-id-03143": {
+    "file": "entra-verified-id-03143.svg",
+    "official_id": "03143",
+    "official_name": "Entra Verified ID",
+    "source": "03143-icon-service-Entra-Verified-ID.svg"
+  },
+  "entra-workload-id": {
+    "file": "entra-workload-id.svg",
+    "official_id": null,
+    "official_name": "Microsoft Entra Workload ID color icon",
+    "source": "Microsoft Entra Workload ID color icon.svg"
+  },
+  "error": {
+    "file": "error.svg",
+    "official_id": "10798",
+    "official_name": "Error",
+    "source": "10798-icon-service-Error.svg"
+  },
+  "event-grid-domains": {
+    "file": "event-grid-domains.svg",
+    "official_id": "10215",
+    "official_name": "Event Grid Domains",
+    "source": "10215-icon-service-Event-Grid-Domains.svg"
+  },
+  "event-grid-subscriptions": {
+    "file": "event-grid-subscriptions.svg",
+    "official_id": "10221",
+    "official_name": "Event Grid Subscriptions",
+    "source": "10221-icon-service-Event-Grid-Subscriptions.svg"
+  },
+  "event-grid-topics": {
+    "file": "event-grid-topics.svg",
+    "official_id": "10206",
+    "official_name": "Event Grid Topics",
+    "source": "10206-icon-service-Event-Grid-Topics.svg"
+  },
+  "event-hub-clusters": {
+    "file": "event-hub-clusters.svg",
+    "official_id": "10149",
+    "official_name": "Event Hub Clusters",
+    "source": "10149-icon-service-Event-Hub-Clusters.svg"
+  },
+  "event-hubs": {
+    "file": "event-hubs.svg",
+    "official_id": "00039",
+    "official_name": "Event Hubs",
+    "source": "00039-icon-service-Event-Hubs.svg"
+  },
+  "exchange-access": {
+    "file": "exchange-access.svg",
+    "official_id": "10339",
+    "official_name": "Exchange Access",
+    "source": "10339-icon-service-Exchange-Access.svg"
+  },
+  "exchange-on-premises-access": {
+    "file": "exchange-on-premises-access.svg",
+    "official_id": "10334",
+    "official_name": "Exchange On Premises Access",
+    "source": "10334-icon-service-Exchange-On-Premises-Access.svg"
+  },
+  "express-route-traffic-collector": {
+    "file": "express-route-traffic-collector.svg",
+    "official_id": "03137",
+    "official_name": "Express Route Traffic Collector",
+    "source": "03137-icon-service-Express-Route-Traffic-Collector.svg"
+  },
+  "expressroute": {
+    "file": "expressroute.svg",
+    "official_id": "10079",
+    "official_name": "ExpressRoute Circuits",
+    "source": "10079-icon-service-ExpressRoute-Circuits.svg"
+  },
+  "expressroute-circuits": {
+    "file": "expressroute-circuits.svg",
+    "official_id": "10079",
+    "official_name": "ExpressRoute Circuits",
+    "source": "10079-icon-service-ExpressRoute-Circuits.svg"
+  },
+  "expressroute-direct": {
+    "file": "expressroute-direct.svg",
+    "official_id": "00903",
+    "official_name": "ExpressRoute Direct",
+    "source": "00903-icon-service-ExpressRoute-Direct.svg"
+  },
+  "extendedsecurityupdates": {
+    "file": "extendedsecurityupdates.svg",
+    "official_id": "10572",
+    "official_name": "ExtendedSecurityUpdates",
+    "source": "10572-icon-service-ExtendedSecurityUpdates.svg"
+  },
+  "extensions": {
+    "file": "extensions.svg",
+    "official_id": "10799",
+    "official_name": "Extensions",
+    "source": "10799-icon-service-Extensions.svg"
+  },
+  "external-id": {
+    "file": "external-id.svg",
+    "official_id": "03425",
+    "official_name": "external id",
+    "source": "03425-icon-service-external-id.svg"
+  },
+  "external-id-modified": {
+    "file": "external-id-modified.svg",
+    "official_id": "034251",
+    "official_name": "external id modified",
+    "source": "034251-icon-service-external-id-modified.svg"
+  },
+  "external-identities": {
+    "file": "external-identities.svg",
+    "official_id": "03338",
+    "official_name": "External Identities",
+    "source": "03338-icon-service-External-Identities.svg"
+  },
+  "face-apis": {
+    "file": "face-apis.svg",
+    "official_id": "00794",
+    "official_name": "Face APIs",
+    "source": "00794-icon-service-Face-APIs.svg"
+  },
+  "feature-previews": {
+    "file": "feature-previews.svg",
+    "official_id": "10827",
+    "official_name": "Feature Previews",
+    "source": "10827-icon-service-Feature-Previews.svg"
+  },
+  "fhir-service": {
+    "file": "fhir-service.svg",
+    "official_id": "02658",
+    "official_name": "FHIR Service",
+    "source": "02658-icon-service-FHIR-Service.svg"
+  },
+  "fiji": {
+    "file": "fiji.svg",
+    "official_id": "02486",
+    "official_name": "Fiji",
+    "source": "02486-icon-service-Fiji.svg"
+  },
+  "file": {
+    "file": "file.svg",
+    "official_id": "10800",
+    "official_name": "File",
+    "source": "10800-icon-service-File.svg"
+  },
+  "files": {
+    "file": "files.svg",
+    "official_id": "10801",
+    "official_name": "Files",
+    "source": "10801-icon-service-Files.svg"
+  },
+  "firewalls": {
+    "file": "firewalls.svg",
+    "official_id": "10084",
+    "official_name": "Firewalls",
+    "source": "10084-icon-service-Firewalls.svg"
+  },
+  "folder-blank": {
+    "file": "folder-blank.svg",
+    "official_id": "10802",
+    "official_name": "Folder Blank",
+    "source": "10802-icon-service-Folder-Blank.svg"
+  },
+  "folder-website": {
+    "file": "folder-website.svg",
+    "official_id": "10803",
+    "official_name": "Folder Website",
+    "source": "10803-icon-service-Folder-Website.svg"
+  },
+  "form-recognizers": {
+    "file": "form-recognizers.svg",
+    "official_id": "00819",
+    "official_name": "Form Recognizers",
+    "source": "00819-icon-service-Form-Recognizers.svg"
+  },
+  "foundry-agent-service": {
+    "file": "foundry-agent-service.svg",
+    "official_id": "038470523",
+    "official_name": "Foundry Agent Service",
+    "source": "038470523-icon-service-Foundry-Agent-Service.svg"
+  },
+  "foundry-application": {
+    "file": "foundry-application.svg",
+    "official_id": "036509374",
+    "official_name": "Foundry Application",
+    "source": "036509374-icon-service-Foundry-Application.svg"
+  },
+  "foundry-control-plane": {
+    "file": "foundry-control-plane.svg",
+    "official_id": "038470534",
+    "official_name": "Foundry Control Plane",
+    "source": "038470534-icon-service-Foundry-Control-Plane.svg"
+  },
+  "foundry-labs": {
+    "file": "foundry-labs.svg",
+    "official_id": "038470555",
+    "official_name": "Foundry Labs",
+    "source": "038470555-icon-service-Foundry-Labs.svg"
+  },
+  "foundry-local": {
+    "file": "foundry-local.svg",
+    "official_id": "038470593",
+    "official_name": "Foundry Local",
+    "source": "038470593-icon-service-Foundry-Local.svg"
+  },
+  "foundry-models": {
+    "file": "foundry-models.svg",
+    "official_id": "038470614",
+    "official_name": "Foundry Models",
+    "source": "038470614-icon-service-Foundry-Models.svg"
+  },
+  "foundry-project": {
+    "file": "foundry-project.svg",
+    "official_id": "036509415",
+    "official_name": "Foundry Project",
+    "source": "036509415-icon-service-Foundry-Project.svg"
+  },
+  "frd-qa": {
+    "file": "frd-qa.svg",
+    "official_id": "029455661",
+    "official_name": "FRD QA",
+    "source": "029455661-icon-service-FRD-QA.svg"
+  },
+  "free-services": {
+    "file": "free-services.svg",
+    "official_id": "10016",
+    "official_name": "Free Services",
+    "source": "10016-icon-service-Free-Services.svg"
+  },
+  "front-door": {
+    "file": "front-door.svg",
+    "official_id": "10073",
+    "official_name": "Front Door and CDN Profiles",
+    "source": "10073-icon-service-Front-Door-and-CDN-Profiles.svg"
+  },
+  "front-door-and-cdn-profiles": {
+    "file": "front-door-and-cdn-profiles.svg",
+    "official_id": "10073",
+    "official_name": "Front Door and CDN Profiles",
+    "source": "10073-icon-service-Front-Door-and-CDN-Profiles.svg"
+  },
+  "ftp": {
+    "file": "ftp.svg",
+    "official_id": "10804",
+    "official_name": "FTP",
+    "source": "10804-icon-service-FTP.svg"
+  },
+  "function-apps": {
+    "file": "function-apps.svg",
+    "official_id": "10029",
+    "official_name": "Function Apps",
+    "source": "10029-icon-service-Function-Apps.svg"
+  },
+  "gear": {
+    "file": "gear.svg",
+    "official_id": "10805",
+    "official_name": "Gear",
+    "source": "10805-icon-service-Gear.svg"
+  },
+  "genomics": {
+    "file": "genomics.svg",
+    "official_id": "00031",
+    "official_name": "Genomics",
+    "source": "00031-icon-service-Genomics.svg"
+  },
+  "genomics-accounts": {
+    "file": "genomics-accounts.svg",
+    "official_id": "10164",
+    "official_name": "Genomics Accounts",
+    "source": "10164-icon-service-Genomics-Accounts.svg"
+  },
+  "globe": {
+    "file": "globe.svg",
+    "official_id": "10808",
+    "official_name": "Globe Success",
+    "source": "10808-icon-service-Globe-Success.svg"
+  },
+  "globe-error": {
+    "file": "globe-error.svg",
+    "official_id": "10807",
+    "official_name": "Globe Error",
+    "source": "10807-icon-service-Globe-Error.svg"
+  },
+  "globe-success": {
+    "file": "globe-success.svg",
+    "official_id": "10808",
+    "official_name": "Globe Success",
+    "source": "10808-icon-service-Globe-Success.svg"
+  },
+  "globe-warning": {
+    "file": "globe-warning.svg",
+    "official_id": "10809",
+    "official_name": "Globe Warning",
+    "source": "10809-icon-service-Globe-Warning.svg"
+  },
+  "groups": {
+    "file": "groups.svg",
+    "official_id": "10223",
+    "official_name": "Groups",
+    "source": "10223-icon-service-Groups.svg"
+  },
+  "guide": {
+    "file": "guide.svg",
+    "official_id": "10810",
+    "official_name": "Guide",
+    "source": "10810-icon-service-Guide.svg"
+  },
+  "hd-insight-clusters": {
+    "file": "hd-insight-clusters.svg",
+    "official_id": "10142",
+    "official_name": "HD Insight Clusters",
+    "source": "10142-icon-service-HD-Insight-Clusters.svg"
+  },
+  "hdi-aks-cluster": {
+    "file": "hdi-aks-cluster.svg",
+    "official_id": "03468",
+    "official_name": "HDI AKS Cluster",
+    "source": "03468-icon-service-HDI-AKS-Cluster.svg"
+  },
+  "heart": {
+    "file": "heart.svg",
+    "official_id": "10811",
+    "official_name": "Heart",
+    "source": "10811-icon-service-Heart.svg"
+  },
+  "help-and-support": {
+    "file": "help-and-support.svg",
+    "official_id": "10013",
+    "official_name": "Help and Support",
+    "source": "10013-icon-service-Help-and-Support.svg"
+  },
+  "host-groups": {
+    "file": "host-groups.svg",
+    "official_id": "10346",
+    "official_name": "Host Groups",
+    "source": "10346-icon-service-Host-Groups.svg"
+  },
+  "host-pools": {
+    "file": "host-pools.svg",
+    "official_id": "00328",
+    "official_name": "Host Pools",
+    "source": "00328-icon-service-Host-Pools.svg"
+  },
+  "hosts": {
+    "file": "hosts.svg",
+    "official_id": "10347",
+    "official_name": "Hosts",
+    "source": "10347-icon-service-Hosts.svg"
+  },
+  "hybrid-connectivity-hub": {
+    "file": "hybrid-connectivity-hub.svg",
+    "official_id": "03656",
+    "official_name": "Hybrid Connectivity Hub",
+    "source": "03656-icon-service-Hybrid-Connectivity-Hub.svg"
+  },
+  "icm-troubleshooting": {
+    "file": "icm-troubleshooting.svg",
+    "official_id": "03361",
+    "official_name": "IcM Troubleshooting",
+    "source": "03361-icon-service-IcM-Troubleshooting.svg"
+  },
+  "identity-governance": {
+    "file": "identity-governance.svg",
+    "official_id": "10235",
+    "official_name": "Identity Governance",
+    "source": "10235-icon-service-Identity-Governance.svg"
+  },
+  "identity-secure-score": {
+    "file": "identity-secure-score.svg",
+    "official_id": "03340",
+    "official_name": "Identity Secure Score",
+    "source": "03340-icon-service-Identity-Secure-Score.svg"
+  },
+  "image": {
+    "file": "image.svg",
+    "official_id": "10812",
+    "official_name": "Image",
+    "source": "10812-icon-service-Image.svg"
+  },
+  "image-definitions": {
+    "file": "image-definitions.svg",
+    "official_id": "10037",
+    "official_name": "Image Definitions",
+    "source": "10037-icon-service-Image-Definitions.svg"
+  },
+  "image-templates": {
+    "file": "image-templates.svg",
+    "official_id": "02634",
+    "official_name": "Image Templates",
+    "source": "02634-icon-service-Image-Templates.svg"
+  },
+  "image-versions": {
+    "file": "image-versions.svg",
+    "official_id": "10038",
+    "official_name": "Image Versions",
+    "source": "10038-icon-service-Image-Versions.svg"
+  },
+  "images": {
+    "file": "images.svg",
+    "official_id": "10033",
+    "official_name": "Images",
+    "source": "10033-icon-service-Images.svg"
+  },
+  "immersive-readers": {
+    "file": "immersive-readers.svg",
+    "official_id": "00812",
+    "official_name": "Immersive Readers",
+    "source": "00812-icon-service-Immersive-Readers.svg"
+  },
+  "import-export-jobs": {
+    "file": "import-export-jobs.svg",
+    "official_id": "10100",
+    "official_name": "Import Export Jobs",
+    "source": "10100-icon-service-Import-Export-Jobs.svg"
+  },
+  "industrial-iot": {
+    "file": "industrial-iot.svg",
+    "official_id": "02359",
+    "official_name": "Industrial IoT",
+    "source": "02359-icon-service-Industrial-IoT.svg"
+  },
+  "information": {
+    "file": "information.svg",
+    "official_id": "10005",
+    "official_name": "Information",
+    "source": "10005-icon-service-Information.svg"
+  },
+  "input-output": {
+    "file": "input-output.svg",
+    "official_id": "10813",
+    "official_name": "Input Output",
+    "source": "10813-icon-service-Input-Output.svg"
+  },
+  "instance-pools": {
+    "file": "instance-pools.svg",
+    "official_id": "10139",
+    "official_name": "Instance Pools",
+    "source": "10139-icon-service-Instance-Pools.svg"
+  },
+  "integration-accounts": {
+    "file": "integration-accounts.svg",
+    "official_id": "10218",
+    "official_name": "Integration Accounts",
+    "source": "10218-icon-service-Integration-Accounts.svg"
+  },
+  "integration-environments": {
+    "file": "integration-environments.svg",
+    "official_id": "03345",
+    "official_name": "Integration Environments",
+    "source": "03345-icon-service-Integration-Environments.svg"
+  },
+  "integration-service-environments": {
+    "file": "integration-service-environments.svg",
+    "official_id": "00555",
+    "official_name": "Integration Service Environments",
+    "source": "00555-icon-service-Integration-Service-Environments.svg"
+  },
+  "internet-analyzer-profiles": {
+    "file": "internet-analyzer-profiles.svg",
+    "official_id": "00469",
+    "official_name": "Internet Analyzer Profiles",
+    "source": "00469-icon-service-Internet-Analyzer-Profiles.svg"
+  },
+  "intune": {
+    "file": "intune.svg",
+    "official_id": "10329",
+    "official_name": "Intune",
+    "source": "10329-icon-service-Intune.svg"
+  },
+  "intune-app-protection": {
+    "file": "intune-app-protection.svg",
+    "official_id": "10344",
+    "official_name": "Intune App Protection",
+    "source": "10344-icon-service-Intune-App-Protection.svg"
+  },
+  "intune-for-education": {
+    "file": "intune-for-education.svg",
+    "official_id": "10343",
+    "official_name": "Intune For Education",
+    "source": "10343-icon-service-Intune-For-Education.svg"
+  },
+  "intune-trends": {
+    "file": "intune-trends.svg",
+    "official_id": "00408",
+    "official_name": "Intune Trends",
+    "source": "00408-icon-service-Intune-Trends.svg"
+  },
+  "iot-central-applications": {
+    "file": "iot-central-applications.svg",
+    "official_id": "10184",
+    "official_name": "IoT Central Applications",
+    "source": "10184-icon-service-IoT-Central-Applications.svg"
+  },
+  "iot-edge": {
+    "file": "iot-edge.svg",
+    "official_id": "10186",
+    "official_name": "IoT Edge",
+    "source": "10186-icon-service-IoT-Edge.svg"
+  },
+  "iot-hub": {
+    "file": "iot-hub.svg",
+    "official_id": "10182",
+    "official_name": "IoT Hub",
+    "source": "10182-icon-service-IoT-Hub.svg"
+  },
+  "ip-address-manager": {
+    "file": "ip-address-manager.svg",
+    "official_id": "03461",
+    "official_name": "IP Address manager",
+    "source": "03461-icon-service-IP-Address-manager.svg"
+  },
+  "ip-groups": {
+    "file": "ip-groups.svg",
+    "official_id": "00701",
+    "official_name": "IP Groups",
+    "source": "00701-icon-service-IP-Groups.svg"
+  },
+  "journey-hub": {
+    "file": "journey-hub.svg",
+    "official_id": "10814",
+    "official_name": "Journey Hub",
+    "source": "10814-icon-service-Journey-Hub.svg"
+  },
+  "key-vaults": {
+    "file": "key-vaults.svg",
+    "official_id": "10245",
+    "official_name": "Key Vaults",
+    "source": "10245-icon-service-Key-Vaults.svg"
+  },
+  "keys": {
+    "file": "keys.svg",
+    "official_id": "00787",
+    "official_name": "Keys",
+    "source": "00787-icon-service-Keys.svg"
+  },
+  "kubernetes-fleet-manager": {
+    "file": "kubernetes-fleet-manager.svg",
+    "official_id": "03134",
+    "official_name": "Kubernetes Fleet Manager",
+    "source": "03134-icon-service-Kubernetes-Fleet-Manager.svg"
+  },
+  "kubernetes-hub": {
+    "file": "kubernetes-hub.svg",
+    "official_id": "033545113",
+    "official_name": "Kubernetes Hub",
+    "source": "033545113-icon-service-Kubernetes-Hub.svg"
+  },
+  "kubernetes-services": {
+    "file": "kubernetes-services.svg",
+    "official_id": "10023",
+    "official_name": "Kubernetes Services",
+    "source": "10023-icon-service-Kubernetes-Services.svg"
+  },
+  "lab-accounts": {
+    "file": "lab-accounts.svg",
+    "official_id": "02761",
+    "official_name": "Lab Accounts",
+    "source": "02761-icon-service-Lab-Accounts.svg"
+  },
+  "lab-services": {
+    "file": "lab-services.svg",
+    "official_id": "10265",
+    "official_name": "Lab Services",
+    "source": "10265-icon-service-Lab-Services.svg"
+  },
+  "landing-zone": {
+    "file": "landing-zone.svg",
+    "official_id": "029636048",
+    "official_name": "Landing Zone",
+    "source": "029636048-icon-service-Landing-Zone.svg"
+  },
+  "language": {
+    "file": "language.svg",
+    "official_id": "02876",
+    "official_name": "Language",
+    "source": "02876-icon-service-Language.svg"
+  },
+  "language-understanding": {
+    "file": "language-understanding.svg",
+    "official_id": "00801",
+    "official_name": "Language Understanding",
+    "source": "00801-icon-service-Language-Understanding.svg"
+  },
+  "launch-portal": {
+    "file": "launch-portal.svg",
+    "official_id": "10815",
+    "official_name": "Launch Portal",
+    "source": "10815-icon-service-Launch-Portal.svg"
+  },
+  "learn": {
+    "file": "learn.svg",
+    "official_id": "10816",
+    "official_name": "Learn",
+    "source": "10816-icon-service-Learn.svg"
+  },
+  "load-balancer-hub": {
+    "file": "load-balancer-hub.svg",
+    "official_id": "02302",
+    "official_name": "Load Balancer Hub",
+    "source": "02302-icon-service-Load-Balancer-Hub.svg"
+  },
+  "load-balancer-hub-02302": {
+    "file": "load-balancer-hub-02302.svg",
+    "official_id": "02302",
+    "official_name": "Load Balancer Hub",
+    "source": "02302-icon-service-Load-Balancer-Hub.svg"
+  },
+  "load-balancer-hub-029029174": {
+    "file": "load-balancer-hub-029029174.svg",
+    "official_id": "029029174",
+    "official_name": "Load Balancer Hub",
+    "source": "029029174-icon-service-Load-Balancer-Hub.svg"
+  },
+  "load-balancers": {
+    "file": "load-balancers.svg",
+    "official_id": "10062",
+    "official_name": "Load Balancers",
+    "source": "10062-icon-service-Load-Balancers.svg"
+  },
+  "load-test": {
+    "file": "load-test.svg",
+    "official_id": "10817",
+    "official_name": "Load Test",
+    "source": "10817-icon-service-Load-Test.svg"
+  },
+  "load-testing": {
+    "file": "load-testing.svg",
+    "official_id": "02423",
+    "official_name": "Load Testing",
+    "source": "02423-icon-service-Load-Testing.svg"
+  },
+  "local-network-gateways": {
+    "file": "local-network-gateways.svg",
+    "official_id": "10077",
+    "official_name": "Local Network Gateways",
+    "source": "10077-icon-service-Local-Network-Gateways.svg"
+  },
+  "location": {
+    "file": "location.svg",
+    "official_id": "10818",
+    "official_name": "Location",
+    "source": "10818-icon-service-Location.svg"
+  },
+  "log-analytics": {
+    "file": "log-analytics.svg",
+    "official_id": "00009",
+    "official_name": "Log Analytics Workspaces",
+    "source": "00009-icon-service-Log-Analytics-Workspaces.svg"
+  },
+  "log-analytics-query-pack": {
+    "file": "log-analytics-query-pack.svg",
+    "official_id": "01085",
+    "official_name": "Log Analytics Query Pack",
+    "source": "01085-icon-service-Log-Analytics-Query-Pack.svg"
+  },
+  "log-analytics-workspaces": {
+    "file": "log-analytics-workspaces.svg",
+    "official_id": "00009",
+    "official_name": "Log Analytics Workspaces",
+    "source": "00009-icon-service-Log-Analytics-Workspaces.svg"
+  },
+  "log-streaming": {
+    "file": "log-streaming.svg",
+    "official_id": "10819",
+    "official_name": "Log Streaming",
+    "source": "10819-icon-service-Log-Streaming.svg"
+  },
+  "logic-apps": {
+    "file": "logic-apps.svg",
+    "official_id": "02631",
+    "official_name": "Logic Apps",
+    "source": "02631-icon-service-Logic-Apps.svg"
+  },
+  "logic-apps-custom-connector": {
+    "file": "logic-apps-custom-connector.svg",
+    "official_id": "10363",
+    "official_name": "Logic Apps Custom Connector",
+    "source": "10363-icon-service-Logic-Apps-Custom-Connector.svg"
+  },
+  "logic-apps-template": {
+    "file": "logic-apps-template.svg",
+    "official_id": "032130874",
+    "official_name": "Logic Apps Template",
+    "source": "032130874-icon-service-Logic-Apps-Template.svg"
+  },
+  "machine-learning": {
+    "file": "machine-learning.svg",
+    "official_id": "10166",
+    "official_name": "Machine Learning",
+    "source": "10166-icon-service-Machine-Learning.svg"
+  },
+  "machine-learning-studio-classic-web-services": {
+    "file": "machine-learning-studio-classic-web-services.svg",
+    "official_id": "00030",
+    "official_name": "Machine Learning Studio (Classic) Web Services",
+    "source": "00030-icon-service-Machine-Learning-Studio-(Classic)-Web-Services.svg"
+  },
+  "machine-learning-studio-web-service-plans": {
+    "file": "machine-learning-studio-web-service-plans.svg",
+    "official_id": "10168",
+    "official_name": "Machine Learning Studio Web Service Plans",
+    "source": "10168-icon-service-Machine-Learning-Studio-Web-Service-Plans.svg"
+  },
+  "machine-learning-studio-workspaces": {
+    "file": "machine-learning-studio-workspaces.svg",
+    "official_id": "10167",
+    "official_name": "Machine Learning Studio Workspaces",
+    "source": "10167-icon-service-Machine-Learning-Studio-Workspaces.svg"
+  },
+  "machinesazurearc": {
+    "file": "machinesazurearc.svg",
+    "official_id": "10450",
+    "official_name": "MachinesAzureArc",
+    "source": "10450-icon-service-MachinesAzureArc.svg"
+  },
+  "maintenance-configuration": {
+    "file": "maintenance-configuration.svg",
+    "official_id": "00195",
+    "official_name": "Maintenance Configuration",
+    "source": "00195-icon-service-Maintenance-Configuration.svg"
+  },
+  "managed-applications-center": {
+    "file": "managed-applications-center.svg",
+    "official_id": "10313",
+    "official_name": "Managed Applications Center",
+    "source": "10313-icon-service-Managed-Applications-Center.svg"
+  },
+  "managed-database": {
+    "file": "managed-database.svg",
+    "official_id": "10135",
+    "official_name": "Managed Database",
+    "source": "10135-icon-service-Managed-Database.svg"
+  },
+  "managed-desktop": {
+    "file": "managed-desktop.svg",
+    "official_id": "10311",
+    "official_name": "Managed Desktop",
+    "source": "10311-icon-service-Managed-Desktop.svg"
+  },
+  "managed-devops-pools": {
+    "file": "managed-devops-pools.svg",
+    "official_id": "03393",
+    "official_name": "Managed DevOps Pools",
+    "source": "03393-icon-service-Managed-DevOps-Pools.svg"
+  },
+  "managed-file-shares": {
+    "file": "managed-file-shares.svg",
+    "official_id": "03549",
+    "official_name": "Managed File Shares",
+    "source": "03549-icon-service-Managed-File-Shares.svg"
+  },
+  "managed-identities": {
+    "file": "managed-identities.svg",
+    "official_id": "10227",
+    "official_name": "Entra Managed Identities",
+    "source": "10227-icon-service-Entra-Managed-Identities.svg"
+  },
+  "managed-identities-10227": {
+    "file": "managed-identities-10227.svg",
+    "official_id": "10227",
+    "official_name": "Managed Identities",
+    "source": "10227-icon-service-Managed-Identities.svg"
+  },
+  "managed-instance-apache-cassandra": {
+    "file": "managed-instance-apache-cassandra.svg",
+    "official_id": "02663",
+    "official_name": "Managed Instance Apache Cassandra",
+    "source": "02663-icon-service-Managed-Instance-Apache-Cassandra.svg"
+  },
+  "managed-service-fabric": {
+    "file": "managed-service-fabric.svg",
+    "official_id": "02370",
+    "official_name": "Managed Service Fabric",
+    "source": "02370-icon-service-Managed-Service-Fabric.svg"
+  },
+  "management-groups": {
+    "file": "management-groups.svg",
+    "official_id": "10011",
+    "official_name": "Management Groups",
+    "source": "10011-icon-service-Management-Groups.svg"
+  },
+  "management-portal": {
+    "file": "management-portal.svg",
+    "official_id": "10820",
+    "official_name": "Management Portal",
+    "source": "10820-icon-service-Management-Portal.svg"
+  },
+  "marketplace": {
+    "file": "marketplace.svg",
+    "official_id": "10008",
+    "official_name": "Marketplace",
+    "source": "10008-icon-service-Marketplace.svg"
+  },
+  "marketplace-management": {
+    "file": "marketplace-management.svg",
+    "official_id": "10112",
+    "official_name": "Marketplace Management",
+    "source": "10112-icon-service-Marketplace-Management.svg"
+  },
+  "media": {
+    "file": "media.svg",
+    "official_id": "10854",
+    "official_name": "Media",
+    "source": "10854-icon-service-Media.svg"
+  },
+  "media-file": {
+    "file": "media-file.svg",
+    "official_id": "10821",
+    "official_name": "Media File",
+    "source": "10821-icon-service-Media-File.svg"
+  },
+  "medtech-service": {
+    "file": "medtech-service.svg",
+    "official_id": "02660",
+    "official_name": "MedTech Service",
+    "source": "02660-icon-service-MedTech-Service.svg"
+  },
+  "mesh-applications": {
+    "file": "mesh-applications.svg",
+    "official_id": "10024",
+    "official_name": "Mesh Applications",
+    "source": "10024-icon-service-Mesh-Applications.svg"
+  },
+  "metrics": {
+    "file": "metrics.svg",
+    "official_id": "00020",
+    "official_name": "Metrics",
+    "source": "00020-icon-service-Metrics.svg"
+  },
+  "metrics-advisor": {
+    "file": "metrics-advisor.svg",
+    "official_id": "02409",
+    "official_name": "Metrics Advisor",
+    "source": "02409-icon-service-Metrics-Advisor.svg"
+  },
+  "microsoft-defender-easm": {
+    "file": "microsoft-defender-easm.svg",
+    "official_id": "03336",
+    "official_name": "Microsoft Defender EASM",
+    "source": "03336-icon-service-Microsoft-Defender-EASM.svg"
+  },
+  "microsoft-defender-for-cloud": {
+    "file": "microsoft-defender-for-cloud.svg",
+    "official_id": "10241",
+    "official_name": "Microsoft Defender for Cloud",
+    "source": "10241-icon-service-Microsoft-Defender-for-Cloud.svg"
+  },
+  "microsoft-defender-for-iot": {
+    "file": "microsoft-defender-for-iot.svg",
+    "official_id": "02247",
+    "official_name": "Microsoft Defender for IoT",
+    "source": "02247-icon-service-Microsoft-Defender-for-IoT.svg"
+  },
+  "microsoft-dev-box": {
+    "file": "microsoft-dev-box.svg",
+    "official_id": "03250",
+    "official_name": "Microsoft Dev Box",
+    "source": "03250-icon-service-Microsoft-Dev-Box.svg"
+  },
+  "microsoft-discovery": {
+    "file": "microsoft-discovery.svg",
+    "official_id": "032869111",
+    "official_name": "Microsoft Discovery",
+    "source": "032869111-icon-service-Microsoft-Discovery.svg"
+  },
+  "mindaro": {
+    "file": "mindaro.svg",
+    "official_id": "10350",
+    "official_name": "Mindaro",
+    "source": "10350-icon-service-Mindaro.svg"
+  },
+  "mission-landing-zone": {
+    "file": "mission-landing-zone.svg",
+    "official_id": "02793",
+    "official_name": "Mission Landing Zone",
+    "source": "02793-icon-service-Mission-Landing-Zone.svg"
+  },
+  "mobile": {
+    "file": "mobile.svg",
+    "official_id": "10822",
+    "official_name": "Mobile",
+    "source": "10822-icon-service-Mobile.svg"
+  },
+  "mobile-engagement": {
+    "file": "mobile-engagement.svg",
+    "official_id": "10823",
+    "official_name": "Mobile Engagement",
+    "source": "10823-icon-service-Mobile-Engagement.svg"
+  },
+  "mobile-networks": {
+    "file": "mobile-networks.svg",
+    "official_id": "02794",
+    "official_name": "Mobile Networks",
+    "source": "02794-icon-service-Mobile-Networks.svg"
+  },
+  "modular-data-center": {
+    "file": "modular-data-center.svg",
+    "official_id": "02323",
+    "official_name": "Modular Data Center",
+    "source": "02323-icon-service-Modular-Data-Center.svg"
+  },
+  "module": {
+    "file": "module.svg",
+    "official_id": "10855",
+    "official_name": "Module",
+    "source": "10855-icon-service-Module.svg"
+  },
+  "monitor": {
+    "file": "monitor.svg",
+    "official_id": "00001",
+    "official_name": "Monitor",
+    "source": "00001-icon-service-Monitor.svg"
+  },
+  "monitor-health-models": {
+    "file": "monitor-health-models.svg",
+    "official_id": "03528",
+    "official_name": "Monitor Health Models",
+    "source": "03528-icon-service-Monitor-Health-Models.svg"
+  },
+  "multi-factor-authentication": {
+    "file": "multi-factor-authentication.svg",
+    "official_id": "03256",
+    "official_name": "Multi Factor Authentication",
+    "source": "03256-icon-service-Multi-Factor-Authentication.svg"
+  },
+  "multi-tenancy": {
+    "file": "multi-tenancy.svg",
+    "official_id": "00965",
+    "official_name": "Multi Tenancy",
+    "source": "00965-icon-service-Multi-Tenancy.svg"
+  },
+  "multifactor-authentication": {
+    "file": "multifactor-authentication.svg",
+    "official_id": "03344",
+    "official_name": "Multifactor Authentication",
+    "source": "03344-icon-service-Multifactor-Authentication.svg"
+  },
+  "my-customers": {
+    "file": "my-customers.svg",
+    "official_id": "00014",
+    "official_name": "My Customers",
+    "source": "00014-icon-service-My-Customers.svg"
+  },
+  "mysql": {
+    "file": "mysql.svg",
+    "official_id": "10122",
+    "official_name": "Azure Database MySQL Server",
+    "source": "10122-icon-service-Azure-Database-MySQL-Server.svg"
+  },
+  "nat": {
+    "file": "nat.svg",
+    "official_id": "10310",
+    "official_name": "NAT",
+    "source": "10310-icon-service-NAT.svg"
+  },
+  "nat-gateway": {
+    "file": "nat-gateway.svg",
+    "official_id": "10310",
+    "official_name": "NAT",
+    "source": "10310-icon-service-NAT.svg"
+  },
+  "network-foundation-hub": {
+    "file": "network-foundation-hub.svg",
+    "official_id": "03643",
+    "official_name": "Network Foundation Hub",
+    "source": "03643-icon-service-Network-Foundation-Hub.svg"
+  },
+  "network-interfaces": {
+    "file": "network-interfaces.svg",
+    "official_id": "10080",
+    "official_name": "Network Interfaces",
+    "source": "10080-icon-service-Network-Interfaces.svg"
+  },
+  "network-managers": {
+    "file": "network-managers.svg",
+    "official_id": "02237",
+    "official_name": "Network Managers",
+    "source": "02237-icon-service-Network-Managers.svg"
+  },
+  "network-security-groups": {
+    "file": "network-security-groups.svg",
+    "official_id": "10067",
+    "official_name": "Network Security Groups",
+    "source": "10067-icon-service-Network-Security-Groups.svg"
+  },
+  "network-security-hub": {
+    "file": "network-security-hub.svg",
+    "official_id": "03650",
+    "official_name": "Network Security Hub",
+    "source": "03650-icon-service-Network-Security-Hub.svg"
+  },
+  "network-security-perimeters": {
+    "file": "network-security-perimeters.svg",
+    "official_id": "02939",
+    "official_name": "Network Security Perimeters",
+    "source": "02939-icon-service-Network-Security-Perimeters.svg"
+  },
+  "network-watcher": {
+    "file": "network-watcher.svg",
+    "official_id": "10066",
+    "official_name": "Network Watcher",
+    "source": "10066-icon-service-Network-Watcher.svg"
+  },
+  "notification-hub-namespaces": {
+    "file": "notification-hub-namespaces.svg",
+    "official_id": "10053",
+    "official_name": "Notification Hub Namespaces",
+    "source": "10053-icon-service-Notification-Hub-Namespaces.svg"
+  },
+  "notification-hubs": {
+    "file": "notification-hubs.svg",
+    "official_id": "10045",
+    "official_name": "Notification Hubs",
+    "source": "10045-icon-service-Notification-Hubs.svg"
+  },
+  "on-premises-data-gateways": {
+    "file": "on-premises-data-gateways.svg",
+    "official_id": "10070",
+    "official_name": "On Premises Data Gateways",
+    "source": "10070-icon-service-On-Premises-Data-Gateways.svg"
+  },
+  "open-supply-chain-platform": {
+    "file": "open-supply-chain-platform.svg",
+    "official_id": "02602",
+    "official_name": "Open Supply Chain Platform",
+    "source": "02602-icon-service-Open-Supply-Chain-Platform.svg"
+  },
+  "operation-log-classic": {
+    "file": "operation-log-classic.svg",
+    "official_id": "00024",
+    "official_name": "Operation Log (Classic)",
+    "source": "00024-icon-service-Operation-Log-(Classic).svg"
+  },
+  "oracle-database": {
+    "file": "oracle-database.svg",
+    "official_id": "03490",
+    "official_name": "Oracle Database",
+    "source": "03490-icon-service-Oracle-Database.svg"
+  },
+  "os-images-classic": {
+    "file": "os-images-classic.svg",
+    "official_id": "10027",
+    "official_name": "OS Images (Classic)",
+    "source": "10027-icon-service-OS-Images-(Classic).svg"
+  },
+  "osconfig": {
+    "file": "osconfig.svg",
+    "official_id": "03365",
+    "official_name": "OSConfig",
+    "source": "03365-icon-service-OSConfig.svg"
+  },
+  "outbound-connection": {
+    "file": "outbound-connection.svg",
+    "official_id": "10364",
+    "official_name": "Outbound Connection",
+    "source": "10364-icon-service-Outbound-Connection.svg"
+  },
+  "partner-namespace": {
+    "file": "partner-namespace.svg",
+    "official_id": "02266",
+    "official_name": "Partner Namespace",
+    "source": "02266-icon-service-Partner-Namespace.svg"
+  },
+  "partner-registration": {
+    "file": "partner-registration.svg",
+    "official_id": "02265",
+    "official_name": "Partner Registration",
+    "source": "02265-icon-service-Partner-Registration.svg"
+  },
+  "partner-topic": {
+    "file": "partner-topic.svg",
+    "official_id": "02072",
+    "official_name": "Partner Topic",
+    "source": "02072-icon-service-Partner-Topic.svg"
+  },
+  "peering-service": {
+    "file": "peering-service.svg",
+    "official_id": "00970",
+    "official_name": "Peering Service",
+    "source": "00970-icon-service-Peering-Service.svg"
+  },
+  "peerings": {
+    "file": "peerings.svg",
+    "official_id": "01285",
+    "official_name": "Peerings",
+    "source": "01285-icon-service-Peerings.svg"
+  },
+  "personalizers": {
+    "file": "personalizers.svg",
+    "official_id": "00796",
+    "official_name": "Personalizers",
+    "source": "00796-icon-service-Personalizers.svg"
+  },
+  "planetary-computer-pro": {
+    "file": "planetary-computer-pro.svg",
+    "official_id": "03755",
+    "official_name": "Planetary Computer Pro",
+    "source": "03755-icon-service-Planetary-Computer-Pro.svg"
+  },
+  "policy": {
+    "file": "policy.svg",
+    "official_id": "10316",
+    "official_name": "Policy",
+    "source": "10316-icon-service-Policy.svg"
+  },
+  "postgresql": {
+    "file": "postgresql.svg",
+    "official_id": "10131",
+    "official_name": "Azure Database PostgreSQL Server",
+    "source": "10131-icon-service-Azure-Database-PostgreSQL-Server.svg"
+  },
+  "power": {
+    "file": "power.svg",
+    "official_id": "10824",
+    "official_name": "Power",
+    "source": "10824-icon-service-Power.svg"
+  },
+  "power-bi": {
+    "file": "power-bi.svg",
+    "official_id": "03332",
+    "official_name": "Power BI Embedded",
+    "source": "03332-icon-service-Power-BI-Embedded.svg"
+  },
+  "power-bi-embedded": {
+    "file": "power-bi-embedded.svg",
+    "official_id": "03332",
+    "official_name": "Power BI Embedded",
+    "source": "03332-icon-service-Power-BI-Embedded.svg"
+  },
+  "power-platform": {
+    "file": "power-platform.svg",
+    "official_id": "03335",
+    "official_name": "Power Platform",
+    "source": "03335-icon-service-Power-Platform.svg"
+  },
+  "power-up": {
+    "file": "power-up.svg",
+    "official_id": "10826",
+    "official_name": "Power Up",
+    "source": "10826-icon-service-Power-Up.svg"
+  },
+  "powershell": {
+    "file": "powershell.svg",
+    "official_id": "10825",
+    "official_name": "Powershell",
+    "source": "10825-icon-service-Powershell.svg"
+  },
+  "preview-features": {
+    "file": "preview-features.svg",
+    "official_id": "00456",
+    "official_name": "Preview Features",
+    "source": "00456-icon-service-Preview-Features.svg"
+  },
+  "private-endpoints": {
+    "file": "private-endpoints.svg",
+    "official_id": "02579",
+    "official_name": "Private Endpoints",
+    "source": "02579-icon-service-Private-Endpoints.svg"
+  },
+  "private-link": {
+    "file": "private-link.svg",
+    "official_id": "00427",
+    "official_name": "Private Link",
+    "source": "00427-icon-service-Private-Link.svg"
+  },
+  "private-link-service": {
+    "file": "private-link-service.svg",
+    "official_id": "01105",
+    "official_name": "Private Link Service",
+    "source": "01105-icon-service-Private-Link-Service.svg"
+  },
+  "private-link-services": {
+    "file": "private-link-services.svg",
+    "official_id": "02209",
+    "official_name": "Private Link Services",
+    "source": "02209-icon-service-Private-Link-Services.svg"
+  },
+  "process-explorer": {
+    "file": "process-explorer.svg",
+    "official_id": "10828",
+    "official_name": "Process Explorer",
+    "source": "10828-icon-service-Process-Explorer.svg"
+  },
+  "production-ready-database": {
+    "file": "production-ready-database.svg",
+    "official_id": "10829",
+    "official_name": "Production Ready Database",
+    "source": "10829-icon-service-Production-Ready-Database.svg"
+  },
+  "promethus": {
+    "file": "promethus.svg",
+    "official_id": "033112809",
+    "official_name": "promethus",
+    "source": "033112809-icon-service-promethus.svg"
+  },
+  "proximity-placement-groups": {
+    "file": "proximity-placement-groups.svg",
+    "official_id": "10365",
+    "official_name": "Proximity Placement Groups",
+    "source": "10365-icon-service-Proximity-Placement-Groups.svg"
+  },
+  "public-ip-addresses": {
+    "file": "public-ip-addresses.svg",
+    "official_id": "10069",
+    "official_name": "Public IP Addresses",
+    "source": "10069-icon-service-Public-IP-Addresses.svg"
+  },
+  "public-ip-addresses-classic": {
+    "file": "public-ip-addresses-classic.svg",
+    "official_id": "10068",
+    "official_name": "Public IP Addresses (Classic)",
+    "source": "10068-icon-service-Public-IP-Addresses-(Classic).svg"
+  },
+  "public-ip-prefixes": {
+    "file": "public-ip-prefixes.svg",
+    "official_id": "10372",
+    "official_name": "Public IP Prefixes",
+    "source": "10372-icon-service-Public-IP-Prefixes.svg"
+  },
+  "pubsub": {
+    "file": "pubsub.svg",
+    "official_id": "02987",
+    "official_name": "pubsub",
+    "source": "02987-icon-service-pubsub.svg"
+  },
+  "qna-makers": {
+    "file": "qna-makers.svg",
+    "official_id": "00799",
+    "official_name": "QnA Makers",
+    "source": "00799-icon-service-QnA-Makers.svg"
+  },
+  "quickstart-center": {
+    "file": "quickstart-center.svg",
+    "official_id": "10010",
+    "official_name": "Quickstart Center",
+    "source": "10010-icon-service-Quickstart-Center.svg"
+  },
+  "recent": {
+    "file": "recent.svg",
+    "official_id": "10006",
+    "official_name": "Recent",
+    "source": "10006-icon-service-Recent.svg"
+  },
+  "recovery-services-vaults": {
+    "file": "recovery-services-vaults.svg",
+    "official_id": "00017",
+    "official_name": "Recovery Services Vaults",
+    "source": "00017-icon-service-Recovery-Services-Vaults.svg"
+  },
+  "region-management": {
+    "file": "region-management.svg",
+    "official_id": "10116",
+    "official_name": "Region Management",
+    "source": "10116-icon-service-Region-Management.svg"
+  },
+  "relays": {
+    "file": "relays.svg",
+    "official_id": "10209",
+    "official_name": "Relays",
+    "source": "10209-icon-service-Relays.svg"
+  },
+  "remote-rendering": {
+    "file": "remote-rendering.svg",
+    "official_id": "00698",
+    "official_name": "Remote Rendering",
+    "source": "00698-icon-service-Remote-Rendering.svg"
+  },
+  "reservations": {
+    "file": "reservations.svg",
+    "official_id": "10003",
+    "official_name": "Reservations",
+    "source": "10003-icon-service-Reservations.svg"
+  },
+  "reserved-capacity": {
+    "file": "reserved-capacity.svg",
+    "official_id": "02638",
+    "official_name": "Reserved Capacity",
+    "source": "02638-icon-service-Reserved-Capacity.svg"
+  },
+  "reserved-ip-addresses-classic": {
+    "file": "reserved-ip-addresses-classic.svg",
+    "official_id": "10371",
+    "official_name": "Reserved IP Addresses (Classic)",
+    "source": "10371-icon-service-Reserved-IP-Addresses-(Classic).svg"
+  },
+  "resiliency": {
+    "file": "resiliency.svg",
+    "official_id": "034923704",
+    "official_name": "Resiliency",
+    "source": "034923704-icon-service-Resiliency.svg"
+  },
+  "resource-explorer": {
+    "file": "resource-explorer.svg",
+    "official_id": "10349",
+    "official_name": "Resource Explorer",
+    "source": "10349-icon-service-Resource-Explorer.svg"
+  },
+  "resource-graph-explorer": {
+    "file": "resource-graph-explorer.svg",
+    "official_id": "10318",
+    "official_name": "Resource Graph Explorer",
+    "source": "10318-icon-service-Resource-Graph-Explorer.svg"
+  },
+  "resource-group-list": {
+    "file": "resource-group-list.svg",
+    "official_id": "10830",
+    "official_name": "Resource Group List",
+    "source": "10830-icon-service-Resource-Group-List.svg"
+  },
+  "resource-groups": {
+    "file": "resource-groups.svg",
+    "official_id": "10007",
+    "official_name": "Resource Groups",
+    "source": "10007-icon-service-Resource-Groups.svg"
+  },
+  "resource-guard": {
+    "file": "resource-guard.svg",
+    "official_id": "02819",
+    "official_name": "Resource Guard",
+    "source": "02819-icon-service-Resource-Guard.svg"
+  },
+  "resource-linked": {
+    "file": "resource-linked.svg",
+    "official_id": "10831",
+    "official_name": "Resource Linked",
+    "source": "10831-icon-service-Resource-Linked.svg"
+  },
+  "resource-management-private-link": {
+    "file": "resource-management-private-link.svg",
+    "official_id": "02145",
+    "official_name": "Resource Management Private Link",
+    "source": "02145-icon-service-Resource-Management-Private-Link.svg"
+  },
+  "resource-mover": {
+    "file": "resource-mover.svg",
+    "official_id": "02200",
+    "official_name": "Resource Mover",
+    "source": "02200-icon-service-Resource-Mover.svg"
+  },
+  "resources-provider": {
+    "file": "resources-provider.svg",
+    "official_id": "03366",
+    "official_name": "Resources Provider",
+    "source": "03366-icon-service-Resources-Provider.svg"
+  },
+  "restore-points": {
+    "file": "restore-points.svg",
+    "official_id": "02817",
+    "official_name": "Restore Points",
+    "source": "02817-icon-service-Restore-Points.svg"
+  },
+  "restore-points-collections": {
+    "file": "restore-points-collections.svg",
+    "official_id": "02818",
+    "official_name": "Restore Points Collections",
+    "source": "02818-icon-service-Restore-Points-Collections.svg"
+  },
+  "route-filters": {
+    "file": "route-filters.svg",
+    "official_id": "10071",
+    "official_name": "Route Filters",
+    "source": "10071-icon-service-Route-Filters.svg"
+  },
+  "route-tables": {
+    "file": "route-tables.svg",
+    "official_id": "10082",
+    "official_name": "Route Tables",
+    "source": "10082-icon-service-Route-Tables.svg"
+  },
+  "rtos": {
+    "file": "rtos.svg",
+    "official_id": "10778",
+    "official_name": "RTOS",
+    "source": "10778-icon-service-RTOS.svg"
+  },
+  "savings-plans": {
+    "file": "savings-plans.svg",
+    "official_id": "02880",
+    "official_name": "Savings Plans",
+    "source": "02880-icon-service-Savings-Plans.svg"
+  },
+  "scheduled-actions": {
+    "file": "scheduled-actions.svg",
+    "official_id": "033049334",
+    "official_name": "Scheduled Actions",
+    "source": "033049334-icon-service-Scheduled-Actions.svg"
+  },
+  "scheduler": {
+    "file": "scheduler.svg",
+    "official_id": "10833",
+    "official_name": "Scheduler",
+    "source": "10833-icon-service-Scheduler.svg"
+  },
+  "scheduler-job-collections": {
+    "file": "scheduler-job-collections.svg",
+    "official_id": "00010",
+    "official_name": "Scheduler Job Collections",
+    "source": "00010-icon-service-Scheduler-Job-Collections.svg"
+  },
+  "scvmm-management-servers": {
+    "file": "scvmm-management-servers.svg",
+    "official_id": "02503",
+    "official_name": "SCVMM Management Servers",
+    "source": "02503-icon-service-SCVMM-Management-Servers.svg"
+  },
+  "search": {
+    "file": "search.svg",
+    "official_id": "10834",
+    "official_name": "Search",
+    "source": "10834-icon-service-Search.svg"
+  },
+  "search-grid": {
+    "file": "search-grid.svg",
+    "official_id": "10856",
+    "official_name": "Search Grid",
+    "source": "10856-icon-service-Search-Grid.svg"
+  },
+  "security": {
+    "file": "security.svg",
+    "official_id": "00321",
+    "official_name": "Security",
+    "source": "00321-icon-service-Security.svg"
+  },
+  "security-baselines": {
+    "file": "security-baselines.svg",
+    "official_id": "10336",
+    "official_name": "Security Baselines",
+    "source": "10336-icon-service-Security-Baselines.svg"
+  },
+  "sendgrid-accounts": {
+    "file": "sendgrid-accounts.svg",
+    "official_id": "10220",
+    "official_name": "SendGrid Accounts",
+    "source": "10220-icon-service-SendGrid-Accounts.svg"
+  },
+  "sentinel": {
+    "file": "sentinel.svg",
+    "official_id": "10248",
+    "official_name": "Azure Sentinel",
+    "source": "10248-icon-service-Azure-Sentinel.svg"
+  },
+  "server-farm": {
+    "file": "server-farm.svg",
+    "official_id": "10835",
+    "official_name": "Server Farm",
+    "source": "10835-icon-service-Server-Farm.svg"
+  },
+  "serverless-search": {
+    "file": "serverless-search.svg",
+    "official_id": "03321",
+    "official_name": "Serverless Search",
+    "source": "03321-icon-service-Serverless-Search.svg"
+  },
+  "service-bus": {
+    "file": "service-bus.svg",
+    "official_id": "10836",
+    "official_name": "Azure Service Bus",
+    "source": "10836-icon-service-Azure-Service-Bus.svg"
+  },
+  "service-catalog-mad": {
+    "file": "service-catalog-mad.svg",
+    "official_id": "00027",
+    "official_name": "Service Catalog MAD",
+    "source": "00027-icon-service-Service-Catalog-MAD.svg"
+  },
+  "service-endpoint-policies": {
+    "file": "service-endpoint-policies.svg",
+    "official_id": "10085",
+    "official_name": "Service Endpoint Policies",
+    "source": "10085-icon-service-Service-Endpoint-Policies.svg"
+  },
+  "service-fabric-clusters": {
+    "file": "service-fabric-clusters.svg",
+    "official_id": "10036",
+    "official_name": "Service Fabric Clusters",
+    "source": "10036-icon-service-Service-Fabric-Clusters.svg"
+  },
+  "service-group-relationships": {
+    "file": "service-group-relationships.svg",
+    "official_id": "030777508",
+    "official_name": "Service Group Relationships",
+    "source": "030777508-icon-service-Service-Group-Relationships.svg"
+  },
+  "service-group-relationships-030777508": {
+    "file": "service-group-relationships-030777508.svg",
+    "official_id": "030777508",
+    "official_name": "Service Group Relationships",
+    "source": "030777508-icon-service-Service-Group-Relationships.svg"
+  },
+  "service-group-relationships-030777508-2": {
+    "file": "service-group-relationships-030777508-2.svg",
+    "official_id": "030777508",
+    "official_name": "Service Group Relationships",
+    "source": "030777508 -icon-service-Service-Group-Relationships.svg"
+  },
+  "service-groups": {
+    "file": "service-groups.svg",
+    "official_id": "029637767",
+    "official_name": "Service Groups",
+    "source": "029637767-icon-service-Service-Groups.svg"
+  },
+  "service-health": {
+    "file": "service-health.svg",
+    "official_id": "10004",
+    "official_name": "Service Health",
+    "source": "10004-icon-service-Service-Health.svg"
+  },
+  "service-providers": {
+    "file": "service-providers.svg",
+    "official_id": "00025",
+    "official_name": "Service Providers",
+    "source": "00025-icon-service-Service-Providers.svg"
+  },
+  "shared-image-galleries": {
+    "file": "shared-image-galleries.svg",
+    "official_id": "10039",
+    "official_name": "Shared Image Galleries",
+    "source": "10039-icon-service-Shared-Image-Galleries.svg"
+  },
+  "signalr": {
+    "file": "signalr.svg",
+    "official_id": "10052",
+    "official_name": "SignalR",
+    "source": "10052-icon-service-SignalR.svg"
+  },
+  "software-as-a-service": {
+    "file": "software-as-a-service.svg",
+    "official_id": "10213",
+    "official_name": "Software as a Service",
+    "source": "10213-icon-service-Software-as-a-Service.svg"
+  },
+  "software-updates": {
+    "file": "software-updates.svg",
+    "official_id": "10335",
+    "official_name": "Software Updates",
+    "source": "10335-icon-service-Software-Updates.svg"
+  },
+  "solutions": {
+    "file": "solutions.svg",
+    "official_id": "00021",
+    "official_name": "Solutions",
+    "source": "00021-icon-service-Solutions.svg"
+  },
+  "sonic-dash": {
+    "file": "sonic-dash.svg",
+    "official_id": "02922",
+    "official_name": "Sonic Dash",
+    "source": "02922-icon-service-Sonic-Dash.svg"
+  },
+  "spatial-anchor-accounts": {
+    "file": "spatial-anchor-accounts.svg",
+    "official_id": "10352",
+    "official_name": "Spatial Anchor Accounts",
+    "source": "10352-icon-service-Spatial-Anchor-Accounts.svg"
+  },
+  "speech": {
+    "file": "speech.svg",
+    "official_id": "00797",
+    "official_name": "Speech Services",
+    "source": "00797-icon-service-Speech-Services.svg"
+  },
+  "speech-services": {
+    "file": "speech-services.svg",
+    "official_id": "00797",
+    "official_name": "Speech Services",
+    "source": "00797-icon-service-Speech-Services.svg"
+  },
+  "spot-vm": {
+    "file": "spot-vm.svg",
+    "official_id": "02695",
+    "official_name": "Spot VM",
+    "source": "02695-icon-service-Spot-VM.svg"
+  },
+  "spot-vmss": {
+    "file": "spot-vmss.svg",
+    "official_id": "02692",
+    "official_name": "Spot VMSS",
+    "source": "02692-icon-service-Spot-VMSS.svg"
+  },
+  "sql-data-warehouses": {
+    "file": "sql-data-warehouses.svg",
+    "official_id": "00036",
+    "official_name": "SQL Data Warehouses",
+    "source": "00036-icon-service-SQL-Data-Warehouses.svg"
+  },
+  "sql-database": {
+    "file": "sql-database.svg",
+    "official_id": "10130",
+    "official_name": "SQL Database",
+    "source": "10130-icon-service-SQL-Database.svg"
+  },
+  "sql-database-fleet-manager": {
+    "file": "sql-database-fleet-manager.svg",
+    "official_id": "03565",
+    "official_name": "SQL Database Fleet Manager",
+    "source": "03565-icon-service-SQL-Database-Fleet-Manager.svg"
+  },
+  "sql-elastic-pools": {
+    "file": "sql-elastic-pools.svg",
+    "official_id": "10134",
+    "official_name": "SQL Elastic Pools",
+    "source": "10134-icon-service-SQL-Elastic-Pools.svg"
+  },
+  "sql-managed-instance": {
+    "file": "sql-managed-instance.svg",
+    "official_id": "10136",
+    "official_name": "SQL Managed Instance",
+    "source": "10136-icon-service-SQL-Managed-Instance.svg"
+  },
+  "sql-server": {
+    "file": "sql-server.svg",
+    "official_id": "10132",
+    "official_name": "SQL Server",
+    "source": "10132-icon-service-SQL-Server.svg"
+  },
+  "sql-server-registries": {
+    "file": "sql-server-registries.svg",
+    "official_id": "10351",
+    "official_name": "SQL Server Registries",
+    "source": "10351-icon-service-SQL-Server-Registries.svg"
+  },
+  "ssd": {
+    "file": "ssd.svg",
+    "official_id": "10837",
+    "official_name": "SSD",
+    "source": "10837-icon-service-SSD.svg"
+  },
+  "ssh-keys": {
+    "file": "ssh-keys.svg",
+    "official_id": "00412",
+    "official_name": "SSH Keys",
+    "source": "00412-icon-service-SSH-Keys.svg"
+  },
+  "ssis-lift-and-shift-ir": {
+    "file": "ssis-lift-and-shift-ir.svg",
+    "official_id": "02392",
+    "official_name": "SSIS Lift And Shift IR",
+    "source": "02392-icon-service-SSIS-Lift-And-Shift-IR.svg"
+  },
+  "stack-hci-premium": {
+    "file": "stack-hci-premium.svg",
+    "official_id": "03466",
+    "official_name": "Stack HCI Premium",
+    "source": "03466-icon-service-Stack-HCI-Premium.svg"
+  },
+  "stage-maps": {
+    "file": "stage-maps.svg",
+    "official_id": "030868929",
+    "official_name": "Stage Maps",
+    "source": "030868929-icon-service-Stage-Maps.svg"
+  },
+  "static-apps": {
+    "file": "static-apps.svg",
+    "official_id": "01007",
+    "official_name": "Static Apps",
+    "source": "01007-icon-service-Static-Apps.svg"
+  },
+  "static-web-apps": {
+    "file": "static-web-apps.svg",
+    "official_id": "01007",
+    "official_name": "Static Apps",
+    "source": "01007-icon-service-Static-Apps.svg"
+  },
+  "storage-accounts": {
+    "file": "storage-accounts.svg",
+    "official_id": "10086",
+    "official_name": "Storage Accounts",
+    "source": "10086-icon-service-Storage-Accounts.svg"
+  },
+  "storage-accounts-classic": {
+    "file": "storage-accounts-classic.svg",
+    "official_id": "10087",
+    "official_name": "Storage Accounts (Classic)",
+    "source": "10087-icon-service-Storage-Accounts-(Classic).svg"
+  },
+  "storage-actions": {
+    "file": "storage-actions.svg",
+    "official_id": "03502",
+    "official_name": "Storage Actions",
+    "source": "03502-icon-service-Storage-Actions.svg"
+  },
+  "storage-azure-files": {
+    "file": "storage-azure-files.svg",
+    "official_id": "10838",
+    "official_name": "Storage Azure Files",
+    "source": "10838-icon-service-Storage-Azure-Files.svg"
+  },
+  "storage-container": {
+    "file": "storage-container.svg",
+    "official_id": "10839",
+    "official_name": "Storage Container",
+    "source": "10839-icon-service-Storage-Container.svg"
+  },
+  "storage-explorer": {
+    "file": "storage-explorer.svg",
+    "official_id": "10091",
+    "official_name": "Storage Explorer",
+    "source": "10091-icon-service-Storage-Explorer.svg"
+  },
+  "storage-functions": {
+    "file": "storage-functions.svg",
+    "official_id": "02909",
+    "official_name": "Storage Functions",
+    "source": "02909-icon-service-Storage-Functions.svg"
+  },
+  "storage-hubs": {
+    "file": "storage-hubs.svg",
+    "official_id": "030486388",
+    "official_name": "Storage Hubs",
+    "source": "030486388-icon-service-Storage-Hubs.svg"
+  },
+  "storage-queue": {
+    "file": "storage-queue.svg",
+    "official_id": "10840",
+    "official_name": "Storage Queue",
+    "source": "10840-icon-service-Storage-Queue.svg"
+  },
+  "storage-sync-services": {
+    "file": "storage-sync-services.svg",
+    "official_id": "10093",
+    "official_name": "Storage Sync Services",
+    "source": "10093-icon-service-Storage-Sync-Services.svg"
+  },
+  "storsimple-data-managers": {
+    "file": "storsimple-data-managers.svg",
+    "official_id": "10092",
+    "official_name": "StorSimple Data Managers",
+    "source": "10092-icon-service-StorSimple-Data-Managers.svg"
+  },
+  "storsimple-device-managers": {
+    "file": "storsimple-device-managers.svg",
+    "official_id": "10089",
+    "official_name": "StorSimple Device Managers",
+    "source": "10089-icon-service-StorSimple-Device-Managers.svg"
+  },
+  "stream-analytics": {
+    "file": "stream-analytics.svg",
+    "official_id": "00042",
+    "official_name": "Stream Analytics Jobs",
+    "source": "00042-icon-service-Stream-Analytics-Jobs.svg"
+  },
+  "stream-analytics-jobs": {
+    "file": "stream-analytics-jobs.svg",
+    "official_id": "00042",
+    "official_name": "Stream Analytics Jobs",
+    "source": "00042-icon-service-Stream-Analytics-Jobs.svg"
+  },
+  "subnet": {
+    "file": "subnet.svg",
+    "official_id": "02742",
+    "official_name": "Subnet",
+    "source": "02742-icon-service-Subnet.svg"
+  },
+  "subscriptions": {
+    "file": "subscriptions.svg",
+    "official_id": "10002",
+    "official_name": "Subscriptions",
+    "source": "10002-icon-service-Subscriptions.svg"
+  },
+  "synapse-analytics": {
+    "file": "synapse-analytics.svg",
+    "official_id": "00606",
+    "official_name": "Azure Synapse Analytics",
+    "source": "00606-icon-service-Azure-Synapse-Analytics.svg"
+  },
+  "system-topic": {
+    "file": "system-topic.svg",
+    "official_id": "02073",
+    "official_name": "System Topic",
+    "source": "02073-icon-service-System-Topic.svg"
+  },
+  "table": {
+    "file": "table.svg",
+    "official_id": "10841",
+    "official_name": "Table",
+    "source": "10841-icon-service-Table.svg"
+  },
+  "tag": {
+    "file": "tag.svg",
+    "official_id": "10014",
+    "official_name": "Tag",
+    "source": "10014-icon-service-Tag.svg"
+  },
+  "tags": {
+    "file": "tags.svg",
+    "official_id": "10842",
+    "official_name": "Tags",
+    "source": "10842-icon-service-Tags.svg"
+  },
+  "targets-management": {
+    "file": "targets-management.svg",
+    "official_id": "02908",
+    "official_name": "Targets Management",
+    "source": "02908-icon-service-Targets-Management.svg"
+  },
+  "template-specs": {
+    "file": "template-specs.svg",
+    "official_id": "02340",
+    "official_name": "Template Specs",
+    "source": "02340-icon-service-Template-Specs.svg"
+  },
+  "templates": {
+    "file": "templates.svg",
+    "official_id": "10009",
+    "official_name": "Templates",
+    "source": "10009-icon-service-Templates.svg"
+  },
+  "tenant-properties": {
+    "file": "tenant-properties.svg",
+    "official_id": "02679",
+    "official_name": "Tenant Properties",
+    "source": "02679-icon-service-Tenant-Properties.svg"
+  },
+  "tenant-status": {
+    "file": "tenant-status.svg",
+    "official_id": "10342",
+    "official_name": "Tenant Status",
+    "source": "10342-icon-service-Tenant-Status.svg"
+  },
+  "test-base": {
+    "file": "test-base.svg",
+    "official_id": "02691",
+    "official_name": "Test Base",
+    "source": "02691-icon-service-Test-Base.svg"
+  },
+  "tfs-vc-repository": {
+    "file": "tfs-vc-repository.svg",
+    "official_id": "10843",
+    "official_name": "TFS VC Repository",
+    "source": "10843-icon-service-TFS-VC-Repository.svg"
+  },
+  "time-series-data-sets": {
+    "file": "time-series-data-sets.svg",
+    "official_id": "10198",
+    "official_name": "Time Series Data Sets",
+    "source": "10198-icon-service-Time-Series-Data-Sets.svg"
+  },
+  "time-series-insights-access-policies": {
+    "file": "time-series-insights-access-policies.svg",
+    "official_id": "10192",
+    "official_name": "Time Series Insights Access Policies",
+    "source": "10192-icon-service-Time-Series-Insights-Access-Policies.svg"
+  },
+  "time-series-insights-environments": {
+    "file": "time-series-insights-environments.svg",
+    "official_id": "10181",
+    "official_name": "Time Series Insights Environments",
+    "source": "10181-icon-service-Time-Series-Insights-Environments.svg"
+  },
+  "time-series-insights-event-sources": {
+    "file": "time-series-insights-event-sources.svg",
+    "official_id": "10188",
+    "official_name": "Time Series Insights Event Sources",
+    "source": "10188-icon-service-Time-Series-Insights-Event-Sources.svg"
+  },
+  "toolbox": {
+    "file": "toolbox.svg",
+    "official_id": "10844",
+    "official_name": "Toolbox",
+    "source": "10844-icon-service-Toolbox.svg"
+  },
+  "toolchain-orchestrator": {
+    "file": "toolchain-orchestrator.svg",
+    "official_id": "029109619",
+    "official_name": "Toolchain Orchestrator",
+    "source": "029109619-icon-service-Toolchain-Orchestrator.svg"
+  },
+  "traffic-manager": {
+    "file": "traffic-manager.svg",
+    "official_id": "10065",
+    "official_name": "Traffic Manager Profiles",
+    "source": "10065-icon-service-Traffic-Manager-Profiles.svg"
+  },
+  "traffic-manager-profiles": {
+    "file": "traffic-manager-profiles.svg",
+    "official_id": "10065",
+    "official_name": "Traffic Manager Profiles",
+    "source": "10065-icon-service-Traffic-Manager-Profiles.svg"
+  },
+  "translator": {
+    "file": "translator.svg",
+    "official_id": "00800",
+    "official_name": "Translator Text",
+    "source": "00800-icon-service-Translator-Text.svg"
+  },
+  "translator-text": {
+    "file": "translator-text.svg",
+    "official_id": "00800",
+    "official_name": "Translator Text",
+    "source": "00800-icon-service-Translator-Text.svg"
+  },
+  "troubleshoot": {
+    "file": "troubleshoot.svg",
+    "official_id": "10341",
+    "official_name": "Troubleshoot",
+    "source": "10341-icon-service-Troubleshoot.svg"
+  },
+  "universal-print": {
+    "file": "universal-print.svg",
+    "official_id": "00571",
+    "official_name": "Universal Print",
+    "source": "00571-icon-service-Universal-Print.svg"
+  },
+  "update-management-center": {
+    "file": "update-management-center.svg",
+    "official_id": "02846",
+    "official_name": "Update Management Center",
+    "source": "02846-icon-service-Update-Management-Center.svg"
+  },
+  "user-privacy": {
+    "file": "user-privacy.svg",
+    "official_id": "10303",
+    "official_name": "User Privacy",
+    "source": "10303-icon-service-User-Privacy.svg"
+  },
+  "user-settings": {
+    "file": "user-settings.svg",
+    "official_id": "10433",
+    "official_name": "User Settings",
+    "source": "10433-icon-service-User-Settings.svg"
+  },
+  "user-subscriptions": {
+    "file": "user-subscriptions.svg",
+    "official_id": "10111",
+    "official_name": "User Subscriptions",
+    "source": "10111-icon-service-User-Subscriptions.svg"
+  },
+  "users": {
+    "file": "users.svg",
+    "official_id": "10230",
+    "official_name": "Users",
+    "source": "10230-icon-service-Users.svg"
+  },
+  "verifiable-credentials": {
+    "file": "verifiable-credentials.svg",
+    "official_id": "01084",
+    "official_name": "Verifiable Credentials",
+    "source": "01084-icon-service-Verifiable-Credentials.svg"
+  },
+  "verification-as-a-service": {
+    "file": "verification-as-a-service.svg",
+    "official_id": "03225",
+    "official_name": "Verification As A Service",
+    "source": "03225-icon-service-Verification-As-A-Service.svg"
+  },
+  "versions": {
+    "file": "versions.svg",
+    "official_id": "10845",
+    "official_name": "Versions",
+    "source": "10845-icon-service-Versions.svg"
+  },
+  "video-analyzers": {
+    "file": "video-analyzers.svg",
+    "official_id": "00712",
+    "official_name": "Video Analyzers",
+    "source": "00712-icon-service-Video-Analyzers.svg"
+  },
+  "virtual-clusters": {
+    "file": "virtual-clusters.svg",
+    "official_id": "10127",
+    "official_name": "Virtual Clusters",
+    "source": "10127-icon-service-Virtual-Clusters.svg"
+  },
+  "virtual-enclaves": {
+    "file": "virtual-enclaves.svg",
+    "official_id": "03394",
+    "official_name": "Azure Enclaves",
+    "source": "03394-icon-service-Azure-Enclaves.svg"
+  },
+  "virtual-instance-for-sap": {
+    "file": "virtual-instance-for-sap.svg",
+    "official_id": "03089",
+    "official_name": "Virtual Instance for SAP",
+    "source": "03089-icon-service-Virtual-Instance-for-SAP.svg"
+  },
+  "virtual-machine": {
+    "file": "virtual-machine.svg",
+    "official_id": "10021",
+    "official_name": "Virtual Machine",
+    "source": "10021-icon-service-Virtual-Machine.svg"
+  },
+  "virtual-machines": {
+    "file": "virtual-machines.svg",
+    "official_id": "10021",
+    "official_name": "Virtual Machine",
+    "source": "10021-icon-service-Virtual-Machine.svg"
+  },
+  "virtual-machines-classic": {
+    "file": "virtual-machines-classic.svg",
+    "official_id": "10028",
+    "official_name": "Virtual Machines (Classic)",
+    "source": "10028-icon-service-Virtual-Machines-(Classic).svg"
+  },
+  "virtual-network-gateways": {
+    "file": "virtual-network-gateways.svg",
+    "official_id": "10063",
+    "official_name": "Virtual Network Gateways",
+    "source": "10063-icon-service-Virtual-Network-Gateways.svg"
+  },
+  "virtual-networks": {
+    "file": "virtual-networks.svg",
+    "official_id": "10061",
+    "official_name": "Virtual Networks",
+    "source": "10061-icon-service-Virtual-Networks.svg"
+  },
+  "virtual-networks-classic": {
+    "file": "virtual-networks-classic.svg",
+    "official_id": "10075",
+    "official_name": "Virtual Networks (Classic)",
+    "source": "10075-icon-service-Virtual-Networks-(Classic).svg"
+  },
+  "virtual-router": {
+    "file": "virtual-router.svg",
+    "official_id": "02496",
+    "official_name": "Virtual Router",
+    "source": "02496-icon-service-Virtual-Router.svg"
+  },
+  "virtual-visits-builder": {
+    "file": "virtual-visits-builder.svg",
+    "official_id": "02949",
+    "official_name": "Virtual Visits Builder",
+    "source": "02949-icon-service-Virtual-Visits-Builder.svg"
+  },
+  "virtual-wan-hub": {
+    "file": "virtual-wan-hub.svg",
+    "official_id": "00860",
+    "official_name": "Virtual WAN Hub",
+    "source": "00860-icon-service-Virtual-WAN-Hub.svg"
+  },
+  "virtual-wans": {
+    "file": "virtual-wans.svg",
+    "official_id": "10353",
+    "official_name": "Virtual WANs",
+    "source": "10353-icon-service-Virtual-WANs.svg"
+  },
+  "vm-app-definitions": {
+    "file": "vm-app-definitions.svg",
+    "official_id": "02805",
+    "official_name": "VM App Definitions",
+    "source": "02805-icon-service-VM-App-Definitions.svg"
+  },
+  "vm-app-versions": {
+    "file": "vm-app-versions.svg",
+    "official_id": "02806",
+    "official_name": "VM App Versions",
+    "source": "02806-icon-service-VM-App-Versions.svg"
+  },
+  "vm-image-version": {
+    "file": "vm-image-version.svg",
+    "official_id": "02866",
+    "official_name": "VM Image Version",
+    "source": "02866-icon-service-VM-Image-Version.svg"
+  },
+  "vm-images-classic": {
+    "file": "vm-images-classic.svg",
+    "official_id": "10040",
+    "official_name": "VM Images (Classic)",
+    "source": "10040-icon-service-VM-Images-(Classic).svg"
+  },
+  "vm-scale-sets": {
+    "file": "vm-scale-sets.svg",
+    "official_id": "10034",
+    "official_name": "VM Scale Sets",
+    "source": "10034-icon-service-VM-Scale-Sets.svg"
+  },
+  "vnet-appliance": {
+    "file": "vnet-appliance.svg",
+    "official_id": "034412066",
+    "official_name": "VNet Appliance",
+    "source": "034412066-icon-service-VNet-Appliance.svg"
+  },
+  "vpn-gateway": {
+    "file": "vpn-gateway.svg",
+    "official_id": "10063",
+    "official_name": "Virtual Network Gateways",
+    "source": "10063-icon-service-Virtual-Network-Gateways.svg"
+  },
+  "vpnclientwindows": {
+    "file": "vpnclientwindows.svg",
+    "official_id": "03694",
+    "official_name": "VPNClientWindows",
+    "source": "03694-icon-service-VPNClientWindows.svg"
+  },
+  "wac": {
+    "file": "wac.svg",
+    "official_id": "10355",
+    "official_name": "WAC",
+    "source": "10355-icon-service-WAC.svg"
+  },
+  "wac-installer": {
+    "file": "wac-installer.svg",
+    "official_id": "03563",
+    "official_name": "WAC Installer",
+    "source": "03563-icon-service-WAC-Installer.svg"
+  },
+  "web-app-database": {
+    "file": "web-app-database.svg",
+    "official_id": "02515",
+    "official_name": "Web App + Database",
+    "source": "02515-icon-service-Web-App-+-Database.svg"
+  },
+  "web-application-firewall": {
+    "file": "web-application-firewall.svg",
+    "official_id": "10362",
+    "official_name": "Web Application Firewall Policies(WAF)",
+    "source": "10362-icon-service-Web-Application-Firewall-Policies(WAF).svg"
+  },
+  "web-application-firewall-policies-waf": {
+    "file": "web-application-firewall-policies-waf.svg",
+    "official_id": "10362",
+    "official_name": "Web Application Firewall Policies(WAF)",
+    "source": "10362-icon-service-Web-Application-Firewall-Policies(WAF).svg"
+  },
+  "web-application-firewall-policieswaf": {
+    "file": "web-application-firewall-policieswaf.svg",
+    "official_id": "10362",
+    "official_name": "Web Application Firewall Policies(WAF)",
+    "source": "10362-icon-service-Web-Application-Firewall-Policies(WAF).svg"
+  },
+  "web-jobs": {
+    "file": "web-jobs.svg",
+    "official_id": "10846",
+    "official_name": "Web Jobs",
+    "source": "10846-icon-service-Web-Jobs.svg"
+  },
+  "web-slots": {
+    "file": "web-slots.svg",
+    "official_id": "10849",
+    "official_name": "Web Slots",
+    "source": "10849-icon-service-Web-Slots.svg"
+  },
+  "web-test": {
+    "file": "web-test.svg",
+    "official_id": "10850",
+    "official_name": "Web Test",
+    "source": "10850-icon-service-Web-Test.svg"
+  },
+  "website-power": {
+    "file": "website-power.svg",
+    "official_id": "10847",
+    "official_name": "Website Power",
+    "source": "10847-icon-service-Website-Power.svg"
+  },
+  "website-staging": {
+    "file": "website-staging.svg",
+    "official_id": "10848",
+    "official_name": "Website Staging",
+    "source": "10848-icon-service-Website-Staging.svg"
+  },
+  "windows-notification-services": {
+    "file": "windows-notification-services.svg",
+    "official_id": "02733",
+    "official_name": "Windows Notification Services",
+    "source": "02733-icon-service-Windows-Notification-Services.svg"
+  },
+  "windows10-core-services": {
+    "file": "windows10-core-services.svg",
+    "official_id": "10203",
+    "official_name": "Windows10 Core Services",
+    "source": "10203-icon-service-Windows10-Core-Services.svg"
+  },
+  "workbooks": {
+    "file": "workbooks.svg",
+    "official_id": "10851",
+    "official_name": "Workbooks",
+    "source": "10851-icon-service-Workbooks.svg"
+  },
+  "worker-container-app": {
+    "file": "worker-container-app.svg",
+    "official_id": "02884",
+    "official_name": "Worker Container App",
+    "source": "02884-icon-service-Worker-Container-App.svg"
+  },
+  "workflow": {
+    "file": "workflow.svg",
+    "official_id": "10852",
+    "official_name": "Workflow",
+    "source": "10852-icon-service-Workflow.svg"
+  },
+  "workload-orchestration": {
+    "file": "workload-orchestration.svg",
+    "official_id": "029109619",
+    "official_name": "Workload Orchestration",
+    "source": "029109619-icon-service-Workload-Orchestration.svg"
+  },
+  "workspace-gateway": {
+    "file": "workspace-gateway.svg",
+    "official_id": "03623",
+    "official_name": "Workspace Gateway",
+    "source": "03623-icon-service-Workspace-Gateway.svg"
+  },
+  "workspaces": {
+    "file": "workspaces.svg",
+    "official_id": "00330",
+    "official_name": "Workspaces",
+    "source": "00330-icon-service-Workspaces.svg"
+  },
+  "workspaces-00330": {
+    "file": "workspaces-00330.svg",
+    "official_id": "00330",
+    "official_name": "Workspaces",
+    "source": "00330-icon-service-Workspaces.svg"
+  },
+  "workspaces-00400": {
+    "file": "workspaces-00400.svg",
+    "official_id": "00400",
+    "official_name": "Workspaces",
+    "source": "00400-icon-service-Workspaces.svg"
+  }
+}
