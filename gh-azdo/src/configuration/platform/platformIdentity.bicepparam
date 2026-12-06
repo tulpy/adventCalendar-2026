@@ -8,7 +8,7 @@ param tags = {
   applicationName: 'Platform Identity Landing Zone'
   owner: 'Platform Team'
   criticality: 'Tier0'
-  costCenter: '12345'
+  costCenter: '123456'
   contactEmail: 'test@outlook.com'
   dataClassification: 'Internal'
   iac: 'Bicep'
