@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'gh-azdosrc/**/*.bicepparam'
+      - 'gh-azdo/src/**/*.bicepparam'
       - '.github/workflows/pr-bicep-snaphost.yml'
 
 concurrency:
@@ -58,8 +58,8 @@ jobs:
       - name: Silent bicepconfig.json for snapshot
         shell: pwsh
         run: |
-          Get-ChildItem -Path pr/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
-          Get-ChildItem -Path main/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
+          Get-ChildItem -Path pr/gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
+          Get-ChildItem -Path main/gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
           Get-ChildItem -Path gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
 
           $config = @"
