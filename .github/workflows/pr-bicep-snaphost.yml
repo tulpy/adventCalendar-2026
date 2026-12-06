@@ -60,7 +60,6 @@ jobs:
         run: |
           Get-ChildItem -Path pr/gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
           Get-ChildItem -Path main/gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
-          Get-ChildItem -Path gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
 
           $config = @"
           {
@@ -112,7 +111,7 @@ jobs:
           }
           "@
 
-          foreach ($ws in @("pr/src", "main/src")) {
+          foreach ($ws in @("pr/gh-azdo/src", "main/gh-azdo/src")) {
             $path = "$ws/bicepconfig.json"
             Set-Content -Path $path -Value $config -Encoding utf8
           }
