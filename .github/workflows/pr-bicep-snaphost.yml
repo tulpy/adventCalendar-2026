@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - 'src/**/*.bicepparam'
+      - 'gh-azdosrc/**/*.bicepparam'
       - '.github/workflows/pr-bicep-snaphost.yml'
 
 concurrency:
