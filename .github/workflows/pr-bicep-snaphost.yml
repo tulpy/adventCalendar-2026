@@ -60,6 +60,7 @@ jobs:
         run: |
           Get-ChildItem -Path pr/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
           Get-ChildItem -Path main/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
+          Get-ChildItem -Path gh-azdo/src -Filter bicepconfig.json -Recurse | Remove-Item -Force
 
           $config = @"
           {
