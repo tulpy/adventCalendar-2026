@@ -1,3 +1,4 @@
+---
 name: PR - Bicep Snapshot
 
 on:
@@ -5,15 +6,15 @@ on:
     branches:
       - main
     paths:
-      - 'gh-azdo/src/**/*.bicepparam'
-      - '.github/workflows/pr-bicep-snaphost.yml'
+      - "gh-azdo/src/**/*.bicepparam"
+      - ".github/workflows/pr-bicep-snaphost.yml"
 
 concurrency:
   group: ${{ github.workflow }}_${{ github.ref }}
   cancel-in-progress: true
 
 env:
-  azureLocation: 'australiaeast'
+  azureLocation: "australiaeast"
 
 jobs:
   validate:

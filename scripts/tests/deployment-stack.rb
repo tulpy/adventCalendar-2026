@@ -29,7 +29,7 @@ deploy = jobs.fetch('deploy').fetch('with')
 shared_inputs = %w[
   artifactName configKey deploymentLevel deploymentStackName environmentName
   location subscriptionId type actionOnUnmanageResourceGroups
-  actionOnUnmanageResources denySettingsMode description
+  actionOnUnmanageResources denySettingsMode denySettingsExcludedPrincipals description
 ]
 check('preview and deploy target the same stack configuration',
       shared_inputs.all? { |input| preview.fetch(input) == deploy.fetch(input) })
@@ -39,7 +39,12 @@ check('stack name is stable', !preview.fetch('deploymentStackName').strip.empty?
 check('unmanaged resources and resource groups are detached',
       preview.fetch('actionOnUnmanageResources') == 'detach' &&
       preview.fetch('actionOnUnmanageResourceGroups') == 'detach')
-check('stack does not add deny restrictions', preview.fetch('denySettingsMode') == 'none')
+check('stack deny mode is configurable and defaults to denyWriteAndDelete',
+      preview.fetch('denySettingsMode') ==
+        "${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_MODE || 'denyWriteAndDelete' }}")
+check('principal exclusions are configured through a repository variable',
+      preview.fetch('denySettingsExcludedPrincipals') ==
+        '${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_EXCLUDED_PRINCIPALS }}')
 check('preview precedes stack creation',
       preview.fetch('deploymentType') == 'whatIf' &&
       deploy.fetch('deploymentType') == 'create' &&
@@ -54,6 +59,16 @@ stack_inputs_forwarded = actions.all? do |action|
 end
 check('all scopes forward the stack name and resource-group lifecycle setting',
       actions.length == 3 && stack_inputs_forwarded)
+principal_input = reusable.fetch('on') { reusable.fetch(true) }
+  .fetch('workflow_call').fetch('inputs').fetch('denySettingsExcludedPrincipals')
+check('principal exclusions are an optional reusable workflow input',
+      principal_input.fetch('type') == 'string' && !principal_input.fetch('required'))
+principal_inputs_forwarded = actions.all? do |action|
+  action.fetch('with').fetch('deny-settings-excluded-principals').strip ==
+    "${{ inputs.type == 'deploymentStack' && inputs.denySettingsExcludedPrincipals || '' }}"
+end
+check('all scopes forward principal exclusions only for stack operations',
+      actions.length == 3 && principal_inputs_forwarded)
 legacy_actions = actions.select do |action|
   %w[resourceGroup subscription].include?(action.fetch('with').fetch('scope'))
 end
@@ -79,11 +94,47 @@ cases.each do |label, type, operation, stack_name, succeeds|
     'DEPLOYMENT_LEVEL' => 'subscription',
     'DEPLOYMENT_OPERATION' => operation,
     'DEPLOYMENT_STACK_NAME' => stack_name,
-    'DEPLOYMENT_TYPE' => type
+    'DEPLOYMENT_TYPE' => type,
+    'DENY_SETTINGS_MODE' => 'none',
+    'DENY_SETTINGS_EXCLUDED_PRINCIPALS' => ''
   }
   output, status = Open3.capture2e(env, 'bash', '-eu', '-c', validator)
   valid = status.success? == succeeds
   valid &&= output.include?('deploymentStackName is required') unless succeeds
+  abort "FAIL: #{label}: #{output.strip}" unless valid
+
+  puts "PASS: #{label}"
+end
+
+principal = '00000000-0000-0000-0000-000000000001'
+deny_cases = [
+  ['preview exclusions with denyDelete', 'deploymentStack', 'whatIf', 'denyDelete', principal, true],
+  ['creation with multiple exclusions', 'deploymentStack', 'create', 'denyWriteAndDelete',
+   "#{principal}, 00000000-0000-0000-0000-000000000002", true],
+  ['exclusions with deny mode disabled', 'deploymentStack', 'whatIf', 'none', principal, false],
+  ['exclusions with deny mode missing', 'deploymentStack', 'create', '', principal, false],
+  ['comma-only exclusions', 'deploymentStack', 'create', 'denyWriteAndDelete', ' , , ', false,
+   'denySettingsExcludedPrincipals must include'],
+  ['active deny mode without exclusions', 'deploymentStack', 'create', 'denyWriteAndDelete', '', true],
+  ['disabled deny mode without exclusions', 'deploymentStack', 'create', 'none', '', true],
+  ['disabled deny mode with whitespace exclusions', 'deploymentStack', 'create', 'none', " \t ", true],
+  ['ordinary deployment ignores exclusions', 'deployment', 'create', 'none', principal, true]
+]
+
+deny_cases.each do |label, type, operation, mode, principals, succeeds, error|
+  env = {
+    'DEPLOYMENT_LEVEL' => 'subscription',
+    'DEPLOYMENT_OPERATION' => operation,
+    'DEPLOYMENT_STACK_NAME' => 'platform-identity',
+    'DEPLOYMENT_TYPE' => type,
+    'DENY_SETTINGS_MODE' => mode,
+    'DENY_SETTINGS_EXCLUDED_PRINCIPALS' => principals
+  }
+  output, status = Open3.capture2e(env, 'bash', '-eu', '-c', validator)
+  valid = status.success? == succeeds
+  unless succeeds
+    valid &&= output.include?(error || 'denySettingsExcludedPrincipals requires denySettingsMode')
+  end
   abort "FAIL: #{label}: #{output.strip}" unless valid
 
   puts "PASS: #{label}"

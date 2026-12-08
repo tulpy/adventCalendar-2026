@@ -1,4 +1,5 @@
-name: Publish Bicep Modules
+---
+name: "Publish: Bicep Modules"
 
 on:
   pull_request:
