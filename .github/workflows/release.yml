@@ -1,5 +1,5 @@
 ---
-name: "Release"
+name: "Release: Deployment"
 
 on:
   push:
@@ -9,7 +9,7 @@ on:
   workflow_dispatch: {}
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
+  group: Release-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:

@@ -1,4 +1,5 @@
-name: Validate Bicep documentation
+---
+name: "Validate: Bicep documentation"
 
 on:
   pull_request:

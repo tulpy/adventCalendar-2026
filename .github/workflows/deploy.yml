@@ -56,6 +56,12 @@ on:
       denySettingsMode:
         required: false
         type: string
+      denySettingsExcludedPrincipals:
+        description: >-
+          Up to five comma-separated Microsoft Entra principal object IDs.
+          Requires denySettingsMode to be denyDelete or denyWriteAndDelete.
+        required: false
+        type: string
 
 permissions:
   contents: read
@@ -79,6 +85,9 @@ jobs:
           DEPLOYMENT_OPERATION: ${{ inputs.deploymentType }}
           DEPLOYMENT_STACK_NAME: ${{ inputs.deploymentStackName }}
           DEPLOYMENT_TYPE: ${{ inputs.type }}
+          DENY_SETTINGS_MODE: ${{ inputs.denySettingsMode }}
+          DENY_SETTINGS_EXCLUDED_PRINCIPALS: >-
+            ${{ inputs.denySettingsExcludedPrincipals }}
         run: |
           case "$DEPLOYMENT_LEVEL" in
             resourceGroup|subscription|managementGroup) ;;
@@ -108,6 +117,20 @@ jobs:
               esac
               if [[ ! "$DEPLOYMENT_STACK_NAME" =~ [^[:space:]] ]]; then
                 echo "::error::deploymentStackName is required."
+                exit 1
+              fi
+              if [[ "$DENY_SETTINGS_EXCLUDED_PRINCIPALS" =~ [^[:space:]] ]] &&
+                 [[ ! "$DENY_SETTINGS_EXCLUDED_PRINCIPALS" =~ \
+                    [^,[:space:]] ]]; then
+                echo "::error::denySettingsExcludedPrincipals must include" \
+                  "at least one principal object ID."
+                exit 1
+              fi
+              if [[ "$DENY_SETTINGS_EXCLUDED_PRINCIPALS" =~ [^[:space:]] ]] &&
+                 [[ "$DENY_SETTINGS_MODE" != 'denyDelete' &&
+                    "$DENY_SETTINGS_MODE" != 'denyWriteAndDelete' ]]; then
+                echo "::error::denySettingsExcludedPrincipals requires" \
+                  "denySettingsMode to be denyDelete or denyWriteAndDelete."
                 exit 1
               fi
               ;;
@@ -174,6 +197,9 @@ jobs:
             inputs.actionOnUnmanageManagementgroup) || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
+          deny-settings-excluded-principals: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            inputs.denySettingsExcludedPrincipals || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}
 
       - name: Bicep Action - Subscription Scope
@@ -203,6 +229,9 @@ jobs:
             inputs.actionOnUnmanageManagementgroup) || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
+          deny-settings-excluded-principals: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            inputs.denySettingsExcludedPrincipals || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}
 
       - name: Bicep Action - Management Group Scope
@@ -232,4 +261,7 @@ jobs:
             inputs.actionOnUnmanageResourceGroups || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
+          deny-settings-excluded-principals: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            inputs.denySettingsExcludedPrincipals || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}
