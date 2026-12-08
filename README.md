@@ -68,9 +68,10 @@ Configure these GitHub repository or organization variables:
 * `LOCATION` sets the Azure deployment location.
 * `IDENTITY_SUB_ID` sets the subscription targeted by the platform deployment.
   Keep it aligned with the subscription in the Bicep parameter file.
-* `DEPLOYMENT_STACK_DENY_SETTINGS_EXCLUDED_PRINCIPALS` optionally lists
-  Microsoft Entra principal object IDs excluded from the stack deny assignment.
-  Separate the IDs with commas and supply no more than five.
+* `IDENTITY_APP_REG` optionally lists Microsoft Entra principal object IDs
+  excluded from the stack deny assignment. Separate the IDs with commas and
+  supply no more than five. For an application, use its service principal
+  object ID, not its application (client) ID.
 
 The workflows also require the `AZURE_CLIENT_ID`, `AZURE_TENANT_ID`, and
 `AZURE_SUBSCRIPTION_ID` secrets for Azure OIDC login. Configure the

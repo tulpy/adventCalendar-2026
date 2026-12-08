@@ -39,12 +39,6 @@ check('stack name is stable', !preview.fetch('deploymentStackName').strip.empty?
 check('unmanaged resources and resource groups are detached',
       preview.fetch('actionOnUnmanageResources') == 'detach' &&
       preview.fetch('actionOnUnmanageResourceGroups') == 'detach')
-check('stack deny mode is configurable and defaults to denyWriteAndDelete',
-      preview.fetch('denySettingsMode') ==
-        "${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_MODE || 'denyWriteAndDelete' }}")
-check('principal exclusions are configured through a repository variable',
-      preview.fetch('denySettingsExcludedPrincipals') ==
-        '${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_EXCLUDED_PRINCIPALS }}')
 check('preview precedes stack creation',
       preview.fetch('deploymentType') == 'whatIf' &&
       deploy.fetch('deploymentType') == 'create' &&

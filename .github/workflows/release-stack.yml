@@ -72,7 +72,7 @@ jobs:
       actionOnUnmanageResources: "detach"
       denySettingsMode: "denyWriteAndDelete"
       denySettingsExcludedPrincipals: >-
-        ${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_EXCLUDED_PRINCIPALS }}
+        ${{ vars.IDENTITY_APP_REG }}
       description: "Platform identity deployment stack"
     secrets: inherit
 
@@ -99,6 +99,6 @@ jobs:
       actionOnUnmanageResources: "detach"
       denySettingsMode: "denyWriteAndDelete"
       denySettingsExcludedPrincipals: >-
-        ${{ vars.DEPLOYMENT_STACK_DENY_SETTINGS_EXCLUDED_PRINCIPALS }}
+        ${{ vars.IDENTITY_APP_REG }}
       description: "Platform identity deployment stack"
     secrets: inherit
