@@ -16,6 +16,10 @@ on:
       deploymentType:
         required: true
         type: string
+      deploymentStackName:
+        description: Stable name required for deploymentStack operations.
+        required: false
+        type: string
       environmentName:
         required: true
         type: string
@@ -38,6 +42,12 @@ on:
         required: false
         type: string
       actionOnUnmanageManagementgroup:
+        required: false
+        type: string
+      actionOnUnmanageResourceGroups:
+        description: >-
+          Action for unmanaged resource groups; falls back to
+          actionOnUnmanageManagementgroup.
         required: false
         type: string
       actionOnUnmanageResources:
@@ -67,6 +77,7 @@ jobs:
         env:
           DEPLOYMENT_LEVEL: ${{ inputs.deploymentLevel }}
           DEPLOYMENT_OPERATION: ${{ inputs.deploymentType }}
+          DEPLOYMENT_STACK_NAME: ${{ inputs.deploymentStackName }}
           DEPLOYMENT_TYPE: ${{ inputs.type }}
         run: |
           case "$DEPLOYMENT_LEVEL" in
@@ -95,6 +106,10 @@ jobs:
                   exit 1
                   ;;
               esac
+              if [[ ! "$DEPLOYMENT_STACK_NAME" =~ [^[:space:]] ]]; then
+                echo "::error::deploymentStackName is required."
+                exit 1
+              fi
               ;;
             *)
               echo "::error::Unsupported type '$DEPLOYMENT_TYPE'. Use deployment or deploymentStack."
@@ -138,16 +153,25 @@ jobs:
         with:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
-          name: ${{ env.deploymentJobId }}
+          name: >-
+            ${{ inputs.type == 'deploymentStack' && inputs.deploymentStackName
+            || env.deploymentJobId }}
           location: ${{ inputs.location || vars.LOCATION }}
           scope: "resourceGroup"
           subscription-id: ${{ inputs.subscriptionId || vars.IDENTITY_SUB_ID }}
           resource-group-name: ${{ inputs.resourceGroupName }}
           template-file: ${{ env.templateFile }}
           parameters-file: ${{ env.templateParameterFile }}
-          what-if-exclude-change-types: ${{ inputs.deploymentType == 'whatIf' && 'noChange,ignore,unsupported' || '' }}
-          validation-level: ${{ inputs.deploymentType == 'whatIf' && 'providerNoRbac' || '' }}
-          action-on-unmanage-resourcegroups: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageManagementgroup || '' }}
+          what-if-exclude-change-types: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'noChange,ignore,unsupported' || '' }}
+          validation-level: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'providerNoRbac' || '' }}
+          action-on-unmanage-resourcegroups: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            (inputs.actionOnUnmanageResourceGroups ||
+            inputs.actionOnUnmanageManagementgroup) || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}
@@ -159,15 +183,24 @@ jobs:
         with:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
-          name: ${{ env.deploymentJobId }}
+          name: >-
+            ${{ inputs.type == 'deploymentStack' && inputs.deploymentStackName
+            || env.deploymentJobId }}
           location: ${{ inputs.location || vars.LOCATION }}
           scope: "subscription"
           subscription-id: ${{ inputs.subscriptionId || vars.IDENTITY_SUB_ID }}
           template-file: ${{ env.templateFile }}
           parameters-file: ${{ env.templateParameterFile }}
-          what-if-exclude-change-types: ${{ inputs.deploymentType == 'whatIf' && 'noChange,ignore,unsupported' || '' }}
-          validation-level: ${{ inputs.deploymentType == 'whatIf' && 'providerNoRbac' || '' }}
-          action-on-unmanage-resourcegroups: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageManagementgroup || '' }}
+          what-if-exclude-change-types: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'noChange,ignore,unsupported' || '' }}
+          validation-level: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'providerNoRbac' || '' }}
+          action-on-unmanage-resourcegroups: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            (inputs.actionOnUnmanageResourceGroups ||
+            inputs.actionOnUnmanageManagementgroup) || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}
@@ -179,15 +212,24 @@ jobs:
         with:
           operation: ${{ inputs.deploymentType }}
           type: ${{ inputs.type }}
-          name: ${{ env.deploymentJobId }}
+          name: >-
+            ${{ inputs.type == 'deploymentStack' && inputs.deploymentStackName
+            || env.deploymentJobId }}
           location: ${{ inputs.location || vars.LOCATION }}
           scope: "managementGroup"
           management-group-id: ${{ inputs.managementGroupId }}
           template-file: ${{ env.templateFile }}
           parameters-file: ${{ env.templateParameterFile }}
-          what-if-exclude-change-types: ${{ inputs.deploymentType == 'whatIf' && 'noChange,ignore,unsupported' || '' }}
-          validation-level: ${{ inputs.deploymentType == 'whatIf' && 'providerNoRbac' || '' }}
+          what-if-exclude-change-types: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'noChange,ignore,unsupported' || '' }}
+          validation-level: >-
+            ${{ inputs.type == 'deployment' && inputs.deploymentType == 'whatIf'
+            && 'providerNoRbac' || '' }}
           action-on-unmanage-managementgroup: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageManagementgroup || '' }}
+          action-on-unmanage-resourcegroups: >-
+            ${{ inputs.type == 'deploymentStack' &&
+            inputs.actionOnUnmanageResourceGroups || '' }}
           action-on-unmanage-resources: ${{ inputs.type == 'deploymentStack' && inputs.actionOnUnmanageResources || '' }}
           deny-settings-mode: ${{ inputs.type == 'deploymentStack' && inputs.denySettingsMode || '' }}
           description: ${{ inputs.type == 'deploymentStack' && inputs.description || '' }}

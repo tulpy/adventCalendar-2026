@@ -1,0 +1,103 @@
+---
+name: "Release: Deployment Stack"
+
+on:
+  # Avoid duplicate automatic deployments.
+  workflow_dispatch: { }
+
+concurrency:
+  # Share the standard release's concurrency group.
+  group: Release-${{ github.ref }}
+  cancel-in-progress: false
+
+# The Azure identity needs deployment stack and stack what-if permissions.
+jobs:
+  linting:
+    name: Linting
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    permissions:
+      contents: read
+      pull-requests: write
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Test deployment stack workflow
+        run: ruby scripts/tests/deployment-stack.rb
+
+      - name: Lint Testing
+        uses: super-linter/super-linter@v8.5.0
+        env:
+          DEFAULT_BRANCH: "main"
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VALIDATE_JSON: true
+          VALIDATE_YAML: true
+          IGNORE_GITIGNORED_FILES: true
+          FILTER_REGEX_EXCLUDE: .*/(src/modules/[^/]+|docs/wiki/(Bicep|PS-Rule|Scripts|Pricing|Firewall)).*\.md$
+
+  build:
+    name: Build
+    if: always() && !cancelled() && !failure()
+    uses: ./.github/workflows/build.yml
+    needs:
+      - linting
+    permissions:
+      contents: read
+    with:
+      workingDirectory: ./gh-azdo
+      artifactName: infrastructure
+
+  what-if:
+    name: Deployment Stack
+    uses: ./.github/workflows/deploy.yml
+    needs:
+      - build
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      artifactName: infrastructure
+      configKey: deploy_Platform_Identity
+      deploymentLevel: "subscription"
+      deploymentType: "whatIf"
+      deploymentStackName: "platform-identity"
+      environmentName: platform_identity
+      location: ${{ vars.LOCATION }}
+      subscriptionId: ${{ vars.IDENTITY_SUB_ID }}
+      type: "deploymentStack"
+      actionOnUnmanageResourceGroups: "detach"
+      actionOnUnmanageResources: "detach"
+      denySettingsMode: "none"
+      description: "Platform identity deployment stack"
+    secrets: inherit
+
+  deploy:
+    name: Deployment Stack
+    if: github.ref == 'refs/heads/main' # Deploys only from main branch
+    uses: ./.github/workflows/deploy.yml
+    needs:
+      - what-if
+    permissions:
+      contents: read
+      id-token: write
+    with:
+      artifactName: infrastructure
+      configKey: deploy_Platform_Identity
+      deploymentLevel: "subscription"
+      deploymentType: "create"
+      deploymentStackName: "platform-identity"
+      environmentName: platform_identity
+      location: ${{ vars.LOCATION }}
+      subscriptionId: ${{ vars.IDENTITY_SUB_ID }}
+      type: "deploymentStack"
+      actionOnUnmanageResourceGroups: "detach"
+      actionOnUnmanageResources: "detach"
+      denySettingsMode: "none"
+      description: "Platform identity deployment stack"
+    secrets: inherit
