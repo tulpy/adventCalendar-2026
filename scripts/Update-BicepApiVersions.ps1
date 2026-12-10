@@ -403,6 +403,8 @@ if ($changedFiles.Count -eq 0) {
     Write-VersionBumpMarkers -AppliedUpdates $appliedUpdates -RootPath $rootPath
     Write-UnmatchedFileMarkers -UnmatchedItems $unmatchedItems -RootPath $rootPath
     Write-WaivedApiVersionMarkers -WaivedItems $waivedItems -RootPath $rootPath
+    # Match the normal completion path so native lint exit codes do not leak to the caller.
+    $global:LASTEXITCODE = 0
     return
 }
 
