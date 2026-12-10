@@ -1,0 +1,101 @@
+name: Signed Commit & Push
+description: >-
+  Commits the current working tree changes via the GitHub GraphQL API so the
+  resulting commit is signed by GitHub and passes "require signed commits"
+  branch protection. Plain `git commit` from a runner produces an unsigned
+  commit which such rules reject.
+
+inputs:
+  message:
+    description: Commit message
+    required: true
+  branch:
+    description: Branch to commit to (head ref of the pull request)
+    required: true
+  repository:
+    description: Repository the branch lives in, as owner/name
+    required: false
+    default: ${{ github.repository }}
+  token:
+    description: Token used to author the commit
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - name: Create signed commit
+      shell: bash
+      env:
+        GH_TOKEN: ${{ inputs.token }}
+        MESSAGE: ${{ inputs.message }}
+        BRANCH: ${{ inputs.branch }}
+        REPO: ${{ inputs.repository }}
+      run: |
+        set -euo pipefail
+
+        git config core.autocrlf false
+        git add --all
+
+        if git diff --cached --quiet; then
+          echo "==> No staged changes, nothing to commit"
+          exit 0
+        fi
+
+        # The API rejects the commit unless the branch tip still matches what we
+        # built on top of, which guards against clobbering a concurrent push.
+        EXPECTED_HEAD="$(git rev-parse HEAD)"
+
+        WORK="$(mktemp -d)"
+        trap 'rm -rf "$WORK"' EXIT
+
+        # jq reads blobs and arrays from files; passed as arguments they exceed ARG_MAX.
+        # base64 stays in coreutils because jq --rawfile would mangle non-text files.
+        : > "$WORK/additions.ndjson"
+        git diff --cached --name-only --diff-filter=d -z |
+          while IFS= read -r -d '' path; do
+            base64 -w0 "$path" > "$WORK/blob.b64"
+            jq -n --arg p "$path" --rawfile c "$WORK/blob.b64" \
+              '{path: $p, contents: ($c | rtrimstr("\n"))}' >> "$WORK/additions.ndjson"
+          done
+        jq -s '.' "$WORK/additions.ndjson" > "$WORK/additions.json"
+
+        : > "$WORK/deletions.ndjson"
+        git diff --cached --name-only --diff-filter=D -z |
+          while IFS= read -r -d '' path; do
+            jq -n --arg p "$path" '{path: $p}' >> "$WORK/deletions.ndjson"
+          done
+        jq -s '.' "$WORK/deletions.ndjson" > "$WORK/deletions.json"
+
+        echo "==> Committing $(jq length "$WORK/additions.json") addition(s), $(jq length "$WORK/deletions.json") deletion(s) to $REPO@$BRANCH"
+
+        jq -n \
+          --arg repo "$REPO" \
+          --arg branch "$BRANCH" \
+          --arg head "$EXPECTED_HEAD" \
+          --arg message "$MESSAGE" \
+          --slurpfile additions "$WORK/additions.json" \
+          --slurpfile deletions "$WORK/deletions.json" \
+          '{
+            query: "mutation($input: CreateCommitOnBranchInput!) { createCommitOnBranch(input: $input) { commit { oid url } } }",
+            variables: {
+              input: {
+                branch: {
+                  repositoryNameWithOwner: $repo,
+                  branchName: $branch
+                },
+                expectedHeadOid: $head,
+                message: { headline: $message },
+                fileChanges: { additions: $additions[0], deletions: $deletions[0] }
+              }
+            }
+          }' > "$WORK/payload.json"
+
+        gh api graphql --input "$WORK/payload.json" > "$WORK/response.json"
+
+        if jq -e '.errors' "$WORK/response.json" > /dev/null; then
+          echo "==> GraphQL error creating commit:" >&2
+          jq '.errors' "$WORK/response.json" >&2
+          exit 1
+        fi
+
+        echo "==> Created $(jq -r '.data.createCommitOnBranch.commit.url' "$WORK/response.json")"
