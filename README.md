@@ -50,13 +50,13 @@ subscription and network configuration that must match your Azure environment.
 
 ### GitHub Actions
 
-The standard [release workflow](./.github/workflows/release.yml) runs on pushes
-to `main` and can also be started manually. It builds the infrastructure
-artifact, previews changes, and deploys on `main`.
+The standard [release workflow](./.github/workflows/release.yml) is manual-only
+to avoid running a second deployment automatically for the same infrastructure.
+It builds the infrastructure artifact, previews changes, and deploys on `main`.
 
 The separate [deployment stack workflow](./.github/workflows/release-stack.yml)
-is manual-only to avoid running a second deployment automatically for the same
-infrastructure. It previews the stack and creates or updates it on `main`. The
+runs on pushes to `main` and can also be started manually.
+It previews the stack and creates or updates it on `main`. The
 stack uses the stable name `platform-identity`, detaches resources and resource
 groups that are no longer managed, and applies `denyWriteAndDelete` settings.
 The deployment job follows a successful preview without an interactive

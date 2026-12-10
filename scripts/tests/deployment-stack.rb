@@ -14,7 +14,11 @@ def check(label, condition)
 end
 
 events = stack.fetch('on') { stack.fetch(true) }
-check('stack release is manual-only', events.keys == ['workflow_dispatch'])
+check('stack release supports main pushes and manual dispatch',
+      events.keys.sort == %w[push workflow_dispatch] &&
+      events.fetch('push') == { 'branches' => ['main'] })
+release_events = release.fetch('on') { release.fetch(true) }
+check('standard release is manual-only', release_events.keys == ['workflow_dispatch'])
 
 group = lambda do |workflow|
   workflow.fetch('concurrency').fetch('group')
