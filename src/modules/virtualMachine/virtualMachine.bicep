@@ -50,7 +50,7 @@ resource getKeyVault 'Microsoft.KeyVault/vaults@2024-11-01' existing = {
 }
 
 // Module: Virtual Machine
-module virtualMachine 'br/public:avm/res/compute/virtual-machine:0.22.3' = [
+module virtualMachine 'br/public:avm/res/compute/virtual-machine:0.23.0' = [
   for (vm, index) in virtualMachines: {
     name: take('virtualMachine-${index}-${guid(deployment().name)}', 64)
     params: {
