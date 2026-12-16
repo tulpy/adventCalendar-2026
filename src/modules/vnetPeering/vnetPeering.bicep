@@ -28,7 +28,7 @@ param allowGatewayTransit bool = false
 param useRemoteGateways bool = false
 
 // Resource: Virtual Network Peering
-resource virtualNetworkPeering 'Microsoft.Network/virtualNetworks/virtualNetworkPeerings@2024-07-01' = {
+resource virtualNetworkPeering 'Microsoft.Network/virtualNetworks/virtualNetworkPeerings@2025-01-01' = {
   name: '${sourceVirtualNetworkName}/${name}'
   properties: {
     allowVirtualNetworkAccess: allowVirtualNetworkAccess
