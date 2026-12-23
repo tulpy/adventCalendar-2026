@@ -36,7 +36,7 @@ jobs:
       ROLLING_BRANCH: chore/bicep-api-versions
     steps:
       - name: Enable GHA Runner Security Hardening
-        uses: cycodelabs/cimon-action@25652cf478dc0de0822d850da16ea6284c9b0bc9 # v1
+        uses: cycodelabs/cimon-action@c76571d2ebc37c0dc60e1e763b43a70f3596f4ba # v1
         with:
           report-process-tree: true
           apply-fs-events: true
@@ -578,7 +578,7 @@ jobs:
 
     steps:
       - name: Enable GHA Runner Security Hardening
-        uses: cycodelabs/cimon-action@25652cf478dc0de0822d850da16ea6284c9b0bc9 # v1
+        uses: cycodelabs/cimon-action@c76571d2ebc37c0dc60e1e763b43a70f3596f4ba # v1
         with:
           report-process-tree: true
           apply-fs-events: true
