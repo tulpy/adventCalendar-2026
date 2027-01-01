@@ -150,7 +150,7 @@ module routeTable 'br/public:avm/res/network/route-table:0.5.0' = [
 ]
 
 @description('Module: Network Security Group - https://github.com/Azure/bicep-registry-modules/tree/main/avm/res/network/network-security-group')
-module networkSecurityGroup 'br/public:avm/res/network/network-security-group:0.5.3' = [
+module networkSecurityGroup 'br/public:avm/res/network/network-security-group:0.5.4' = [
   for (subnet, i) in vnetSubnets: {
     name: 'networkSecurityGroup-${i}'
     params: {
